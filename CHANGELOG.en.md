@@ -1,0 +1,30 @@
+# Version history
+
+*[Česká verze](CHANGELOG.md)*
+
+Versions before v11 were experimental and are not described here.
+
+## v16 (22 December 2026)
+- GAIN from 0.1 to 2.0 in steps of 0.1. Steps 0.1 to 0.9 are finely spread between a gain of 0.50 and 0.94.
+- Below 64 colours, GAIN from 0.4 to 2.0 in steps of 0.2 and REF in steps of 4.
+- At 64 colours, settings saved by v14 and v15 load with the same REF and the same or closest gain.
+
+## v15 (22 December 2026)
+- GAIN below 1.0 as well, from 0.5 to 2.0 in steps of 0.1.
+
+## v14 (22 December 2026)
+- Changing GAIN, REF, the number of colours or the palette recolours the whole waterfall at once.
+- GAIN changes faster while − or + is held.
+
+## v13 (22 December 2026)
+- GAIN in steps of 0.1.
+- More saturated colours; white is left only for the strongest signals.
+- OK2HAM signature on the start screen.
+
+## v12 (22 December 2026)
+- All settings are stored exactly as shown on the display.
+- Finer GAIN steps and new palettes.
+
+## v11 (22 December 2026)
+- Our own waterfall with a 160-line history, four heights, the WF REF and WF GAIN panel, and a view without the spectrum.
+- Settings stored in the clock chip.
