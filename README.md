@@ -1,4 +1,4 @@
-# OK2HAM FT-991A TFT
+# OK2HAM FT-991A
 
 *[English version](README.en.md)*
 
