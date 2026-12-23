@@ -1,4 +1,4 @@
-# Historie verzí
+# Historie verzí displeje
 
 *[English version](CHANGELOG.en.md)*
 

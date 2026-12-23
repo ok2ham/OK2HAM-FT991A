@@ -1,4 +1,4 @@
-# Version history
+# Version history of the display firmware
 
 *[Česká verze](CHANGELOG.md)*
 
