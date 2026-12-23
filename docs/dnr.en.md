@@ -23,7 +23,9 @@ The tables differ in levels 1 to 8 for smoothing and 1 to 4 for depth; the rest 
 | Stock | Original Yaesu values, for going back | `0x00A608C7` |
 | Vlastní ("Custom") | Set every level yourself with sliders | depends on settings |
 
-The patcher shows the checksum, so you can easily confirm that you got the right profile. The SSB optimized profile has been verified on a radio.
+The patcher shows the checksum, so you can easily confirm that you got the right profile.
+
+**What has been tested:** SSB optimized has been verified on a radio. Both CW profiles have been tried on a radio too, but nobody has yet judged how much they help CW reception. If you operate CW, [feedback in Issues](https://github.com/ok2ham/OK2HAM-FT991A/issues) is welcome.
 
 ## How to get it
 

@@ -23,7 +23,9 @@ Liší se volby 1 až 8 u vyhlazení a 1 až 4 u hloubky, zbytek mají obě rád
 | Stock | Původní hodnoty Yaesu, pro návrat | `0x00A608C7` |
 | Vlastní | Každou volbu si nastavíš posuvníky | podle nastavení |
 
-Kontrolní součet ukáže patcher, takže si snadno ověříš, že vyšel správný profil. Na rádiu je ověřený profil SSB optimized.
+Kontrolní součet ukáže patcher, takže si snadno ověříš, že vyšel správný profil.
+
+**Co je vyzkoušené:** SSB optimized je na rádiu ověřený. Oba CW profily jsou na rádiu vyzkoušené také, ale jejich přínos pro příjem telegrafie zatím nikdo neposoudil. Jestli jezdíš CW, budu rád za [zkušenost v Issues](https://github.com/ok2ham/OK2HAM-FT991A/issues).
 
 ## Jak ji získat
 
