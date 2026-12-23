@@ -75,12 +75,9 @@ To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has 
 
 ## What has been tested
 
-Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, and the clock.
+Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off.
 
-**Not yet tested on a radio:**
-
-- whether the settings survive a whole night with the 13.8 V supply switched off,
-- the SPECTRUM mode (in the simulator it matches the original at REF 0).
+**Not yet tested on a radio:** the SPECTRUM mode (in the simulator it matches the original at REF 0).
 
 ## How it works
 
