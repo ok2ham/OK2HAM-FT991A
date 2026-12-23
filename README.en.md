@@ -9,6 +9,12 @@ An unofficial modification of the **display** firmware of the Yaesu **FT-991A** 
 
 ![The tallest waterfall on an FT-991A](docs/obrazky/nejvetsi_vodopad.jpg)
 
+## All FT-991A modifications
+
+This repository covers the display only. All OK2HAM firmware modifications together, i.e. the transmitter (MAIN), noise reduction (DSP) and the display (TFT), are at **[ok2ham.cz/ft991a](https://ok2ham.cz/ft991a)** (in Czech).
+
+You will also find the [universal patcher](https://ok2ham.cz/ft991a_patcher.html) there (in Czech), which handles all three. It recognises the Yaesu package you give it and applies the right modification. The modifications do not depend on each other.
+
 ## How to get it
 
 There is no ready-made firmware here, because it would contain Yaesu data. The **[web patcher at ok2ham.cz](https://ok2ham.cz/tft_patcher_v16.html)** builds it from the original. The page is in Czech, but there is little to do:

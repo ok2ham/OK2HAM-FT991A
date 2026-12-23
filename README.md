@@ -9,6 +9,12 @@ Neoficiální úprava firmwaru **displeje** transceiveru Yaesu **FT-991A**: vodo
 
 ![Největší vodopád na FT-991A](docs/obrazky/nejvetsi_vodopad.jpg)
 
+## Kompletní přehled úprav FT-991A
+
+Tenhle repozitář je jen o displeji. Všechny úpravy firmwaru OK2HAM pohromadě, tedy vysílač (MAIN), potlačení šumu (DSP) a displej (TFT), najdeš na stránce **[ok2ham.cz/ft991a](https://ok2ham.cz/ft991a)**.
+
+Je tam i [univerzální patcher](https://ok2ham.cz/ft991a_patcher.html), který zvládne všechny tři firmwary. Podle vloženého balíku od Yaesu sám pozná, kterou úpravu má udělat. Úpravy na sobě nezávisí.
+
 ## Jak ji získat
 
 Hotový firmware tu není, protože obsahuje data Yaesu. Složí ti ho **[web patcher na ok2ham.cz](https://ok2ham.cz/tft_patcher_v16.html)** z originálu:
