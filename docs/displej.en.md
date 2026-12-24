@@ -133,9 +133,9 @@ To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has 
 
 Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off. All of this was verified with v16, which 1.23 is based on.
 
-Version 1.23 runs on the radio, including while tuning with the tuner. Switching the digits, the scale change of the small S-meter while transmitting, and the SWR number with its colours have been verified.
+Version 1.23 runs on the radio, including while tuning with the tuner. Switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, and the red frequency at high SWR have been verified.
 
-**Not yet confirmed individually on a radio:** the power reading against a wattmeter, the VDD and ID numbers, and the red frequency. They work in the simulator.
+**Not yet confirmed individually on a radio:** the power reading against a wattmeter and the VDD and ID numbers. They work in the simulator.
 
 ## How it works
 
