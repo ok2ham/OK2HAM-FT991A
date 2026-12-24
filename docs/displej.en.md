@@ -135,6 +135,8 @@ Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after 
 
 Version 1.23 runs on the radio, including while tuning with the tuner. Switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers have been verified.
 
+**Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW.
+
 ## How it works
 
 The display has its own SH-2A processor. It measures the signal level supplied by the rest of the radio during a sweep and stores it in the history at the full 10 bits. Colours are assigned only when drawing.

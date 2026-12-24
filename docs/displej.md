@@ -135,6 +135,8 @@ Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a
 
 Verze 1.23 na rádiu běží, i při ladění tunerem. Ověřené je přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID.
 
+**Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW.
+
 ## Jak to funguje
 
 Displej má vlastní procesor SH-2A. Sám měří úroveň signálu, kterou mu při rozmítání posílá zbytek rádia, a ukládá ji do historie v plných 10 bitech. Barva se přiřadí až při kreslení.
