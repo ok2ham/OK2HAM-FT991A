@@ -133,9 +133,7 @@ Zpátky se vrátíš stejně, jen nahraješ originální `TFT_AH067M_V02-00.bin`
 
 Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na v16, ze které 1.23 vychází.
 
-Verze 1.23 na rádiu běží, i při ladění tunerem. Ověřené je přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami a červená frekvence při vysokém SWR.
-
-**Zatím jednotlivě nepotvrzeno na rádiu:** přesnost výkonu proti wattmetru a čísla VDD a ID. V simulátoru fungují.
+Verze 1.23 na rádiu běží, i při ladění tunerem. Ověřené je přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID.
 
 ## Jak to funguje
 
