@@ -1,38 +1,50 @@
-# Displej (TFT), OK2HAM v16
+# Displej (TFT), OK2HAM 1.23
 
 *[English version](displej.en.md) · [Zpět na přehled](../README.md)*
 
-Vodopád vysoký až 151 řádků, 64 barev a nastavení, které přežije vypnutí. Vychází z originálu TFT V02-00.
+Vodopád vysoký až 151 řádků, 64 barev, malý S-metr, při vysílání SWR a výkon číslem a nastavení, které přežije vypnutí. Vychází z originálu TFT V02-00.
 
 ![Největší vodopád na FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-Soubor `TFT_OK2HAM_v16.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
+Soubor `TFT_OK2HAM_1.23.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
 
 ## Co umí
 
 - Čtyři výšky vodopádu, přepínají se klepnutím.
 - 64 barev místo 29, počet jde snížit na 32, 16, 8 nebo 4.
 - WF REF a WF GAIN přímo na displeji. Změna přebarví hned celý vodopád, nejen nové řádky.
+- Malý S-metr nad frekvencí, když je velký schovaný. Při vysílání se stupnice změní podle METER.
+- SWR, výkon, napětí nebo proud číslem vedle VFO. Barva SWR hned ukáže, jestli je v pořádku.
+- Červená frekvence při vysokém SWR.
 - REF, GAIN, počet barev a zobrazení spektra se pamatují i po vypnutí.
-- Frekvence v jantarových sedmisegmentových číslicích na černém pozadí a kočka na úvodní obrazovce.
+- Frekvence v jantarových sedmisegmentových číslicích nebo v originálních číslicích Yaesu, přepneš klepnutím. Na úvodní obrazovce je kočka.
+
+![Tekoucí vodopád a čtyři výšky](obrazky/animace_vysky_vodopadu.gif)
+
+*Animace a obrázky označené SIMULACE vykreslil kód firmwaru v simulátoru, signály a hodnoty jsou umělé. Rychlost vodopádu je zvolená, na rádiu se liší.*
+
+Takhle vypadají čtyři výšky na skutečném rádiu (fotky jsou z v16, ještě bez malého S-metru):
 
 ![Čtyři výšky vodopádu](obrazky/vysky.jpg)
 
 | Zobrazení | Vodopád se spektrem | Jen vodopád |
 |---|---|---|
 | Originál | 29 řádků | |
-| 1. S-metr i tlačítka | 39 | 68 |
-| 2. Bez S-metru, s tlačítky | 87 | 116 |
-| 3. S S-metrem, bez tlačítek | 74 | 103 |
-| 4. Bez obojího | 122 | 151 |
+| 1. Velký S-metr i tlačítka | 39 | 68 |
+| 2. Malý S-metr, s tlačítky | 87 | 116 |
+| 3. Velký S-metr, bez tlačítek | 74 | 103 |
+| 4. Malý S-metr, bez tlačítek | 122 | 151 |
 
-Když je S-metr schovaný, nevidíš při vysílání výkon ani SWR.
+Bez velkého S-metru se nad frekvencí ukáže malý.
+
+![Režimy SPECTRUM, WATER FALL a F.WATERFALL](obrazky/animace_rezimy.gif)
 
 ## Ovládání
 
 | Co uděláš | Co se stane |
 |---|---|
 | Klepneš na vodopád nebo spektrum | Další výška |
+| Klepneš na číslice frekvence | Sedmisegmentové nebo originální číslice Yaesu |
 | Podržíš vodopád 0,6 s | Otevře nebo zavře se žlutý panel |
 | Klepneš na vodopád při otevřeném panelu | Panel se zavře a vodopád se zvětší |
 | WF REF a − / + | Posune barvy vodopádu i spektrum, −20 až +20 po 0,5 |
@@ -44,7 +56,9 @@ Když je S-metr schovaný, nevidíš při vysílání výkon ani SWR.
 
 ![Žlutý panel WF REF a WF GAIN](obrazky/zluty_panel.jpg)
 
-Pod 64 barev jsou kroky hrubší, GAIN od 0.4 po 0,2 a REF po 4, jinak by se nastavení nevešlo do paměti. Výška vodopádu se neukládá, po zapnutí jsou vždy vidět S-metr i tlačítka.
+Pod 64 barev jsou kroky hrubší, GAIN od 0.4 po 0,2 a REF po 4, jinak by se nastavení nevešlo do paměti. Výška vodopádu ani druh číslic se neukládá, po zapnutí jsou vždy vidět velký S-metr, tlačítka a sedmisegmentové číslice.
+
+![Sedmisegmentové a originální číslice](obrazky/cislice.png)
 
 ### Co dělá REF a co GAIN
 
@@ -56,11 +70,41 @@ REF barevnou škálu posouvá, GAIN ji stlačuje nebo roztahuje. Pod 1.0 není �
 
 *Poslední dva obrázky vykreslil kód firmwaru v simulátoru, signály jsou umělé.*
 
+## Malý S-metr a číslo při vysílání
+
+Malý S-metr je mezi nápisem VFO a hodinami, když je velký schovaný a běží vodopád. Při vysílání ukazuje veličinu, kterou máš zvolenou tlačítkem METER, a u čtyř z nich i číslo:
+
+![Malý S-metr při příjmu a při vysílání](obrazky/animace_smetr.gif)
+
+| METER | Číslo | Barva |
+|---|---|---|
+| PO | výkon ve wattech, špička za posledních 0,8 s | červená |
+| SWR | 1.0 až 9.9 po 0,1, od 10 výš `>10` | podle hodnoty |
+| VDD | napětí po 0,1 V | zelená |
+| ID | proud koncového stupně v celých ampérech | červená |
+| ALC, COMP | bez čísla, jen ukazatel | |
+
+![Všechny stupnice malého S-metru](obrazky/maly_smetr.png)
+
+- První číslo je změřené do 75 ms po zaklíčování a ukáže se při nejbližším překreslení displeje.
+- Watty počítá displej z ukazatele výkonu, takže přesnost závisí na seřízení rádia. Wattmetr to nenahradí.
+- Když má paměť jméno, zabírá stejné místo a malý S-metr se nekreslí. V provozu z paměti se nekreslí číslo, protože je tam číslo paměti.
+
+### SWR
+
+Stupnice malého S-metru je roztažená mezi 1 a 2, kde na tom při ladění záleží. Číslo i proužek mají stejnou barvu: do 1.5 zelenou, do 2 jantarovou, do 3 oranžovou a od 3 červenou.
+
+![Barvy SWR](obrazky/swr.png)
+
+S METER na SWR od hodnoty 3.2 **zčervená i frekvence**. Vrátí se pod 3.0 nebo po puštění PTT. Funguje to i s velkým S-metrem a v režimu SPECTRUM. S jinou volbou METER displej SWR nezná, takže frekvence nezčervená.
+
+![Červená frekvence při vysokém SWR](obrazky/cervena_frekvence.png)
+
 ## Nahrání do rádia
 
 1. Vypni rádio, odpoj anténu i ostatní kabely, připoj USB a zapni externí zdroj.
 2. Drž `F(M-LIST)` + `BAND` + `MODE` a k tomu stiskni a podrž `[POWER]`. Displej zůstane prázdný a pruh vpravo u VFO-A svítí **červeně**. Když svítí zeleně nebo naběhne normální obrazovka, nepokračuj.
-3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_v16.bin` a jednou stiskni Update.
+3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_1.23.bin` a jednou stiskni Update.
 4. Počkej na hlášku **TFT firmware update complete.** Do té doby nic nevypínej ani neodpojuj.
 5. Dej OK, vypni rádio podržením `[POWER]`, v TFW dej End, odpoj USB a zapni rádio normálně.
 
@@ -71,11 +115,15 @@ Zpátky se vrátíš stejně, jen nahraješ originální `TFT_AH067M_V02-00.bin`
 | Soubor | SHA-256 |
 |---|---|
 | Originál `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_v16.bin` | `8869d8ff043a32f9bc80618d3eb5a681e4832848dbc921f4104379c8661eb9b8` |
+| `TFT_OK2HAM_1.23.bin` | `ef14566339abb47068c41d22fa4a83f25ba1cf3a7df0f646ab24267ab709e19c` |
 
 ## Co je vyzkoušené
 
-Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V.
+Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na v16, ze které 1.23 vychází.
+
+Verze 1.23 na rádiu běží, i při ladění tunerem. Ověřené je přepínání číslic, přepínání stupnice malého S-metru při vysílání a číslo SWR i s barvami.
+
+**Zatím jednotlivě nepotvrzeno na rádiu:** přesnost výkonu proti wattmetru, čísla VDD a ID a červená frekvence. V simulátoru fungují.
 
 ## Jak to funguje
 

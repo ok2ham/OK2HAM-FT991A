@@ -4,6 +4,16 @@
 
 Verze před v11 byly pokusné a tady popsané nejsou.
 
+Od verze 1.23 se čísluje 1.23, 1.24 a dál. Verze v17 až v22 byly pracovní a nevyšly.
+
+## 1.23 (24. 12. 2026)
+Novinky proti v16:
+- Malý S-metr nad frekvencí, když je velký schovaný. Při vysílání se stupnice, název i barvy změní podle METER.
+- Při vysílání číslo vedle VFO: SWR po 0,1, výkon ve wattech, napětí a proud.
+- Stupnice SWR na malém S-metru roztažená mezi 1 a 2, barvy podle hodnoty od zelené po červenou.
+- Frekvence zčervená od SWR 3.2, když je METER na SWR.
+- Klepnutím na frekvenci se přepnou sedmisegmentové a originální číslice Yaesu.
+
 ## v16 (22. 12. 2026)
 - GAIN od 0.1 do 2.0 po 0,1. Stupně 0.1 až 0.9 jsou jemně rozložené mezi zesílení 0,50 a 0,94.
 - Pod 64 barev GAIN od 0.4 do 2.0 po 0,2 a REF po 4.

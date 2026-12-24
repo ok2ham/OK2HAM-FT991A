@@ -1,38 +1,50 @@
-# Display (TFT), OK2HAM v16
+# Display (TFT), OK2HAM 1.23
 
 *[Česká verze](displej.md) · [Back to the overview](../README.en.md)*
 
-A waterfall up to 151 lines tall, 64 colours, and settings that survive power-off. Based on the original TFT V02-00.
+A waterfall up to 151 lines tall, 64 colours, a small S-meter, SWR and power shown as numbers while transmitting, and settings that survive power-off. Based on the original TFT V02-00.
 
 ![The tallest waterfall on an FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-The [web patcher](https://ok2ham.cz/ft991a_patcher.html) builds `TFT_OK2HAM_v16.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Hotovo** ("Done") means the result matches the released version byte for byte.
+The [web patcher](https://ok2ham.cz/ft991a_patcher.html) builds `TFT_OK2HAM_1.23.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Hotovo** ("Done") means the result matches the released version byte for byte.
 
 ## Features
 
 - Four waterfall heights, switched by a tap.
 - 64 colours instead of 29, reducible to 32, 16, 8 or 4.
 - WF REF and WF GAIN right on the display. A change recolours the whole waterfall at once, not only new lines.
+- A small S-meter above the frequency whenever the large one is hidden. While transmitting, its scale follows METER.
+- SWR, power, voltage or current as a number next to the VFO label. The SWR colour shows at a glance whether it is fine.
+- The frequency turns red at high SWR.
 - REF, GAIN, the number of colours and the spectrum on/off setting are remembered after power-off.
-- Amber seven-segment frequency digits on a black background, and a cat on the start screen.
+- Amber seven-segment frequency digits or the original Yaesu digits, switched by a tap. There is a cat on the start screen.
+
+![Running waterfall and its four heights](obrazky/en/animace_vysky_vodopadu.gif)
+
+*Animations and pictures marked SIMULATION were rendered by the firmware code in a simulator, with artificial signals and readings. The waterfall speed was chosen for the animation and differs on the radio.*
+
+The four heights on a real radio (photos of v16, still without the small S-meter):
 
 ![Four waterfall heights](obrazky/en/vysky.jpg)
 
 | View | Waterfall with spectrum | Waterfall only |
 |---|---|---|
 | Original | 29 lines | |
-| 1. S-meter and buttons | 39 | 68 |
-| 2. No S-meter, buttons shown | 87 | 116 |
-| 3. S-meter shown, no buttons | 74 | 103 |
-| 4. Neither | 122 | 151 |
+| 1. Large S-meter and buttons | 39 | 68 |
+| 2. Small S-meter, buttons shown | 87 | 116 |
+| 3. Large S-meter, no buttons | 74 | 103 |
+| 4. Small S-meter, no buttons | 122 | 151 |
 
-With the S-meter hidden you cannot see power or SWR while transmitting.
+When the large S-meter is hidden, the small one appears above the frequency.
+
+![SPECTRUM, WATER FALL and F.WATERFALL modes](obrazky/en/animace_rezimy.gif)
 
 ## Controls
 
 | Action | Result |
 |---|---|
 | Tap the waterfall or spectrum | Next height |
+| Tap the frequency digits | Seven-segment or original Yaesu digits |
 | Hold the waterfall for 0.6 s | Opens or closes the yellow panel |
 | Tap the waterfall while the panel is open | Closes the panel and enlarges the waterfall |
 | WF REF and − / + | Shifts the waterfall colours and the spectrum, −20 to +20 in steps of 0.5 |
@@ -44,7 +56,9 @@ With the S-meter hidden you cannot see power or SWR while transmitting.
 
 ![The yellow WF REF and WF GAIN panel](obrazky/zluty_panel.jpg)
 
-Below 64 colours the steps are coarser (GAIN from 0.4 in steps of 0.2, REF in steps of 4), otherwise the settings would not fit into the memory. The waterfall height is not stored; the S-meter and buttons are always visible after power-on.
+Below 64 colours the steps are coarser (GAIN from 0.4 in steps of 0.2, REF in steps of 4), otherwise the settings would not fit into the memory. The waterfall height and the digit style are not stored; after power-on you always get the large S-meter, the buttons and seven-segment digits.
+
+![Seven-segment and original digits](obrazky/en/cislice.png)
 
 ### What REF and GAIN do
 
@@ -56,11 +70,41 @@ REF shifts the colour scale, GAIN compresses or stretches it. Below 1.0 the numb
 
 *The last two pictures were rendered by the firmware code in a simulator, using artificial signals.*
 
+## Small S-meter and numbers while transmitting
+
+The small S-meter sits between the VFO label and the clock when the large one is hidden and the waterfall is running. While transmitting it shows the quantity selected with the METER button, and for four of them also a number:
+
+![The small S-meter in receive and transmit](obrazky/en/animace_smetr.gif)
+
+| METER | Number | Colour |
+|---|---|---|
+| PO | power in watts, peak of the last 0.8 s | red |
+| SWR | 1.0 to 9.9 in steps of 0.1, `>10` from 10 up | depends on the value |
+| VDD | voltage in steps of 0.1 V | green |
+| ID | final stage current in whole amps | red |
+| ALC, COMP | no number, meter only | |
+
+![All scales of the small S-meter](obrazky/en/maly_smetr.png)
+
+- The first number is measured within 75 ms of keying and appears at the next redraw of the display.
+- The display derives watts from the power meter reading, so the accuracy depends on the alignment of the radio. It does not replace a wattmeter.
+- If a memory channel has a name, it takes up the same space and the small S-meter is not drawn. In memory mode the number is not drawn either, because the channel number is there.
+
+### SWR
+
+The small S-meter scale is stretched between 1 and 2, where it matters when tuning. The number and the bar share one colour: green up to 1.5, amber up to 2, orange up to 3 and red from 3.
+
+![SWR colours](obrazky/en/swr.png)
+
+With METER set to SWR, **the frequency turns red too** from 3.2 up. It returns to normal below 3.0 or when you release PTT. This also works with the large S-meter and in the SPECTRUM mode. With any other METER setting the display does not know the SWR, so the frequency stays as it is.
+
+![Red frequency at high SWR](obrazky/en/cervena_frekvence.png)
+
 ## Flashing the radio
 
 1. Switch the radio off, disconnect the antenna and all other cables, connect USB and switch on the external power supply.
 2. Hold `F(M-LIST)` + `BAND` + `MODE` and, while holding them, press and hold `[POWER]`. The display stays blank and the bar to the right of VFO-A lights **red**. If it lights green or the normal screen appears, do not continue.
-3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_v16.bin` with FileSelect and press Update once.
+3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.23.bin` with FileSelect and press Update once.
 4. Wait for **TFT firmware update complete.** Until then do not switch off or disconnect anything.
 5. Press OK, switch the radio off by holding `[POWER]`, choose End in TFW, unplug USB and switch the radio on normally.
 
@@ -71,11 +115,15 @@ To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has 
 | File | SHA-256 |
 |---|---|
 | Original `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_v16.bin` | `8869d8ff043a32f9bc80618d3eb5a681e4832848dbc921f4104379c8661eb9b8` |
+| `TFT_OK2HAM_1.23.bin` | `ef14566339abb47068c41d22fa4a83f25ba1cf3a7df0f646ab24267ab709e19c` |
 
 ## What has been tested
 
-Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off.
+Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off. All of this was verified with v16, which 1.23 is based on.
+
+Version 1.23 runs on the radio, including while tuning with the tuner. Switching the digits, the scale change of the small S-meter while transmitting, and the SWR number with its colours have been verified.
+
+**Not yet confirmed individually on a radio:** the power reading against a wattmeter, the VDD and ID numbers, and the red frequency. They work in the simulator.
 
 ## How it works
 

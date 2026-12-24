@@ -6,7 +6,7 @@ Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The rad
 
 | Modification | What you get | Yaesu base |
 |---|---|---|
-| **[Display](docs/displej.en.md)** | Waterfall up to 151 lines, 64 colours, REF and GAIN right on the display | TFT V02-00 |
+| **[Display](docs/displej.en.md)** | Waterfall up to 151 lines, 64 colours, small S-meter, SWR and power as numbers while transmitting | TFT V02-00 |
 | **[Noise reduction](docs/dnr.en.md)** | DNR based on the FTDX10, profiles for SSB and CW | DSP V01-12 |
 | **[Transmitter](docs/vysilac.en.md)** | Transmit on continuous 1.8–56 MHz, 137–164 and 420–470 MHz | MAIN V02-07 |
 
@@ -16,6 +16,10 @@ Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The rad
 > **An unlocked transmitter is not a permission to transmit.** Keep to the conditions of your licence.
 
 ![The tallest waterfall on an FT-991A](docs/obrazky/nejvetsi_vodopad.jpg)
+
+Tuning an antenna with display version 1.23 (simulation):
+
+![SWR drops while tuning and the colours change from red to green](docs/obrazky/en/animace_ladeni_swr.gif)
 
 ## How to get them
 
@@ -33,7 +37,7 @@ The page is in Czech, but there is little to do:
 
 | Modification | Yaesu package | Result | Flashing |
 |---|---|---|---|
-| Display | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_v16.bin` | [TFW](docs/displej.en.md#flashing-the-radio) |
+| Display | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.23.bin` | [TFW](docs/displej.en.md#flashing-the-radio) |
 | Noise reduction | `FT-991A DSP Firmware Version 01-12.zip` | `AH067_V112X.dat` | [FW-DSP](docs/dnr.en.md#flashing-the-radio) |
 | Transmitter | `FT-991A_MAIN_V0207.zip` | `AH067_V0207.SFL` | [YFSW024](docs/vysilac.en.md#flashing-the-radio) |
 

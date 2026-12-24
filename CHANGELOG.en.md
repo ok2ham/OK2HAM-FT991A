@@ -4,6 +4,16 @@
 
 Versions before v11 were experimental and are not described here.
 
+Starting with 1.23 the numbering is 1.23, 1.24 and so on. Versions v17 to v22 were working builds and were not released.
+
+## 1.23 (24 December 2026)
+New since v16:
+- A small S-meter above the frequency whenever the large one is hidden. While transmitting, its scale, label and colours follow METER.
+- A number next to the VFO label while transmitting: SWR in steps of 0.1, power in watts, voltage and current.
+- The SWR scale of the small S-meter is stretched between 1 and 2, with colours from green to red.
+- The frequency turns red from SWR 3.2 when METER is set to SWR.
+- Tapping the frequency switches between seven-segment and original Yaesu digits.
+
 ## v16 (22 December 2026)
 - GAIN from 0.1 to 2.0 in steps of 0.1. Steps 0.1 to 0.9 are finely spread between a gain of 0.50 and 0.94.
 - Below 64 colours, GAIN from 0.4 to 2.0 in steps of 0.2 and REF in steps of 4.
