@@ -96,6 +96,12 @@ The small S-meter scale is stretched between 1 and 2, where it matters when tuni
 
 ![SWR colours](obrazky/en/swr.png)
 
+This is how it looks on a real radio while tuning with the tuner at 3.773 MHz:
+
+[![Tuning with the tuner on the radio, SWR going down](obrazky/video_ladeni_tunerem.gif)](video/ladeni_tunerem.mp4)
+
+*This is an excerpt; the [full video](video/ladeni_tunerem.mp4) is 19 seconds long and has no sound. The number is an average over 0.4 s, so during fast tuning it briefly differs from the bar.*
+
 With METER set to SWR, **the frequency turns red too** from 3.2 up. It returns to normal below 3.0 or when you release PTT. This also works with the large S-meter and in the SPECTRUM mode. With any other METER setting the display does not know the SWR, so the frequency stays as it is.
 
 ![Red frequency at high SWR](obrazky/en/cervena_frekvence.png)

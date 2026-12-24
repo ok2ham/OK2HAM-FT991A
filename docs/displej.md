@@ -96,6 +96,12 @@ Stupnice malého S-metru je roztažená mezi 1 a 2, kde na tom při ladění zá
 
 ![Barvy SWR](obrazky/swr.png)
 
+Takhle to vypadá na skutečném rádiu při ladění tunerem na 3,773 MHz:
+
+[![Ladění tunerem na rádiu, SWR klesá](obrazky/video_ladeni_tunerem.gif)](video/ladeni_tunerem.mp4)
+
+*Ukázka je zkrácená, [celé video](video/ladeni_tunerem.mp4) má 19 sekund a je bez zvuku. Číslo je průměr za 0,4 s, proto se při rychlém ladění na okamžik liší od proužku.*
+
 S METER na SWR od hodnoty 3.2 **zčervená i frekvence**. Vrátí se pod 3.0 nebo po puštění PTT. Funguje to i s velkým S-metrem a v režimu SPECTRUM. S jinou volbou METER displej SWR nezná, takže frekvence nezčervená.
 
 ![Červená frekvence při vysokém SWR](obrazky/cervena_frekvence.png)
