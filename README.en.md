@@ -21,7 +21,7 @@ Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The rad
 
 ![The tallest waterfall on an FT-991A](docs/obrazky/nejvetsi_vodopad.jpg)
 
-Tuning an antenna with display version 1.23 (simulation):
+Tuning an antenna with the OK2HAM display (simulation):
 
 ![SWR drops while tuning and the colours change from red to green](docs/obrazky/en/animace_ladeni_swr.gif)
 
@@ -39,7 +39,7 @@ There is no ready-made firmware here, because it would contain Yaesu data. The *
 
 | Modification | Yaesu package | Result | Flashing |
 |---|---|---|---|
-| Display | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.23.bin` | [TFW](docs/displej.en.md#flashing-the-radio) |
+| Display | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.26.bin` | [TFW](docs/displej.en.md#flashing-the-radio) |
 | Noise reduction | `FT-991A DSP Firmware Version 01-12.zip` | `AH067_V112X.dat` | [FW-DSP](docs/dnr.en.md#flashing-the-radio) |
 | Transmitter | `FT-991A_MAIN_V0207.zip` | `AH067_V0207.SFL` | [YFSW024](docs/vysilac.en.md#flashing-the-radio) |
 

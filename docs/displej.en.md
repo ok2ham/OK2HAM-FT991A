@@ -1,4 +1,4 @@
-# Display (TFT), OK2HAM 1.23
+# Display (TFT), OK2HAM 1.26
 
 *[Česká verze](displej.md) · [Back to the overview](../README.en.md)*
 
@@ -6,13 +6,15 @@ A waterfall up to 151 lines tall, 64 colours, a small S-meter, SWR and power sho
 
 ![The tallest waterfall on an FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.23.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
+The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.26.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
 
 ## Compared with the original
 
 The original Yaesu V02-00 display is on the left, 1.23 on the right, with the same signal and readings. For the largest waterfall and for SWR, 1.23 is switched to the small S-meter, which the original does not have.
 
 ![The original Yaesu display and OK2HAM 1.23 side by side](obrazky/en/porovnani.png)
+
+*The pictures, animations and video on this page show version 1.23 or older. The display looks the same in version 1.26.*
 
 ## Features
 
@@ -116,7 +118,7 @@ With METER set to SWR, **the frequency turns red too** from 3.2 up. It returns t
 
 1. Switch the radio off, disconnect the antenna and all other cables, connect USB and switch on the external power supply.
 2. Hold `F(M-LIST)` + `BAND` + `MODE` and, while holding them, press and hold `[POWER]`. The display stays blank and the bar to the right of VFO-A lights **red**. If it lights green or the normal screen appears, do not continue.
-3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.23.bin` with FileSelect and press Update once.
+3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.26.bin` with FileSelect and press Update once.
 4. Wait for **TFT firmware update complete.** Until then do not switch off or disconnect anything.
 5. Press OK, switch the radio off by holding `[POWER]`, choose End in TFW, unplug USB and switch the radio on normally.
 
@@ -127,13 +129,13 @@ To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has 
 | File | SHA-256 |
 |---|---|
 | Original `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_1.23.bin` | `ef14566339abb47068c41d22fa4a83f25ba1cf3a7df0f646ab24267ab709e19c` |
+| `TFT_OK2HAM_1.26.bin` | `8b86a469b68504e170237589a0a8b90cb683e4afe62a0f29e97605155a0d0e00` |
 
 ## What has been tested
 
-Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off. All of this was verified with v16, which 1.23 is based on.
+Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off. All of this was verified with v16, which the newer versions are based on.
 
-Version 1.23 runs on the radio, including while tuning with the tuner. Switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers have been verified.
+With version 1.23, the following has been verified on the radio: tuning with the tuner, switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers. Version 1.26 runs on the radio and the small S-meter no longer flickers when the minute changes.
 
 **Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW.
 

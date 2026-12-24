@@ -6,6 +6,12 @@ Verze před v11 byly pokusné a tady popsané nejsou.
 
 Od verze 1.23 se čísluje 1.23, 1.24 a dál. Verze v17 až v22 byly pracovní a nevyšly.
 
+## 1.26 (24. 12. 2026)
+- Oprava: malý S-metr už při změně minuty neproblikne.
+- Tajné překvapení.
+
+Verze 1.24 a 1.25 byly pracovní a nevyšly.
+
 ## 1.23 (24. 12. 2026)
 Novinky proti v16:
 - Malý S-metr nad frekvencí, když je velký schovaný. Při vysílání se stupnice, název i barvy změní podle METER.

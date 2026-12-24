@@ -21,7 +21,7 @@ Neoficiální úpravy firmwaru transceiveru Yaesu **FT-991A**. Rádio má uvnit�
 
 ![Největší vodopád na FT-991A](docs/obrazky/nejvetsi_vodopad.jpg)
 
-Ladění antény s displejem 1.23 (simulace):
+Ladění antény s displejem OK2HAM (simulace):
 
 ![SWR při ladění klesá a barvy se mění z červené na zelenou](docs/obrazky/animace_ladeni_swr.gif)
 
@@ -39,7 +39,7 @@ Hotový firmware tu není, protože obsahuje data Yaesu. Složí ti ho **[univer
 
 | Úprava | Balík Yaesu | Výsledek | Postup nahrání |
 |---|---|---|---|
-| Displej | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.23.bin` | [TFW](docs/displej.md#nahrání-do-rádia) |
+| Displej | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.26.bin` | [TFW](docs/displej.md#nahrání-do-rádia) |
 | Potlačení šumu | `FT-991A DSP Firmware Version 01-12.zip` | `AH067_V112X.dat` | [FW-DSP](docs/dnr.md#nahrání-do-rádia) |
 | Vysílač | `FT-991A_MAIN_V0207.zip` | `AH067_V0207.SFL` | [YFSW024](docs/vysilac.md#nahrání-do-rádia) |
 
