@@ -32,7 +32,7 @@ Here the radio uses the output filter meant for 6 m. At 30 MHz it barely attenua
 
 ## How to get it
 
-The [web patcher](https://ok2ham.cz/ft991a_patcher.html) builds `AH067_V0207.SFL` from `FT-991A_MAIN_V0207.zip`; the steps are in the [overview](../README.en.md#how-to-get-them).
+The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `AH067_V0207.SFL` from `FT-991A_MAIN_V0207.zip`; the steps are in the [overview](../README.en.md#how-to-get-them).
 
 | File | [FIRM Version] | [CHECK SUM] |
 |---|---|---|
@@ -43,7 +43,7 @@ There is no SHA-256 for the modified file because the patcher writes today's dat
 
 ### Flashing the radio
 
-Back up the radio's settings first; the last steps reset it.
+Back up or write down the radio's memories and settings first; the reset at the end erases them.
 
 1. The modified file must be named exactly `AH067_V0207.SFL`; the program rejects any other name. The original has the same name, so keep it in a different folder.
 2. Switch off both the radio and the power supply and connect USB.

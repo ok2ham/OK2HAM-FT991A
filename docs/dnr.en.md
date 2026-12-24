@@ -21,7 +21,7 @@ The tables differ in levels 1 to 8 for smoothing and 1 to 4 for depth; the rest 
 | CW friendly | FTDX10, but levels 2 and 6 stay fast for CW | `0x00A60A73` |
 | CW optimized | Original smoothing, FTDX10 depth | `0x00A60803` |
 | Stock | Original Yaesu values, for going back | `0x00A608C7` |
-| Vlastní ("Custom") | Set every level yourself with sliders | depends on settings |
+| Custom | Set every level yourself with sliders | depends on settings |
 
 The patcher shows the checksum, so you can easily confirm that you got the right profile.
 
@@ -29,7 +29,7 @@ The patcher shows the checksum, so you can easily confirm that you got the right
 
 ## How to get it
 
-The [web patcher](https://ok2ham.cz/ft991a_patcher.html) builds `AH067_V112X.dat` from `FT-991A DSP Firmware Version 01-12.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). Choose the profile before downloading.
+The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `AH067_V112X.dat` from `FT-991A DSP Firmware Version 01-12.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). Choose the profile before downloading.
 
 **The radio will not show that the DSP is modified.** The version menu still says `DSP V01-12`. Only the "X" in the file name marks a modified file, so make a note of the profile you used.
 

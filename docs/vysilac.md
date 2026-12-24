@@ -43,7 +43,7 @@ SHA-256 upraveného souboru se neuvádí, protože patcher do hlavičky zapisuje
 
 ### Nahrání do rádia
 
-Nejdřív si zálohuj nastavení rádia, na konci se resetuje.
+Nejdřív si zálohuj nebo opiš paměti i nastavení rádia, reset na konci je smaže.
 
 1. Upravený soubor musí mít přesný název `AH067_V0207.SFL`, jiný program odmítne. Originál se jmenuje stejně, tak si ho ulož do jiné složky.
 2. Vypni rádio i napájecí zdroj a připoj USB.

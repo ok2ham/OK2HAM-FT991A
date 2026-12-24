@@ -6,7 +6,7 @@ A waterfall up to 151 lines tall, 64 colours, a small S-meter, SWR and power sho
 
 ![The tallest waterfall on an FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-The [web patcher](https://ok2ham.cz/ft991a_patcher.html) builds `TFT_OK2HAM_1.23.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Hotovo** ("Done") means the result matches the released version byte for byte.
+The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.23.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
 
 ## Compared with the original
 

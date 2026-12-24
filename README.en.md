@@ -23,16 +23,14 @@ Tuning an antenna with display version 1.23 (simulation):
 
 ## How to get them
 
-There is no ready-made firmware here, because it would contain Yaesu data. The **[universal patcher at ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html)** builds it from the original:
+There is no ready-made firmware here, because it would contain Yaesu data. The **[universal patcher at ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html?lang=en)** builds it from the original:
 
 ![The patcher handles all three firmwares](docs/obrazky/en/patcher.png)
 
-The page is in Czech, but there is little to do:
-
 1. Download the package for the modification you want from yaesu.com. The patcher page links to all three.
-2. Open the [patcher](https://ok2ham.cz/ft991a_patcher.html) and drop the ZIP onto the dashed box with the 📻 icon, or click the box and choose the file. There is no need to unpack it. The patcher recognises the package by itself. Everything runs in your browser and the file never leaves your computer.
-3. For noise reduction, choose a profile under **Profil DNR**.
-4. When a green message with **Hotovo** ("Done") appears, click **⬇ Stáhnout** ("Download").
+2. Open the [patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) and drop the ZIP onto the dashed box with the 📻 icon, or click the box and choose the file. There is no need to unpack it. The patcher recognises the package by itself. Everything runs in your browser and the file never leaves your computer.
+3. For noise reduction, choose a profile under **DNR profile**.
+4. When a green message with **Done** appears, click **⬇ Download**.
 5. Flash the file with the program from the Yaesu package. Each firmware has its own program and key combination:
 
 | Modification | Yaesu package | Result | Flashing |
