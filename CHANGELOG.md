@@ -6,6 +6,9 @@ Verze před v11 byly pokusné a tady popsané nejsou.
 
 Od verze 1.23 se čísluje 1.23, 1.24 a dál. Verze v17 až v22 byly pracovní a nevyšly.
 
+## 1.27 (24. 12. 2026)
+- Na úvodní obrazovce je vedle podpisu OK2HAM číslo verze.
+
 ## 1.26 (24. 12. 2026)
 - Oprava: malý S-metr už při změně minuty neproblikne.
 - Tajné překvapení.

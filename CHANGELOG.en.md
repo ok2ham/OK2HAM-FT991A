@@ -6,6 +6,9 @@ Versions before v11 were experimental and are not described here.
 
 Starting with 1.23 the numbering is 1.23, 1.24 and so on. Versions v17 to v22 were working builds and were not released.
 
+## 1.27 (24 December 2026)
+- The start screen shows the version number next to the OK2HAM signature.
+
 ## 1.26 (24 December 2026)
 - Fixed: the small S-meter no longer flickers when the minute changes.
 - A secret surprise.

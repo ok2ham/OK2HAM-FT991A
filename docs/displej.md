@@ -1,4 +1,4 @@
-# Displej (TFT), OK2HAM 1.26
+# Displej (TFT), OK2HAM 1.27
 
 *[English version](displej.en.md) · [Zpět na přehled](../README.md)*
 
@@ -6,7 +6,7 @@ Vodopád vysoký až 151 řádků, 64 barev, malý S-metr, při vysílání SWR 
 
 ![Největší vodopád na FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-Soubor `TFT_OK2HAM_1.26.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
+Soubor `TFT_OK2HAM_1.27.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
 
 ## Porovnání s originálem
 
@@ -14,7 +14,7 @@ Vlevo původní displej Yaesu V02-00, vpravo 1.23 se stejným signálem i hodnot
 
 ![Původní displej Yaesu a OK2HAM 1.23 vedle sebe](obrazky/porovnani.png)
 
-*Obrázky, animace a video na této stránce jsou z verze 1.23 nebo starší. Ve verzi 1.26 vypadá displej stejně.*
+*Obrázky, animace a video na této stránce jsou z verze 1.23 nebo starší. Ve verzi 1.27 vypadá displej stejně, jen na úvodní obrazovce přibylo číslo verze.*
 
 ## Co umí
 
@@ -25,7 +25,7 @@ Vlevo původní displej Yaesu V02-00, vpravo 1.23 se stejným signálem i hodnot
 - SWR, výkon, napětí nebo proud číslem vedle VFO. Barva SWR hned ukáže, jestli je v pořádku.
 - Červená frekvence při vysokém SWR.
 - REF, GAIN, počet barev a zobrazení spektra se pamatují i po vypnutí.
-- Frekvence v jantarových sedmisegmentových číslicích nebo v originálních číslicích Yaesu, přepneš klepnutím. Na úvodní obrazovce je kočka.
+- Frekvence v jantarových sedmisegmentových číslicích nebo v originálních číslicích Yaesu, přepneš klepnutím. Na úvodní obrazovce je kočka a číslo verze.
 
 ![Tekoucí vodopád a čtyři výšky](obrazky/animace_vysky_vodopadu.gif)
 
@@ -118,7 +118,7 @@ S METER na SWR od hodnoty 3.2 **zčervená i frekvence**. Vrátí se pod 3.0 neb
 
 1. Vypni rádio, odpoj anténu i ostatní kabely, připoj USB a zapni externí zdroj.
 2. Drž `F(M-LIST)` + `BAND` + `MODE` a k tomu stiskni a podrž `[POWER]`. Displej zůstane prázdný a pruh vpravo u VFO-A svítí **červeně**. Když svítí zeleně nebo naběhne normální obrazovka, nepokračuj.
-3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_1.26.bin` a jednou stiskni Update.
+3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_1.27.bin` a jednou stiskni Update.
 4. Počkej na hlášku **TFT firmware update complete.** Do té doby nic nevypínej ani neodpojuj.
 5. Dej OK, vypni rádio podržením `[POWER]`, v TFW dej End, odpoj USB a zapni rádio normálně.
 
@@ -129,13 +129,13 @@ Zpátky se vrátíš stejně, jen nahraješ originální `TFT_AH067M_V02-00.bin`
 | Soubor | SHA-256 |
 |---|---|
 | Originál `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_1.26.bin` | `8b86a469b68504e170237589a0a8b90cb683e4afe62a0f29e97605155a0d0e00` |
+| `TFT_OK2HAM_1.27.bin` | `4eca0c7080735db8b93b9d6965a46592087bb2ac62375180cab7899f2a0bdda0` |
 
 ## Co je vyzkoušené
 
 Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na v16, ze které novější verze vycházejí.
 
-Na verzi 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Verze 1.26 na rádiu běží a malý S-metr při změně minuty už neproblikává.
+Na verzi 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od verze 1.26 malý S-metr při změně minuty neproblikává. Verze 1.27 na rádiu běží.
 
 **Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW.
 
