@@ -8,6 +8,12 @@ A waterfall up to 151 lines tall, 64 colours, a small S-meter, SWR and power sho
 
 The [web patcher](https://ok2ham.cz/ft991a_patcher.html) builds `TFT_OK2HAM_1.23.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Hotovo** ("Done") means the result matches the released version byte for byte.
 
+## Compared with the original
+
+The original Yaesu V02-00 display is on the left, 1.23 on the right, with the same signal and readings. For the largest waterfall and for SWR, 1.23 is switched to the small S-meter, which the original does not have.
+
+![The original Yaesu display and OK2HAM 1.23 side by side](obrazky/en/porovnani.png)
+
 ## Features
 
 - Four waterfall heights, switched by a tap.

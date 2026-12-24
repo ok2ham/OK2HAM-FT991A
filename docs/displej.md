@@ -8,6 +8,12 @@ Vodopád vysoký až 151 řádků, 64 barev, malý S-metr, při vysílání SWR 
 
 Soubor `TFT_OK2HAM_1.23.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
 
+## Porovnání s originálem
+
+Vlevo původní displej Yaesu V02-00, vpravo 1.23 se stejným signálem i hodnotami. U největší výšky a SWR je 1.23 přepnutá na malý S-metr, který originál nemá.
+
+![Původní displej Yaesu a OK2HAM 1.23 vedle sebe](obrazky/porovnani.png)
+
 ## Co umí
 
 - Čtyři výšky vodopádu, přepínají se klepnutím.
