@@ -6,6 +6,14 @@ Verze před v11 byly pokusné a tady popsané nejsou.
 
 Od verze 1.23 se čísluje 1.23, 1.24 a dál. Verze v17 až v22 byly pracovní a nevyšly.
 
+## 1.29 (24. 12. 2026)
+- Posun CLAR a frekvence VFO-B pod hlavní frekvencí mají stejné číslice jako VFO a přepínají se spolu s ním.
+- Volba číslic se pamatuje i po vypnutí. Výchozí jsou jantarové.
+- Po zapnutí je vždy vodopád se spektrem. F.WATERFALL v menu 115 zůstává, ale platí jen do vypnutí.
+- Kdo měl F.WATERFALL uložený, tomu po nahrání naskočí bílé číslice. Stačí jednou klepnout na frekvenci.
+
+Verze 1.28 byla pracovní a nevyšla.
+
 ## 1.27 (24. 12. 2026)
 - Na úvodní obrazovce je vedle podpisu OK2HAM číslo verze.
 

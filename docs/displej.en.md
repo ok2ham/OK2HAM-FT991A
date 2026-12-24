@@ -1,4 +1,4 @@
-# Display (TFT), OK2HAM 1.27
+# Display (TFT), OK2HAM 1.29
 
 *[Česká verze](displej.md) · [Back to the overview](../README.en.md)*
 
@@ -6,7 +6,7 @@ A waterfall up to 151 lines tall, 64 colours, a small S-meter, SWR and power sho
 
 ![The tallest waterfall on an FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.27.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
+The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.29.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
 
 ## Compared with the original
 
@@ -14,7 +14,7 @@ The original Yaesu V02-00 display is on the left, 1.23 on the right, with the sa
 
 ![The original Yaesu display and OK2HAM 1.23 side by side](obrazky/en/porovnani.png)
 
-*The pictures, animations and video on this page show version 1.23 or older. The display looks the same in version 1.27, except that the start screen now shows the version number.*
+*The pictures, animations and video on this page show version 1.23 or older; only the picture of the digits is from 1.29. Version 1.29 also shows the version number on the start screen, and the line below the main frequency, white in the older pictures, uses the same digits as the VFO.*
 
 ## Features
 
@@ -24,8 +24,8 @@ The original Yaesu V02-00 display is on the left, 1.23 on the right, with the sa
 - A small S-meter above the frequency whenever the large one is hidden. While transmitting, its scale follows METER.
 - SWR, power, voltage or current as a number next to the VFO label. The SWR colour shows at a glance whether it is fine.
 - The frequency turns red at high SWR.
-- REF, GAIN, the number of colours and the spectrum on/off setting are remembered after power-off.
-- Amber seven-segment frequency digits or the original Yaesu digits, switched by a tap. The start screen shows a cat and the version number.
+- REF, GAIN, the number of colours and the digit style are remembered after power-off.
+- Amber seven-segment frequency digits or the original Yaesu digits, switched by a tap. The VFO-B frequency and the CLAR offset below it use the same digits. The start screen shows a cat and the version number.
 
 ![Running waterfall and its four heights](obrazky/en/animace_vysky_vodopadu.gif)
 
@@ -52,7 +52,7 @@ When the large S-meter is hidden, the small one appears above the frequency.
 | Action | Result |
 |---|---|
 | Tap the waterfall or spectrum | Next height |
-| Tap the frequency digits | Seven-segment or original Yaesu digits |
+| Tap the frequency digits | Seven-segment or original Yaesu digits, also for VFO-B and CLAR |
 | Hold the waterfall for 0.6 s | Opens or closes the yellow panel |
 | Tap the waterfall while the panel is open | Closes the panel and enlarges the waterfall |
 | WF REF and − / + | Shifts the waterfall colours and the spectrum, −20 to +20 in steps of 0.5 |
@@ -60,11 +60,13 @@ When the large S-meter is hidden, the small one appears above the frequency.
 | WF GAIN and − / + | Colour gain, 0.1 to 2.0 in steps of 0.1 |
 | Hold − or + | The value keeps changing |
 | Hold WF GAIN | Number of colours: 64, 32, 16, 8, 4 and back to 64 |
-| Menu 115, tap the value | WATER FALL (with spectrum) or F.WATERFALL (without) |
+| Menu 115, tap the value | WATER FALL (with spectrum) or F.WATERFALL (without, until power-off) |
 
 ![The yellow WF REF and WF GAIN panel](obrazky/zluty_panel.jpg)
 
-Below 64 colours the steps are coarser (GAIN from 0.4 in steps of 0.2, REF in steps of 4), otherwise the settings would not fit into the memory. The waterfall height and the digit style are not stored; after power-on you always get the large S-meter, the buttons and seven-segment digits.
+Below 64 colours the steps are coarser (GAIN from 0.4 in steps of 0.2, REF in steps of 4), otherwise the settings would not fit into the memory. The digit style is saved 2 seconds after the tap; the default is amber seven-segment. The waterfall height and F.WATERFALL are not stored; after power-on you always get the large S-meter, the buttons and the waterfall with spectrum.
+
+**Upgrading from an older version:** REF, GAIN and the number of colours are kept. If F.WATERFALL was saved, the white original digits appear after flashing. Tap the frequency once and the amber digits will stay.
 
 ![Seven-segment and original digits](obrazky/en/cislice.png)
 
@@ -118,7 +120,7 @@ With METER set to SWR, **the frequency turns red too** from 3.2 up. It returns t
 
 1. Switch the radio off, disconnect the antenna and all other cables, connect USB and switch on the external power supply.
 2. Hold `F(M-LIST)` + `BAND` + `MODE` and, while holding them, press and hold `[POWER]`. The display stays blank and the bar to the right of VFO-A lights **red**. If it lights green or the normal screen appears, do not continue.
-3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.27.bin` with FileSelect and press Update once.
+3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.29.bin` with FileSelect and press Update once.
 4. Wait for **TFT firmware update complete.** Until then do not switch off or disconnect anything.
 5. Press OK, switch the radio off by holding `[POWER]`, choose End in TFW, unplug USB and switch the radio on normally.
 
@@ -129,13 +131,13 @@ To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has 
 | File | SHA-256 |
 |---|---|
 | Original `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_1.27.bin` | `4eca0c7080735db8b93b9d6965a46592087bb2ac62375180cab7899f2a0bdda0` |
+| `TFT_OK2HAM_1.29.bin` | `3e303899ca97bd6ed5aa18f8bbedd4c430dc36d70b3b70488f26791dd80488b6` |
 
 ## What has been tested
 
 Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off. All of this was verified with v16, which the newer versions are based on.
 
-With version 1.23, the following has been verified on the radio: tuning with the tuner, switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers. Since version 1.26 the small S-meter no longer flickers when the minute changes. Version 1.27 runs on the radio.
+With version 1.23, the following has been verified on the radio: tuning with the tuner, switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers. Since version 1.26 the small S-meter no longer flickers when the minute changes. With version 1.29 it has been verified on the radio that the digit style, REF and GAIN are remembered after power-off, and that the CLAR offset and the VFO-B frequency in SPLIT are amber.
 
 **Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW.
 

@@ -1,4 +1,4 @@
-# Displej (TFT), OK2HAM 1.27
+# Displej (TFT), OK2HAM 1.29
 
 *[English version](displej.en.md) · [Zpět na přehled](../README.md)*
 
@@ -6,7 +6,7 @@ Vodopád vysoký až 151 řádků, 64 barev, malý S-metr, při vysílání SWR 
 
 ![Největší vodopád na FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-Soubor `TFT_OK2HAM_1.27.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
+Soubor `TFT_OK2HAM_1.29.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
 
 ## Porovnání s originálem
 
@@ -14,7 +14,7 @@ Vlevo původní displej Yaesu V02-00, vpravo 1.23 se stejným signálem i hodnot
 
 ![Původní displej Yaesu a OK2HAM 1.23 vedle sebe](obrazky/porovnani.png)
 
-*Obrázky, animace a video na této stránce jsou z verze 1.23 nebo starší. Ve verzi 1.27 vypadá displej stejně, jen na úvodní obrazovce přibylo číslo verze.*
+*Obrázky, animace a video na této stránce jsou z verze 1.23 nebo starší, jen obrázek číslic je z 1.29. Ve verzi 1.29 je navíc číslo verze na úvodní obrazovce a stejné číslice jako VFO má i řádek pod hlavní frekvencí, který je na starších obrázcích bílý.*
 
 ## Co umí
 
@@ -24,8 +24,8 @@ Vlevo původní displej Yaesu V02-00, vpravo 1.23 se stejným signálem i hodnot
 - Malý S-metr nad frekvencí, když je velký schovaný. Při vysílání se stupnice změní podle METER.
 - SWR, výkon, napětí nebo proud číslem vedle VFO. Barva SWR hned ukáže, jestli je v pořádku.
 - Červená frekvence při vysokém SWR.
-- REF, GAIN, počet barev a zobrazení spektra se pamatují i po vypnutí.
-- Frekvence v jantarových sedmisegmentových číslicích nebo v originálních číslicích Yaesu, přepneš klepnutím. Na úvodní obrazovce je kočka a číslo verze.
+- REF, GAIN, počet barev a druh číslic se pamatují i po vypnutí.
+- Frekvence v jantarových sedmisegmentových číslicích nebo v originálních číslicích Yaesu, přepneš klepnutím. Stejné číslice má i frekvence VFO-B a posun CLAR pod ní. Na úvodní obrazovce je kočka a číslo verze.
 
 ![Tekoucí vodopád a čtyři výšky](obrazky/animace_vysky_vodopadu.gif)
 
@@ -52,7 +52,7 @@ Bez velkého S-metru se nad frekvencí ukáže malý.
 | Co uděláš | Co se stane |
 |---|---|
 | Klepneš na vodopád nebo spektrum | Další výška |
-| Klepneš na číslice frekvence | Sedmisegmentové nebo originální číslice Yaesu |
+| Klepneš na číslice frekvence | Sedmisegmentové nebo originální číslice Yaesu, i u VFO-B a CLAR |
 | Podržíš vodopád 0,6 s | Otevře nebo zavře se žlutý panel |
 | Klepneš na vodopád při otevřeném panelu | Panel se zavře a vodopád se zvětší |
 | WF REF a − / + | Posune barvy vodopádu i spektrum, −20 až +20 po 0,5 |
@@ -60,11 +60,13 @@ Bez velkého S-metru se nad frekvencí ukáže malý.
 | WF GAIN a − / + | Zesílení barev, 0.1 až 2.0 po 0,1 |
 | Podržíš − nebo + | Hodnota běží sama |
 | Podržíš WF GAIN | Počet barev 64, 32, 16, 8, 4 a zase 64 |
-| Menu 115, klepnutí na hodnotu | WATER FALL (se spektrem) nebo F.WATERFALL (bez něj) |
+| Menu 115, klepnutí na hodnotu | WATER FALL (se spektrem) nebo F.WATERFALL (bez něj, platí do vypnutí) |
 
 ![Žlutý panel WF REF a WF GAIN](obrazky/zluty_panel.jpg)
 
-Pod 64 barev jsou kroky hrubší, GAIN od 0.4 po 0,2 a REF po 4, jinak by se nastavení nevešlo do paměti. Výška vodopádu ani druh číslic se neukládá, po zapnutí jsou vždy vidět velký S-metr, tlačítka a sedmisegmentové číslice.
+Pod 64 barev jsou kroky hrubší, GAIN od 0.4 po 0,2 a REF po 4, jinak by se nastavení nevešlo do paměti. Druh číslic se uloží 2 sekundy po klepnutí, výchozí jsou jantarové sedmisegmentové. Výška vodopádu ani F.WATERFALL se neukládá, po zapnutí je vždy vidět velký S-metr, tlačítka a vodopád se spektrem.
+
+**Přechod ze starší verze:** REF, GAIN a počet barev zůstanou. Kdo měl uložený F.WATERFALL, tomu po nahrání naskočí bílé originální číslice. Stačí jednou klepnout na frekvenci a jantarové už zůstanou.
 
 ![Sedmisegmentové a originální číslice](obrazky/cislice.png)
 
@@ -118,7 +120,7 @@ S METER na SWR od hodnoty 3.2 **zčervená i frekvence**. Vrátí se pod 3.0 neb
 
 1. Vypni rádio, odpoj anténu i ostatní kabely, připoj USB a zapni externí zdroj.
 2. Drž `F(M-LIST)` + `BAND` + `MODE` a k tomu stiskni a podrž `[POWER]`. Displej zůstane prázdný a pruh vpravo u VFO-A svítí **červeně**. Když svítí zeleně nebo naběhne normální obrazovka, nepokračuj.
-3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_1.27.bin` a jednou stiskni Update.
+3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_1.29.bin` a jednou stiskni Update.
 4. Počkej na hlášku **TFT firmware update complete.** Do té doby nic nevypínej ani neodpojuj.
 5. Dej OK, vypni rádio podržením `[POWER]`, v TFW dej End, odpoj USB a zapni rádio normálně.
 
@@ -129,13 +131,13 @@ Zpátky se vrátíš stejně, jen nahraješ originální `TFT_AH067M_V02-00.bin`
 | Soubor | SHA-256 |
 |---|---|
 | Originál `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_1.27.bin` | `4eca0c7080735db8b93b9d6965a46592087bb2ac62375180cab7899f2a0bdda0` |
+| `TFT_OK2HAM_1.29.bin` | `3e303899ca97bd6ed5aa18f8bbedd4c430dc36d70b3b70488f26791dd80488b6` |
 
 ## Co je vyzkoušené
 
 Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na v16, ze které novější verze vycházejí.
 
-Na verzi 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od verze 1.26 malý S-metr při změně minuty neproblikává. Verze 1.27 na rádiu běží.
+Na verzi 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od verze 1.26 malý S-metr při změně minuty neproblikává. Na verzi 1.29 je na rádiu ověřené, že se druh číslic, REF a GAIN pamatují i po vypnutí, a jantarové číslo u CLAR i při SPLIT.
 
 **Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW.
 

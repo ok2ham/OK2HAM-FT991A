@@ -6,6 +6,14 @@ Versions before v11 were experimental and are not described here.
 
 Starting with 1.23 the numbering is 1.23, 1.24 and so on. Versions v17 to v22 were working builds and were not released.
 
+## 1.29 (24 December 2026)
+- The CLAR offset and the VFO-B frequency below the main frequency use the same digits as the VFO and switch together with it.
+- The digit style is remembered after power-off. The default is amber.
+- After power-on you always get the waterfall with spectrum. F.WATERFALL stays in menu 115, but only lasts until power-off.
+- If F.WATERFALL was saved, the white digits appear after flashing. Just tap the frequency once.
+
+Version 1.28 was a working build and was not released.
+
 ## 1.27 (24 December 2026)
 - The start screen shows the version number next to the OK2HAM signature.
 

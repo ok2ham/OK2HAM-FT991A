@@ -39,7 +39,7 @@ Hotový firmware tu není, protože obsahuje data Yaesu. Složí ti ho **[univer
 
 | Úprava | Balík Yaesu | Výsledek | Postup nahrání |
 |---|---|---|---|
-| Displej | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.27.bin` | [TFW](docs/displej.md#nahrání-do-rádia) |
+| Displej | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.29.bin` | [TFW](docs/displej.md#nahrání-do-rádia) |
 | Potlačení šumu | `FT-991A DSP Firmware Version 01-12.zip` | `AH067_V112X.dat` | [FW-DSP](docs/dnr.md#nahrání-do-rádia) |
 | Vysílač | `FT-991A_MAIN_V0207.zip` | `AH067_V0207.SFL` | [YFSW024](docs/vysilac.md#nahrání-do-rádia) |
 
