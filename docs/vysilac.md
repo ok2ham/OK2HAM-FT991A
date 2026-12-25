@@ -60,7 +60,7 @@ Nejdřív si zálohuj nebo opiš paměti i nastavení rádia, reset na konci je 
 3. Drž `TXW` + `SPLIT` pod VFO a zapni napájecí zdroj. Na `[POWER]` nesahej. Rádio zůstane zhasnuté, to je správně.
 4. V programu `YFSW024.exe` z balíku Yaesu vyber přes Configure COM port a přes Browse soubor `AH067_V0207.SFL`.
 5. Zkontroluj PRODUCT NAME `FT-991A` a [CHECK SUM] `036D3CC5`, stiskni WRITE a počkej na dokončení. Zápis nepřerušuj.
-6. Vypni rádio a zapni ho podržením `[POWER]` + `F(M-LIST)`. Tím se resetuje.
+6. Po hlášce **OK?** klikni na OK, vypni napájecí zdroj, odpoj USB a zdroj zase zapni. Pak drž `F(M-LIST)` a k tomu stiskni a podrž `[POWER]`. Tím se rádio zapne a resetuje.
 7. Verzi zkontroluješ tak, že rádio vypneš a zapneš ho s podrženými `A=B` + `A/B`. U MAIN má být `OK2HAM 1.2`. Displej a DSP tam mají i po úpravě původní čísla Yaesu.
 
 Zpátky se vrátíš stejně, jen nahraješ originální `AH067_V0207.SFL`. Ani tehdy nevynechej reset, starší MAIN uložené rozsahy 5, 10 a 20 kHz nezná.

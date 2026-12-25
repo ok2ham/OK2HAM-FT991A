@@ -60,7 +60,7 @@ Back up or write down the radio's memories and settings first; the reset at the 
 3. Hold `TXW` + `SPLIT` below the VFO knob and switch on the power supply. Do not touch `[POWER]`. The radio stays dark, which is correct.
 4. In `YFSW024.exe` from the Yaesu package choose the COM port under Configure and select `AH067_V0207.SFL` with Browse.
 5. Check that PRODUCT NAME is `FT-991A` and [CHECK SUM] is `036D3CC5`, press WRITE and wait until it finishes. Do not interrupt the write.
-6. Switch the radio off, then switch it on by holding `[POWER]` + `F(M-LIST)`. This resets it.
+6. When **OK?** appears, click OK, switch off the power supply, unplug USB and switch the supply on again. Then hold `F(M-LIST)` and, while holding it, press and hold `[POWER]`. This switches the radio on and resets it.
 7. To check the version, switch the radio off and switch it on while holding `A=B` + `A/B`. MAIN should show `OK2HAM 1.2`. The display and DSP keep their original Yaesu numbers there even when modified.
 
 To go back, flash the original `AH067_V0207.SFL` the same way. Do not skip the reset then either: an older MAIN does not know the stored 5, 10 and 20 kHz spans.
