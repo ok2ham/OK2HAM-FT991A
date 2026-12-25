@@ -8,11 +8,11 @@
 
 Neoficiální úpravy firmwaru transceiveru Yaesu **FT-991A**. Rádio má uvnitř tři nezávislé firmwary a každý má svou úpravu. Můžeš použít jednu, dvě nebo všechny tři.
 
-| Úprava | Co přinese | Základ Yaesu |
-|---|---|---|
-| **[Displej](docs/displej.md)** | Vodopád až 151 řádků, 64 barev, S-metr podle IARU, síla signálu v dBm, SWR a výkon číslem při vysílání | TFT V02-00 |
-| **[Potlačení šumu](docs/dnr.md)** | DNR podle FTDX10, profily pro SSB a CW | DSP V01-12 |
-| **[Vysílač](docs/vysilac.md)** | Vysílání souvisle 1,8–56 MHz, 137–164 a 420–470 MHz, rozsahy spektra 5, 10 a 20 kHz | MAIN V02-07 |
+| Úprava | Co přinese | Základ Yaesu | Verze OK2HAM |
+|---|---|---|---|
+| **[Displej](docs/displej.md)** | Vodopád až 151 řádků, 64 barev, S-metr podle IARU, síla signálu v dBm, SWR a výkon číslem při vysílání | TFT V02-00 | **displej (TFT) 1.34** |
+| **[Potlačení šumu](docs/dnr.md)** | DNR podle FTDX10, profily pro SSB a CW | DSP V01-12 | bez čísla |
+| **[Vysílač](docs/vysilac.md)** | Vysílání souvisle 1,8–56 MHz, 137–164 a 420–470 MHz, rozsahy spektra 5, 10 a 20 kHz | MAIN V02-07 | **MAIN OK2HAM 1.2** |
 
 **Rozsahy spektra 5, 10 a 20 kHz potřebují dvě úpravy najednou:** MAIN `OK2HAM 1.2` je zapne a displej od verze `1.30` k nim doplní popisky. [Víc o rozsazích](docs/displej.md#rozsahy-spektra-5-10-a-20-khz)
 

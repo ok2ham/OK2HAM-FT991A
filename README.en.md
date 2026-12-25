@@ -8,11 +8,11 @@
 
 Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The radio contains three independent firmwares and each has its own modification. You can use one, two or all three.
 
-| Modification | What you get | Yaesu base |
-|---|---|---|
-| **[Display](docs/displej.en.md)** | Waterfall up to 151 lines, 64 colours, IARU S-meter scale, signal level in dBm, SWR and power as numbers while transmitting | TFT V02-00 |
-| **[Noise reduction](docs/dnr.en.md)** | DNR based on the FTDX10, profiles for SSB and CW | DSP V01-12 |
-| **[Transmitter](docs/vysilac.en.md)** | Transmit on continuous 1.8–56 MHz, 137–164 and 420–470 MHz, spectrum spans of 5, 10 and 20 kHz | MAIN V02-07 |
+| Modification | What you get | Yaesu base | OK2HAM version |
+|---|---|---|---|
+| **[Display](docs/displej.en.md)** | Waterfall up to 151 lines, 64 colours, IARU S-meter scale, signal level in dBm, SWR and power as numbers while transmitting | TFT V02-00 | **display (TFT) 1.34** |
+| **[Noise reduction](docs/dnr.en.md)** | DNR based on the FTDX10, profiles for SSB and CW | DSP V01-12 | no number |
+| **[Transmitter](docs/vysilac.en.md)** | Transmit on continuous 1.8–56 MHz, 137–164 and 420–470 MHz, spectrum spans of 5, 10 and 20 kHz | MAIN V02-07 | **MAIN OK2HAM 1.2** |
 
 **The 5, 10 and 20 kHz spectrum spans need two modifications together:** MAIN `OK2HAM 1.2` enables them and display `1.30` or newer adds their labels. [More about the spans](docs/displej.en.md#spectrum-spans-of-5-10-and-20-khz)
 

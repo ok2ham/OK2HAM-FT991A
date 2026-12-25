@@ -10,11 +10,11 @@ The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2
 
 ## Compared with the original
 
-The original Yaesu V02-00 display is on the left, 1.34 on the right, with the same signal and readings. For the largest waterfall and for SWR, the large S-meter is switched off in 1.34 and only the small one at the top remains, which the original does not have.
+The original Yaesu V02-00 display is on the left, the OK2HAM 1.34 display on the right, with the same signal and readings. For the largest waterfall and for SWR, the large S-meter is switched off in display 1.34 and only the small one at the top remains, which the original does not have.
 
 ![The original Yaesu display and OK2HAM 1.34 side by side](obrazky/en/porovnani.png)
 
-*The drawn display previews and the animations come from a simulator running version 1.34. The photos, the video and the REF and GAIN pictures are from version 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
+*The drawn display previews and the animations come from a simulator running display 1.34. The photos, the video and the REF and GAIN pictures are from display 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
 
 ## Features
 
@@ -178,15 +178,15 @@ To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has 
 
 ## What has been tested
 
-Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off. All of this was verified with v16, which the newer versions are based on.
+Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off. All of this was verified with display v16, which the newer ones are based on.
 
-With version 1.23, the following has been verified on the radio: tuning with the tuner, switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers. Since version 1.26 the small S-meter no longer flickers when the minute changes. With version 1.29 it has been verified on the radio that the digit style, REF and GAIN are remembered after power-off, and that the CLAR offset and the VFO-B frequency in SPLIT are amber. With display 1.30 the 5, 10 and 20 kHz spectrum spans work on the radio. MAIN OK2HAM 1.2 runs on the radio.
+With display 1.23, the following has been verified on the radio: tuning with the tuner, switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers. Since display 1.26 the small S-meter no longer flickers when the minute changes. With display 1.29 it has been verified on the radio that the digit style, REF and GAIN are remembered after power-off, and that the CLAR offset and the VFO-B frequency in SPLIT are amber. With display 1.30 the 5, 10 and 20 kHz spectrum spans work on the radio. MAIN OK2HAM 1.2 runs on the radio.
 
-With version 1.34 it has been verified on the radio that the small S-meter stays on without flickering, also while transmitting in SSB, that the dBm is shown on scale Y as well, and that it comes back almost immediately after transmitting.
+With display 1.34 it has been verified on the radio that the small S-meter stays on without flickering, also while transmitting in SSB, that the dBm is shown on scale Y as well, and that it comes back almost immediately after transmitting.
 
-The scales and dBm have been verified with a signal generator on the working builds 1.32 and 1.33, which 1.34 is based on: scale I on 20 m, 2 m and 70 cm in SSB, on 2 m, 70 cm and 6 m in FM and at 125 MHz in AM, and scale P on 20 m. The reading was within 2 dB, except for 6 m FM with AMP2, where it was 3 dB too high; 1.34 corrects this. It has also been verified on the radio that scale I is remembered after power-off and that the dBm gives way to the METER reading while transmitting.
+The scales and dBm have been verified with a signal generator on the working display builds 1.32 and 1.33, which display 1.34 is based on: scale I on 20 m, 2 m and 70 cm in SSB, on 2 m, 70 cm and 6 m in FM and at 125 MHz in AM, and scale P on 20 m. The reading was within 2 dB, except for 6 m FM with AMP2, where it was 3 dB too high; display 1.34 corrects this. It has also been verified on the radio that scale I is remembered after power-off and that the dBm gives way to the METER reading while transmitting.
 
-**Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW, scales I and P on HF outside 20 m and on 6 m in SSB, the corrected reading on 6 m FM with AMP2, and, with version 1.34, the clock running overnight.
+**Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW, scales I and P on HF outside 20 m and on 6 m in SSB, the corrected reading on 6 m FM with AMP2, and, with display 1.34, the clock running overnight.
 
 ## How it works
 

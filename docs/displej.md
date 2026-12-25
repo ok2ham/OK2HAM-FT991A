@@ -10,11 +10,11 @@ Soubor `TFT_OK2HAM_1.34.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web p
 
 ## Porovnání s originálem
 
-Vlevo původní displej Yaesu V02-00, vpravo 1.34 se stejným signálem i hodnotami. U největší výšky a SWR je v 1.34 velký S-metr vypnutý a zůstává jen malý nahoře, který originál nemá.
+Vlevo původní displej Yaesu V02-00, vpravo displej OK2HAM 1.34 se stejným signálem i hodnotami. U největší výšky a SWR má displej 1.34 velký S-metr vypnutý a zůstává jen malý nahoře, který originál nemá.
 
 ![Původní displej Yaesu a OK2HAM 1.34 vedle sebe](obrazky/porovnani.png)
 
-*Kreslené náhledy displeje a animace jsou ze simulátoru s verzí 1.34. Fotky, video a obrázky REF a GAIN jsou z verze 1.23 nebo starší: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
+*Kreslené náhledy displeje a animace jsou ze simulátoru s displejem 1.34. Fotky, video a obrázky REF a GAIN jsou z displeje 1.23 nebo staršího: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
 
 ## Co umí
 
@@ -180,15 +180,15 @@ Zpátky se vrátíš stejně, jen nahraješ originální `TFT_AH067M_V02-00.bin`
 
 ## Co je vyzkoušené
 
-Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na v16, ze které novější verze vycházejí.
+Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na displeji v16, ze kterého novější vycházejí.
 
-Na verzi 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od verze 1.26 malý S-metr při změně minuty neproblikává. Na verzi 1.29 je na rádiu ověřené, že se druh číslic, REF a GAIN pamatují i po vypnutí, a jantarové číslo u CLAR i při SPLIT. S displejem 1.30 fungují na rádiu rozsahy spektra 5, 10 a 20 kHz. MAIN OK2HAM 1.2 na rádiu běží.
+Na displeji 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od displeje 1.26 malý S-metr při změně minuty neproblikává. Na displeji 1.29 je na rádiu ověřené, že se druh číslic, REF a GAIN pamatují i po vypnutí, a jantarové číslo u CLAR i při SPLIT. S displejem 1.30 fungují na rádiu rozsahy spektra 5, 10 a 20 kHz. MAIN OK2HAM 1.2 na rádiu běží.
 
-Na verzi 1.34 je na rádiu ověřené, že malý S-metr svítí bez problikávání i při vysílání v SSB, že je dBm i ve stupnici Y a že se po vysílání skoro hned vrátí.
+Na displeji 1.34 je na rádiu ověřené, že malý S-metr svítí bez problikávání i při vysílání v SSB, že je dBm i ve stupnici Y a že se po vysílání skoro hned vrátí.
 
-Stupnice a dBm jsou ověřené generátorem na pracovních verzích 1.32 a 1.33, ze kterých 1.34 vychází: stupnice I na 20 m, 2 m a 70 cm v SSB, na 2 m, 70 cm a 6 m ve FM a na 125 MHz v AM, stupnice P na 20 m. Údaj seděl do 2 dB, jen na 6 m FM s AMP2 byl o 3 dB vyšší a 1.34 to opravuje. Na rádiu je ověřené i to, že se stupnice I pamatuje po vypnutí a že se dBm při klíčování vymění za údaj METER.
+Stupnice a dBm jsou ověřené generátorem na pracovních displejích 1.32 a 1.33, ze kterých displej 1.34 vychází: stupnice I na 20 m, 2 m a 70 cm v SSB, na 2 m, 70 cm a 6 m ve FM a na 125 MHz v AM, stupnice P na 20 m. Údaj seděl do 2 dB, jen na 6 m FM s AMP2 byl o 3 dB vyšší a displej 1.34 to opravuje. Na rádiu je ověřené i to, že se stupnice I pamatuje po vypnutí a že se dBm při klíčování vymění za údaj METER.
 
-**Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW, stupnice I a P na KV mimo 20 m a na 6 m v SSB, oprava údaje na 6 m FM s AMP2 a na verzi 1.34 chod hodin přes noc.
+**Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW, stupnice I a P na KV mimo 20 m a na 6 m v SSB, oprava údaje na 6 m FM s AMP2 a na displeji 1.34 chod hodin přes noc.
 
 ## Jak to funguje
 
