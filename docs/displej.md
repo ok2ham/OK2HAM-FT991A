@@ -1,4 +1,4 @@
-# Displej (TFT), OK2HAM 1.29
+# Displej (TFT), OK2HAM 1.30
 
 *[English version](displej.en.md) · [Zpět na přehled](../README.md)*
 
@@ -6,7 +6,7 @@ Vodopád vysoký až 151 řádků, 64 barev, malý S-metr, při vysílání SWR 
 
 ![Největší vodopád na FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-Soubor `TFT_OK2HAM_1.29.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
+Soubor `TFT_OK2HAM_1.30.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
 
 ## Porovnání s originálem
 
@@ -14,7 +14,7 @@ Vlevo původní displej Yaesu V02-00, vpravo 1.23 se stejným signálem i hodnot
 
 ![Původní displej Yaesu a OK2HAM 1.23 vedle sebe](obrazky/porovnani.png)
 
-*Obrázky, animace a video na této stránce jsou z verze 1.23 nebo starší, jen obrázek číslic je z 1.29. Ve verzi 1.29 je navíc číslo verze na úvodní obrazovce a stejné číslice jako VFO má i řádek pod hlavní frekvencí, který je na starších obrázcích bílý.*
+*Obrázky, animace a video na této stránce jsou z verze 1.23 nebo starší, jen obrázek číslic je z 1.29 a obrázek rozsahů z 1.30. Ve verzi 1.30 je navíc číslo verze na úvodní obrazovce a stejné číslice jako VFO má i řádek pod hlavní frekvencí, který je na starších obrázcích bílý.*
 
 ## Co umí
 
@@ -24,6 +24,7 @@ Vlevo původní displej Yaesu V02-00, vpravo 1.23 se stejným signálem i hodnot
 - Malý S-metr nad frekvencí, když je velký schovaný. Při vysílání se stupnice změní podle METER.
 - SWR, výkon, napětí nebo proud číslem vedle VFO. Barva SWR hned ukáže, jestli je v pořádku.
 - Červená frekvence při vysokém SWR.
+- Popisky pro rozsahy spektra 5, 10 a 20 kHz, spolu s MAIN OK2HAM 1.2.
 - REF, GAIN, počet barev a druh číslic se pamatují i po vypnutí.
 - Frekvence v jantarových sedmisegmentových číslicích nebo v originálních číslicích Yaesu, přepneš klepnutím. Stejné číslice má i frekvence VFO-B a posun CLAR pod ní. Na úvodní obrazovce je kočka a číslo verze.
 
@@ -80,6 +81,19 @@ REF barevnou škálu posouvá, GAIN ji stlačuje nebo roztahuje. Pod 1.0 není �
 
 *Poslední dva obrázky vykreslil kód firmwaru v simulátoru, signály jsou umělé.*
 
+## Rozsahy spektra 5, 10 a 20 kHz
+
+Originál jde zúžit nejvýš na 50 kHz. Na FM to stačí, na KV je to moc hrubé. V menu 116 (SCP SPAN FREQ) teď jdou vybrat i rozsahy 5, 10 a 20 kHz.
+
+> [!IMPORTANT]
+> **Patří k sobě dva firmwary, nahraj oba:** [MAIN OK2HAM 1.2](vysilac.md) nové rozsahy v menu zapne a displej 1.30 k nim kreslí popisky v rozích. Se samotným displejem 1.30 se v menu neobjeví, se samotným MAIN budou bez popisků. Starší MAIN OK2HAM 1.1 je neumí.
+
+![Rozsahy 5, 10, 20 a 50 kHz s popisky](obrazky/rozsahy.png)
+
+Popisky nových rozsahů jsou jantarové, od 50 kHz výš zůstaly bílé od Yaesu. Užší rozsah obraz hlavně zvětší: blízké signály víc neoddělí, protože to určuje filtr v rádiu.
+
+MAIN OK2HAM 1.2 má také jako výchozí vodopád se spektrem. S originálním MAIN naskočí po resetu jen spektrum, vodopád pak zapneš v menu 115 volbou WATER FALL.
+
 ## Malý S-metr a číslo při vysílání
 
 Malý S-metr je mezi nápisem VFO a hodinami, když je velký schovaný a běží vodopád. Při vysílání ukazuje veličinu, kterou máš zvolenou tlačítkem METER, a u čtyř z nich i číslo:
@@ -120,9 +134,9 @@ S METER na SWR od hodnoty 3.2 **zčervená i frekvence**. Vrátí se pod 3.0 neb
 
 1. Vypni rádio, odpoj anténu i ostatní kabely, připoj USB a zapni externí zdroj.
 2. Drž `F(M-LIST)` + `BAND` + `MODE` a k tomu stiskni a podrž `[POWER]`. Displej zůstane prázdný a pruh vpravo u VFO-A svítí **červeně**. Když svítí zeleně nebo naběhne normální obrazovka, nepokračuj.
-3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_1.29.bin` a jednou stiskni Update.
+3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_1.30.bin` a jednou stiskni Update.
 4. Počkej na hlášku **TFT firmware update complete.** Do té doby nic nevypínej ani neodpojuj.
-5. Dej OK, vypni rádio podržením `[POWER]`, v TFW dej End, odpoj USB a zapni rádio normálně.
+5. Dej OK, vypni rádio podržením `[POWER]`, v TFW dej End, odpoj USB a zapni rádio normálně. Číslo 1.30 uvidíš na úvodní obrazovce. Obrazovka verzí (`A=B` + `A/B`) ukazuje u displeje dál původní číslo Yaesu.
 
 Zpátky se vrátíš stejně, jen nahraješ originální `TFT_AH067M_V02-00.bin`. Obnovu displeje po přerušeném zápisu nikdo neověřil a oprava může znamenat otevřít rádio.
 
@@ -131,13 +145,13 @@ Zpátky se vrátíš stejně, jen nahraješ originální `TFT_AH067M_V02-00.bin`
 | Soubor | SHA-256 |
 |---|---|
 | Originál `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_1.29.bin` | `3e303899ca97bd6ed5aa18f8bbedd4c430dc36d70b3b70488f26791dd80488b6` |
+| `TFT_OK2HAM_1.30.bin` | `a97f019f41dc0246f6822c56434b51cba089bcaf033a9dca85d84deba24584cb` |
 
 ## Co je vyzkoušené
 
 Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na v16, ze které novější verze vycházejí.
 
-Na verzi 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od verze 1.26 malý S-metr při změně minuty neproblikává. Na verzi 1.29 je na rádiu ověřené, že se druh číslic, REF a GAIN pamatují i po vypnutí, a jantarové číslo u CLAR i při SPLIT.
+Na verzi 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od verze 1.26 malý S-metr při změně minuty neproblikává. Na verzi 1.29 je na rádiu ověřené, že se druh číslic, REF a GAIN pamatují i po vypnutí, a jantarové číslo u CLAR i při SPLIT. S displejem 1.30 fungují na rádiu rozsahy spektra 5, 10 a 20 kHz. MAIN OK2HAM 1.2 na rádiu běží.
 
 **Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW.
 

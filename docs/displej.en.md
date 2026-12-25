@@ -1,4 +1,4 @@
-# Display (TFT), OK2HAM 1.29
+# Display (TFT), OK2HAM 1.30
 
 *[Česká verze](displej.md) · [Back to the overview](../README.en.md)*
 
@@ -6,7 +6,7 @@ A waterfall up to 151 lines tall, 64 colours, a small S-meter, SWR and power sho
 
 ![The tallest waterfall on an FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.29.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
+The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.30.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
 
 ## Compared with the original
 
@@ -14,7 +14,7 @@ The original Yaesu V02-00 display is on the left, 1.23 on the right, with the sa
 
 ![The original Yaesu display and OK2HAM 1.23 side by side](obrazky/en/porovnani.png)
 
-*The pictures, animations and video on this page show version 1.23 or older; only the picture of the digits is from 1.29. Version 1.29 also shows the version number on the start screen, and the line below the main frequency, white in the older pictures, uses the same digits as the VFO.*
+*The pictures, animations and video on this page show version 1.23 or older; only the picture of the digits is from 1.29 and the picture of the spans from 1.30. Version 1.30 also shows the version number on the start screen, and the line below the main frequency, white in the older pictures, uses the same digits as the VFO.*
 
 ## Features
 
@@ -24,6 +24,7 @@ The original Yaesu V02-00 display is on the left, 1.23 on the right, with the sa
 - A small S-meter above the frequency whenever the large one is hidden. While transmitting, its scale follows METER.
 - SWR, power, voltage or current as a number next to the VFO label. The SWR colour shows at a glance whether it is fine.
 - The frequency turns red at high SWR.
+- Labels for the 5, 10 and 20 kHz spectrum spans, together with MAIN OK2HAM 1.2.
 - REF, GAIN, the number of colours and the digit style are remembered after power-off.
 - Amber seven-segment frequency digits or the original Yaesu digits, switched by a tap. The VFO-B frequency and the CLAR offset below it use the same digits. The start screen shows a cat and the version number.
 
@@ -80,6 +81,19 @@ REF shifts the colour scale, GAIN compresses or stretches it. Below 1.0 the numb
 
 *The last two pictures were rendered by the firmware code in a simulator, using artificial signals.*
 
+## Spectrum spans of 5, 10 and 20 kHz
+
+The narrowest span of the original is 50 kHz. That is fine for FM but too coarse for HF. Menu 116 (SCP SPAN FREQ) now also offers 5, 10 and 20 kHz.
+
+> [!IMPORTANT]
+> **Two firmwares belong together, flash both:** [MAIN OK2HAM 1.2](vysilac.en.md) enables the new spans in the menu and display 1.30 draws their labels in the corners. With display 1.30 alone they do not appear in the menu; with MAIN alone they have no labels. The older MAIN OK2HAM 1.1 does not support them.
+
+![The 5, 10, 20 and 50 kHz spans with labels](obrazky/en/rozsahy.png)
+
+The labels of the new spans are amber; from 50 kHz up they remain white as made by Yaesu. A narrower span mainly magnifies the picture: it does not separate close signals any better, because that is set by the filter in the radio.
+
+MAIN OK2HAM 1.2 also makes the waterfall with spectrum the default. With the original MAIN only the spectrum appears after a reset; switch the waterfall on in menu 115 by choosing WATER FALL.
+
 ## Small S-meter and numbers while transmitting
 
 The small S-meter sits between the VFO label and the clock when the large one is hidden and the waterfall is running. While transmitting it shows the quantity selected with the METER button, and for four of them also a number:
@@ -120,9 +134,9 @@ With METER set to SWR, **the frequency turns red too** from 3.2 up. It returns t
 
 1. Switch the radio off, disconnect the antenna and all other cables, connect USB and switch on the external power supply.
 2. Hold `F(M-LIST)` + `BAND` + `MODE` and, while holding them, press and hold `[POWER]`. The display stays blank and the bar to the right of VFO-A lights **red**. If it lights green or the normal screen appears, do not continue.
-3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.29.bin` with FileSelect and press Update once.
+3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.30.bin` with FileSelect and press Update once.
 4. Wait for **TFT firmware update complete.** Until then do not switch off or disconnect anything.
-5. Press OK, switch the radio off by holding `[POWER]`, choose End in TFW, unplug USB and switch the radio on normally.
+5. Press OK, switch the radio off by holding `[POWER]`, choose End in TFW, unplug USB and switch the radio on normally. The number 1.30 appears on the start screen. The version screen (`A=B` + `A/B`) still shows the original Yaesu number for the display.
 
 To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has verified how to recover the display after an interrupted write, and a repair may mean opening the radio.
 
@@ -131,13 +145,13 @@ To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has 
 | File | SHA-256 |
 |---|---|
 | Original `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_1.29.bin` | `3e303899ca97bd6ed5aa18f8bbedd4c430dc36d70b3b70488f26791dd80488b6` |
+| `TFT_OK2HAM_1.30.bin` | `a97f019f41dc0246f6822c56434b51cba089bcaf033a9dca85d84deba24584cb` |
 
 ## What has been tested
 
 Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after switching the radio off and on, transmitting with the panel open, the SPECTRUM mode (menu 115), and the clock. The clock and the display settings also survived a whole night with the 13.8 V supply switched off. All of this was verified with v16, which the newer versions are based on.
 
-With version 1.23, the following has been verified on the radio: tuning with the tuner, switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers. Since version 1.26 the small S-meter no longer flickers when the minute changes. With version 1.29 it has been verified on the radio that the digit style, REF and GAIN are remembered after power-off, and that the CLAR offset and the VFO-B frequency in SPLIT are amber.
+With version 1.23, the following has been verified on the radio: tuning with the tuner, switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers. Since version 1.26 the small S-meter no longer flickers when the minute changes. With version 1.29 it has been verified on the radio that the digit style, REF and GAIN are remembered after power-off, and that the CLAR offset and the VFO-B frequency in SPLIT are amber. With display 1.30 the 5, 10 and 20 kHz spectrum spans work on the radio. MAIN OK2HAM 1.2 runs on the radio.
 
 **Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW.
 

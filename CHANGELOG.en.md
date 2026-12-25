@@ -1,10 +1,25 @@
-# Version history of the display firmware
+# Version history
 
 *[Česká verze](CHANGELOG.md)*
 
-Versions before v11 were experimental and are not described here.
+Versions without a label are the display (TFT); the main firmware is marked MAIN.
+
+Display versions before v11 were experimental and are not described here.
 
 Starting with 1.23 the numbering is 1.23, 1.24 and so on. Versions v17 to v22 were working builds and were not released.
+
+## 1.30 and MAIN OK2HAM 1.2 (25 December 2026)
+
+**The new spectrum spans need both firmwares.** MAIN OK2HAM 1.2 enables them in the menu, display 1.30 draws their labels.
+
+Display 1.30:
+- Amber corner labels for the 5, 10 and 20 kHz spans, in the waterfall and in SPECTRUM.
+
+MAIN OK2HAM 1.2:
+- Menu 116 now offers spectrum spans of 5, 10 and 20 kHz.
+- The waterfall with spectrum is the default after a reset (menu 115).
+- The transmitter modification is unchanged. Reset the radio after flashing, as before.
+- The radio shows it as OK2HAM 1.2; the previous release (1.1, transmitter unlock) shows just OK2HAM.
 
 ## 1.29 (24 December 2026)
 - The CLAR offset and the VFO-B frequency below the main frequency use the same digits as the VFO and switch together with it.

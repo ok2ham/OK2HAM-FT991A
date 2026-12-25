@@ -1,10 +1,25 @@
-# Historie verzí displeje
+# Historie verzí
 
 *[English version](CHANGELOG.en.md)*
 
-Verze před v11 byly pokusné a tady popsané nejsou.
+Verze bez označení jsou displej (TFT), u hlavního firmwaru je napsané MAIN.
+
+Verze displeje před v11 byly pokusné a tady popsané nejsou.
 
 Od verze 1.23 se čísluje 1.23, 1.24 a dál. Verze v17 až v22 byly pracovní a nevyšly.
+
+## 1.30 a MAIN OK2HAM 1.2 (25. 12. 2026)
+
+**Nové rozsahy spektra potřebují oba firmwary.** MAIN OK2HAM 1.2 je zapne v menu, displej 1.30 k nim kreslí popisky.
+
+Displej 1.30:
+- Jantarové popisky v rozích pro rozsahy 5, 10 a 20 kHz, ve vodopádu i ve SPECTRU.
+
+MAIN OK2HAM 1.2:
+- V menu 116 přibyly rozsahy spektra 5, 10 a 20 kHz.
+- Po resetu je výchozí vodopád se spektrem (menu 115).
+- Úprava vysílače se nemění. Po nahrání je potřeba reset jako dřív.
+- V rádiu se hlásí jako OK2HAM 1.2, předchozí vydání (1.1, odemčení vysílače) jen jako OK2HAM.
 
 ## 1.29 (24. 12. 2026)
 - Posun CLAR a frekvence VFO-B pod hlavní frekvencí mají stejné číslice jako VFO a přepínají se spolu s ním.
