@@ -2,9 +2,9 @@
 
 *[Česká verze](README.md)*
 
-[![Video on YouTube: the FT-991A with OK2HAM firmware](docs/obrazky/video_youtube.jpg)](https://youtu.be/T9_QdSNTPKo)
+[![Video on YouTube: the FT-991A with OK2HAM firmware](docs/obrazky/video_youtube.jpg)](https://youtu.be/aOJwcpA8HZo)
 
-**▶ [Watch the video on YouTube](https://youtu.be/T9_QdSNTPKo)**: all three modifications in ten minutes, in English with English and Czech subtitles.
+**▶ [Watch the video on YouTube](https://youtu.be/aOJwcpA8HZo)**: all three modifications including display 1.34 in 15 minutes, in English with English and Czech subtitles.
 
 Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The radio contains three independent firmwares and each has its own modification. You can use one, two or all three.
 
