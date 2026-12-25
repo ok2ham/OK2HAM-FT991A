@@ -62,4 +62,6 @@ Texty, fotografie a obrázky v repozitáři patří OK2HAM, všechna práva vyhr
 
 **Design kočky v úvodní obrazovce je výslovně majetkem OK2HAM.** Je zakázáno ho jakkoli používat, upravovat a šířit mimo tento firmware.
 
+Do vydání displeje 1.34 (25. 12. 2026) je za projektem asi 42 hodin práce.
+
 73, OK2HAM
