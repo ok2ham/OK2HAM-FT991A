@@ -10,11 +10,11 @@ Neoficiální úpravy firmwaru transceiveru Yaesu **FT-991A**. Rádio má uvnit�
 
 | Úprava | Co přinese | Základ Yaesu |
 |---|---|---|
-| **[Displej](docs/displej.md)** | Vodopád až 151 řádků, 64 barev, malý S-metr, SWR a výkon číslem při vysílání | TFT V02-00 |
+| **[Displej](docs/displej.md)** | Vodopád až 151 řádků, 64 barev, S-metr podle IARU, síla signálu v dBm, SWR a výkon číslem při vysílání | TFT V02-00 |
 | **[Potlačení šumu](docs/dnr.md)** | DNR podle FTDX10, profily pro SSB a CW | DSP V01-12 |
 | **[Vysílač](docs/vysilac.md)** | Vysílání souvisle 1,8–56 MHz, 137–164 a 420–470 MHz, rozsahy spektra 5, 10 a 20 kHz | MAIN V02-07 |
 
-**Rozsahy spektra 5, 10 a 20 kHz potřebují dvě úpravy najednou:** MAIN `OK2HAM 1.2` je zapne a displej `1.30` k nim doplní popisky. [Víc o rozsazích](docs/displej.md#rozsahy-spektra-5-10-a-20-khz)
+**Rozsahy spektra 5, 10 a 20 kHz potřebují dvě úpravy najednou:** MAIN `OK2HAM 1.2` je zapne a displej od verze `1.30` k nim doplní popisky. [Víc o rozsazích](docs/displej.md#rozsahy-spektra-5-10-a-20-khz)
 
 > [!WARNING]
 > Úpravy jsou experimentální, nejsou od Yaesu a používáš je **na vlastní riziko**. Neoficiální firmware může rádio nenávratně poškodit a zaniká tím záruka. Jsou **jen pro FT-991A**, do FT-991 bez áčka nepatří.
@@ -41,7 +41,7 @@ Hotový firmware tu není, protože obsahuje data Yaesu. Složí ti ho **[univer
 
 | Úprava | Balík Yaesu | Výsledek | Postup nahrání |
 |---|---|---|---|
-| Displej | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.30.bin` | [TFW](docs/displej.md#nahrání-do-rádia) |
+| Displej | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.34.bin` | [TFW](docs/displej.md#nahrání-do-rádia) |
 | Potlačení šumu | `FT-991A DSP Firmware Version 01-12.zip` | `AH067_V112X.dat` | [FW-DSP](docs/dnr.md#nahrání-do-rádia) |
 | Vysílač | `FT-991A_MAIN_V0207.zip` | `AH067_V0207.SFL` | [YFSW024](docs/vysilac.md#nahrání-do-rádia) |
 
@@ -49,8 +49,9 @@ Originální soubory si nech, budeš je potřebovat pro návrat.
 
 ## Víc informací
 
+- **Uživatelská příručka k displeji 1.34 (PDF):** [česky](https://ok2ham.cz/FT-991A_OK2HAM_1.34_navod_cs.pdf), [anglicky](https://ok2ham.cz/FT-991A_OK2HAM_1.34_manual_en.pdf)
 - [ok2ham.cz/ft991a](https://ok2ham.cz/ft991a): přehled všech úprav na webu
-- Články: [1. díl, vysílač](https://ok2ham.cz/novinky/73-experimentalni-fw-pro-ft991a), [2. díl, potlačení šumu](https://ok2ham.cz/novinky/74-experimentalni-fw-pro-ft991a-ii), [3. díl, displej](https://ok2ham.cz/novinky/75-experimentalni-fw-pro-ft991a-iii)
+- Články: [1. díl, vysílač](https://ok2ham.cz/novinky/73-experimentalni-fw-pro-ft991a), [2. díl, potlačení šumu](https://ok2ham.cz/novinky/74-experimentalni-fw-pro-ft991a-ii), [3. díl, displej](https://ok2ham.cz/novinky/75-experimentalni-fw-pro-ft991a-iii), [4. díl, S-metr a dBm](https://ok2ham.cz/novinky/79-experimentalni-fw-pro-ft991a-iv)
 - [Historie verzí](CHANGELOG.md)
 
 ## Práva a upozornění

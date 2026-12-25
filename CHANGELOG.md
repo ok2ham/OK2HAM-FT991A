@@ -8,6 +8,17 @@ Verze displeje před v11 byly pokusné a tady popsané nejsou.
 
 Od verze 1.23 se čísluje 1.23, 1.24 a dál. Verze v17 až v22 byly pracovní a nevyšly.
 
+## 1.34 (25. 12. 2026)
+- S-metr má tři stupnice: Y (Yaesu, výchozí), I (IARU) a P (IARU se ziskem předzesilovače). Přepneš je podržením frekvence na 2 sekundy, písmeno je vlevo od hodin. Y a I se pamatují i po vypnutí.
+- Při příjmu je vedle VFO síla signálu v dBm.
+- Malý S-metr nahoře je vidět pořád, i s velkým S-metrem a v menu.
+- Čísla +20, +40 a +60 na malém S-metru jsou červená, modrá se špatně četla.
+- Stupnice IARU a dBm fungují i v leteckém pásmu 118 až 137 MHz v AM.
+- S bílými číslicemi frekvence je bílé i dBm a písmeno stupnice.
+- Tajné překvapení zůstává.
+
+MAIN se nemění, dál platí OK2HAM 1.2. Verze 1.31 až 1.33 byly pracovní a nevyšly.
+
 ## 1.30 a MAIN OK2HAM 1.2 (25. 12. 2026)
 
 **Nové rozsahy spektra potřebují oba firmwary.** MAIN OK2HAM 1.2 je zapne v menu, displej 1.30 k nim kreslí popisky.

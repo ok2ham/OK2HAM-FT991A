@@ -8,6 +8,17 @@ Display versions before v11 were experimental and are not described here.
 
 Starting with 1.23 the numbering is 1.23, 1.24 and so on. Versions v17 to v22 were working builds and were not released.
 
+## 1.34 (25 December 2026)
+- The S-meter has three scales: Y (Yaesu, default), I (IARU) and P (IARU including the preamplifier gain). Hold the frequency for 2 seconds to change them; the letter is to the left of the clock. Y and I are remembered after power-off.
+- In receive, the signal level in dBm is shown next to the VFO label.
+- The small S-meter at the top is always visible, also with the large S-meter and in the menu.
+- The +20, +40 and +60 on the small S-meter are red, because blue was hard to read.
+- The IARU scale and dBm also work in the airband, 118 to 137 MHz in AM.
+- With white frequency digits the dBm and the scale letter are white too.
+- The secret surprise stays.
+
+MAIN is unchanged, OK2HAM 1.2 is still current. Versions 1.31 to 1.33 were working builds and were not released.
+
 ## 1.30 and MAIN OK2HAM 1.2 (25 December 2026)
 
 **The new spectrum spans need both firmwares.** MAIN OK2HAM 1.2 enables them in the menu, display 1.30 draws their labels.

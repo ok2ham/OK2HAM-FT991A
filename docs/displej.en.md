@@ -1,31 +1,33 @@
-# Display (TFT), OK2HAM 1.30
+# Display (TFT), OK2HAM 1.34
 
 *[Česká verze](displej.md) · [Back to the overview](../README.en.md)*
 
-A waterfall up to 151 lines tall, 64 colours, a small S-meter, SWR and power shown as numbers while transmitting, and settings that survive power-off. Based on the original TFT V02-00.
+A waterfall up to 151 lines tall, 64 colours, a small S-meter with an optional IARU scale, the signal level in dBm, SWR and power shown as numbers while transmitting, and settings that survive power-off. Based on the original TFT V02-00.
 
 ![The tallest waterfall on an FT-991A](obrazky/nejvetsi_vodopad.jpg)
 
-The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.30.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
+The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.34.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
 
 ## Compared with the original
 
-The original Yaesu V02-00 display is on the left, 1.23 on the right, with the same signal and readings. For the largest waterfall and for SWR, 1.23 is switched to the small S-meter, which the original does not have.
+The original Yaesu V02-00 display is on the left, 1.34 on the right, with the same signal and readings. For the largest waterfall and for SWR, the large S-meter is switched off in 1.34 and only the small one at the top remains, which the original does not have.
 
-![The original Yaesu display and OK2HAM 1.23 side by side](obrazky/en/porovnani.png)
+![The original Yaesu display and OK2HAM 1.34 side by side](obrazky/en/porovnani.png)
 
-*The pictures, animations and video on this page show version 1.23 or older; only the picture of the digits is from 1.29 and the picture of the spans from 1.30. Version 1.30 also shows the version number on the start screen, and the line below the main frequency, white in the older pictures, uses the same digits as the VFO.*
+*The drawn display previews and the animations come from a simulator running version 1.34. The photos, the video and the REF and GAIN pictures are from version 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
 
 ## Features
 
 - Four waterfall heights, switched by a tap.
 - 64 colours instead of 29, reducible to 32, 16, 8 or 4.
 - WF REF and WF GAIN right on the display. A change recolours the whole waterfall at once, not only new lines.
-- A small S-meter above the frequency whenever the large one is hidden. While transmitting, its scale follows METER.
+- The small S-meter at the top is always visible, also with the large one and in the menu. While transmitting, its scale follows METER.
+- Three S-meter scales: Yaesu, IARU, and IARU including the preamplifier gain.
+- The received signal level in dBm next to the VFO label.
 - SWR, power, voltage or current as a number next to the VFO label. The SWR colour shows at a glance whether it is fine.
 - The frequency turns red at high SWR.
 - Labels for the 5, 10 and 20 kHz spectrum spans, together with MAIN OK2HAM 1.2.
-- REF, GAIN, the number of colours and the digit style are remembered after power-off.
+- REF, GAIN, the number of colours, the digit style and the S-meter scale are remembered after power-off.
 - Amber seven-segment frequency digits or the original Yaesu digits, switched by a tap. The VFO-B frequency and the CLAR offset below it use the same digits. The start screen shows a cat and the version number.
 
 ![Running waterfall and its four heights](obrazky/en/animace_vysky_vodopadu.gif)
@@ -40,11 +42,11 @@ The four heights on a real radio (photos of v16, still without the small S-meter
 |---|---|---|
 | Original | 29 lines | |
 | 1. Large S-meter and buttons | 39 | 68 |
-| 2. Small S-meter, buttons shown | 87 | 116 |
+| 2. Small S-meter only, buttons shown | 87 | 116 |
 | 3. Large S-meter, no buttons | 74 | 103 |
-| 4. Small S-meter, no buttons | 122 | 151 |
+| 4. Small S-meter only, no buttons | 122 | 151 |
 
-When the large S-meter is hidden, the small one appears above the frequency.
+The small S-meter at the top stays in all four heights.
 
 ![SPECTRUM, WATER FALL and F.WATERFALL modes](obrazky/en/animace_rezimy.gif)
 
@@ -54,6 +56,7 @@ When the large S-meter is hidden, the small one appears above the frequency.
 |---|---|
 | Tap the waterfall or spectrum | Next height |
 | Tap the frequency digits | Seven-segment or original Yaesu digits, also for VFO-B and CLAR |
+| Hold the frequency for 2 s | Next S-meter scale, cycling through Y, I and P |
 | Hold the waterfall for 0.6 s | Opens or closes the yellow panel |
 | Tap the waterfall while the panel is open | Closes the panel and enlarges the waterfall |
 | WF REF and − / + | Shifts the waterfall colours and the spectrum, −20 to +20 in steps of 0.5 |
@@ -65,7 +68,7 @@ When the large S-meter is hidden, the small one appears above the frequency.
 
 ![The yellow WF REF and WF GAIN panel](obrazky/zluty_panel.jpg)
 
-Below 64 colours the steps are coarser (GAIN from 0.4 in steps of 0.2, REF in steps of 4), otherwise the settings would not fit into the memory. The digit style is saved 2 seconds after the tap; the default is amber seven-segment. The waterfall height and F.WATERFALL are not stored; after power-on you always get the large S-meter, the buttons and the waterfall with spectrum.
+Below 64 colours the steps are coarser (GAIN from 0.4 in steps of 0.2, REF in steps of 4), otherwise the settings would not fit into the memory. The digit style is saved 2 seconds after the tap; the default is amber seven-segment. The S-meter scale Y or I is saved the same way. There was no room left in the memory for P, so it comes back as I after power-on. The waterfall height and F.WATERFALL are not stored; after power-on you always get the large S-meter, the buttons and the waterfall with spectrum.
 
 **Upgrading from an older version:** REF, GAIN and the number of colours are kept. If F.WATERFALL was saved, the white original digits appear after flashing. Tap the frequency once and the amber digits will stay.
 
@@ -86,7 +89,7 @@ REF shifts the colour scale, GAIN compresses or stretches it. Below 1.0 the numb
 The narrowest span of the original is 50 kHz. That is fine for FM but too coarse for HF. Menu 116 (SCP SPAN FREQ) now also offers 5, 10 and 20 kHz.
 
 > [!IMPORTANT]
-> **Two firmwares belong together, flash both:** [MAIN OK2HAM 1.2](vysilac.en.md) enables the new spans in the menu and display 1.30 draws their labels in the corners. With display 1.30 alone they do not appear in the menu; with MAIN alone they have no labels. The older MAIN OK2HAM 1.1 does not support them.
+> **Two firmwares belong together, flash both:** [MAIN OK2HAM 1.2](vysilac.en.md) enables the new spans in the menu and the display from version 1.30 on draws their labels in the corners. With the display alone they do not appear in the menu; with MAIN alone they have no labels. The older MAIN OK2HAM 1.1 does not support them.
 
 ![The 5, 10, 20 and 50 kHz spans with labels](obrazky/en/rozsahy.png)
 
@@ -94,9 +97,35 @@ The labels of the new spans are amber; from 50 kHz up they remain white as made 
 
 MAIN OK2HAM 1.2 also makes the waterfall with spectrum the default. With the original MAIN only the spectrum appears after a reset; switch the waterfall on in menu 115 by choosing WATER FALL.
 
+## S-meter Y, I, P and the signal level in dBm
+
+The Yaesu S-meter reads higher when the preamplifier is on, and differently on each band and mode. The display can convert it to the IARU scale, and it shows the level in dBm next to the VFO label.
+
+**To change the scale, hold the frequency for 2 seconds.** Release it as soon as the letter to the left of the clock changes. It cycles through Y, I and P, for both the small and the large S-meter.
+
+![The same signal on the Y, I and P scales](obrazky/en/smetr_stupnice.png)
+
+| Letter | What the meter shows | Number in dBm |
+|---|---|---|
+| **Y** (default) | the Yaesu scale, unchanged | level at the antenna connector |
+| **I** | IARU, preamplifier and ATT compensated, the same signal always reads the same | level at the antenna connector |
+| **P** | IARU, but AMP1, AMP2 and ATT move the meter | level after the preamplifier and ATT |
+
+According to IARU, S9 is −73 dBm up to 30 MHz and −93 dBm above 30 MHz, and one S-unit is 6 dB.
+
+**Where it applies:** HF and 6 m, 2 m and 70 cm in SSB, CW, digital modes and FM, HF also in AM, and the airband 118 to 137 MHz in AM. Elsewhere the Yaesu scale stays, without a number. On 2 m, 70 cm and the airband I and P are the same, because there the radio does not report the preamplifier to the display.
+
+**Keep in mind:**
+
+- The conversion is based on signal generator measurements of a single FT-991A. Yours may differ by a few decibels; this is not a measuring instrument.
+- The display does not know about a reduced RF GAIN, and the number then reads higher than the real signal.
+- `<` before the number means a signal below the S-meter range, `>` above it. On 2 m FM the meter stops rising above −78 dBm.
+- In memory mode and in WIRES-X that place holds the channel number or DG-ID, so no dBm is shown. The scales still work there.
+- With white frequency digits the dBm and the letter are white too.
+
 ## Small S-meter and numbers while transmitting
 
-The small S-meter sits between the VFO label and the clock when the large one is hidden and the waterfall is running. While transmitting it shows the quantity selected with the METER button, and for four of them also a number:
+The small S-meter sits between the VFO label and the clock. It stays there with the large S-meter, in the menu, in the F menu and during band selection. While transmitting it shows the quantity selected with the METER button, and for four of them also a number in place of the dBm:
 
 ![The small S-meter in receive and transmit](obrazky/en/animace_smetr.gif)
 
@@ -112,7 +141,7 @@ The small S-meter sits between the VFO label and the clock when the large one is
 
 - The first number is measured within 75 ms of keying and appears at the next redraw of the display.
 - The display derives watts from the power meter reading, so the accuracy depends on the alignment of the radio. It does not replace a wattmeter.
-- If a memory channel has a name, it takes up the same space and the small S-meter is not drawn. In memory mode the number is not drawn either, because the channel number is there.
+- If a memory channel has a name, it takes up the same space and the small S-meter is not drawn. It is not shown on the keypads either. In memory mode the number is not drawn either, because the channel number is there.
 
 ### SWR
 
@@ -134,9 +163,9 @@ With METER set to SWR, **the frequency turns red too** from 3.2 up. It returns t
 
 1. Switch the radio off, disconnect the antenna and all other cables, connect USB and switch on the external power supply.
 2. Hold `F(M-LIST)` + `BAND` + `MODE` and, while holding them, press and hold `[POWER]`. The display stays blank and the bar to the right of VFO-A lights **red**. If it lights green or the normal screen appears, do not continue.
-3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.30.bin` with FileSelect and press Update once.
+3. In `TFW.exe` from the Yaesu package select the Enhanced COM port, choose `TFT_OK2HAM_1.34.bin` with FileSelect and press Update once.
 4. Wait for **TFT firmware update complete.** Until then do not switch off or disconnect anything.
-5. Press OK, switch the radio off by holding `[POWER]`, choose End in TFW, unplug USB and switch the radio on normally. The number 1.30 appears on the start screen. The version screen (`A=B` + `A/B`) still shows the original Yaesu number for the display.
+5. Press OK, switch the radio off by holding `[POWER]`, choose End in TFW, unplug USB and switch the radio on normally. The number 1.34 appears on the start screen. The version screen (`A=B` + `A/B`) still shows the original Yaesu number for the display.
 
 To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has verified how to recover the display after an interrupted write, and a repair may mean opening the radio.
 
@@ -145,7 +174,7 @@ To go back, flash the original `TFT_AH067M_V02-00.bin` the same way. Nobody has 
 | File | SHA-256 |
 |---|---|
 | Original `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_1.30.bin` | `a97f019f41dc0246f6822c56434b51cba089bcaf033a9dca85d84deba24584cb` |
+| `TFT_OK2HAM_1.34.bin` | `12b532dbf8c9b5e9fe9d79c3c51a7e5fcb7676434f28753f8b9d31fa7a729885` |
 
 ## What has been tested
 
@@ -153,7 +182,11 @@ Working on a real radio: the waterfall, WF REF and WF GAIN, settings kept after 
 
 With version 1.23, the following has been verified on the radio: tuning with the tuner, switching the digits, the scale change of the small S-meter while transmitting, the SWR number with its colours, the red frequency at high SWR, the power in watts, and the VDD and ID numbers. Since version 1.26 the small S-meter no longer flickers when the minute changes. With version 1.29 it has been verified on the radio that the digit style, REF and GAIN are remembered after power-off, and that the CLAR offset and the VFO-B frequency in SPLIT are amber. With display 1.30 the 5, 10 and 20 kHz spectrum spans work on the radio. MAIN OK2HAM 1.2 runs on the radio.
 
-**Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW.
+With version 1.34 it has been verified on the radio that the small S-meter stays on without flickering, also while transmitting in SSB, that the dBm is shown on scale Y as well, and that it comes back almost immediately after transmitting.
+
+The scales and dBm have been verified with a signal generator on the working builds 1.32 and 1.33, which 1.34 is based on: scale I on 20 m, 2 m and 70 cm in SSB, on 2 m, 70 cm and 6 m in FM and at 125 MHz in AM, and scale P on 20 m. The reading was within 2 dB, except for 6 m FM with AMP2, where it was 3 dB too high; 1.34 corrects this. It has also been verified on the radio that scale I is remembered after power-off and that the dBm gives way to the METER reading while transmitting.
+
+**Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW, scales I and P on HF outside 20 m and on 6 m in SSB, the corrected reading on 6 m FM with AMP2, and, with version 1.34, the clock running overnight.
 
 ## How it works
 
@@ -161,7 +194,7 @@ The display has its own SH-2A processor. It measures the signal level supplied b
 
 ![Signal path through the display](obrazky/en/cesta_signalu.png)
 
-The settings are stored in 12 spare bits of the S-35190A real-time clock on the display board. Without the supply they are kept by the same backup cell as the clock.
+The settings are stored in 13 spare bits of the S-35190A real-time clock on the display board. Without the supply they are kept by the same backup cell as the clock.
 
 ![The clock chip and its power supply](obrazky/en/schema_rtc.png)
 

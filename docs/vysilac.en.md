@@ -20,7 +20,7 @@ The receive ranges and the calibration of the radio do not change. Ten bytes unl
 
 New in version OK2HAM 1.2 (25 December 2026):
 
-- **Menu 116 (SCP SPAN FREQ):** spectrum spans of 5, 10 and 20 kHz. Their labels are drawn only by [display 1.30](displej.en.md#spectrum-spans-of-5-10-and-20-khz), **so flash both firmwares**.
+- **Menu 116 (SCP SPAN FREQ):** spectrum spans of 5, 10 and 20 kHz. Their labels are drawn by the [display from version 1.30 on](displej.en.md#spectrum-spans-of-5-10-and-20-khz), **so flash both firmwares**.
 - **Menu 115 (SCP DISPLAY MODE):** the default is WATER FALL instead of SPECTRUM, so the waterfall with spectrum appears after a reset.
 
 The transmitter modification is the same as in the previous version. That one is now numbered 1.1, but the radio shows it just as `OK2HAM`.

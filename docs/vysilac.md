@@ -20,7 +20,7 @@ Rozsahy příjmu ani kalibrace rádia se nemění. Vysílání odemyká 10 bajt�
 
 Ve verzi OK2HAM 1.2 (25. 12. 2026) je navíc:
 
-- **Menu 116 (SCP SPAN FREQ):** rozsahy spektra 5, 10 a 20 kHz. Popisky k nim kreslí až [displej 1.30](displej.md#rozsahy-spektra-5-10-a-20-khz), **nahraj proto oba firmwary**.
+- **Menu 116 (SCP SPAN FREQ):** rozsahy spektra 5, 10 a 20 kHz. Popisky k nim kreslí [displej od verze 1.30](displej.md#rozsahy-spektra-5-10-a-20-khz), **nahraj proto oba firmwary**.
 - **Menu 115 (SCP DISPLAY MODE):** výchozí je WATER FALL místo SPECTRUM, takže po resetu naskočí vodopád se spektrem.
 
 Úprava vysílače je stejná jako v předchozí verzi. Ta má teď číslo 1.1, v rádiu se ale hlásí jen `OK2HAM`.
