@@ -2,9 +2,7 @@
 
 *[Česká verze](nahrani.md) · [Back to the overview](../README.en.md)*
 
-The OK2HAM set has three parts that belong together: TFT display 2.3, MAIN 2.1 and DSP 2.1. **Flash all three from one ZIP.** With mixed versions, not everything described here may work.
-
-**Already have set 2.1?** Then flash only the [TFT display](#2-tft-display). MAIN and DSP have not changed; do not reset the radio, and your memories stay.
+The OK2HAM set has three parts that belong together: TFT display 2.3, MAIN 2.1 and DSP 2.1. **Always flash all three from one ZIP and reset the radio after MAIN.** With mixed versions, not everything described here may work.
 
 ## What to download
 
@@ -81,9 +79,7 @@ The modified DSP itself reports `V01-15`; the TFT display replaces that with `OK
 
 ## Upgrading from an older version
 
-- **From set 2.1** you only need to flash the TFT display. MAIN and DSP have not changed, no reset is needed and the memories stay.
-- **From Standard** (TFT display 1.34, MAIN OK2HAM 1.2) or anything older, flash all three parts.
-- **From Wide SSB** (TFT display 1.36, MAIN and DSP OK2HAM 1.3), do the same. The DSP file has not changed, so you can skip it unless you want a different DNR profile.
+- From any older version, flash all three parts.
 - Reset the radio every time you flash MAIN, also when upgrading from an older OK2HAM version. It erases the memories and menu settings, so write them down first.
 
 The separate Standard set is no longer released. If you do not want the extra width, there is nothing to set: according to the code, the radio has the normal SSB width after a reset, and the wide settings apply only once you choose them in the menu.

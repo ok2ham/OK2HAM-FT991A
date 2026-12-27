@@ -15,7 +15,7 @@ Neoficiální úpravy firmwaru transceiveru Yaesu **FT-991A**. Rádio má uvnit�
 | **[Vysílač (MAIN)](docs/vysilac.md)** | Vysílání souvisle 1,8–56 MHz, 137–164 a 420–470 MHz, rozsahy spektra 5, 10 a 20 kHz, volby pro široké SSB | MAIN V02-07 | **OK2HAM 2.1** |
 
 > [!IMPORTANT]
-> **Nahrávají se všechny tři části.** Patří k sobě a jedna bez druhé neumí všechno, co je tu popsané. Jen když už máš v rádiu sestavu 2.1, stačí nahrát TFT displej 2.3, bez resetu, a paměti zůstanou. [Jak je získat a nahrát](docs/nahrani.md)
+> **Nahrávají se vždycky všechny tři části a nakonec se dělá reset.** Patří k sobě a jedna bez druhé neumí všechno, co je tu popsané. [Jak je získat a nahrát](docs/nahrani.md)
 
 ## Široké SSB do 4 kHz
 

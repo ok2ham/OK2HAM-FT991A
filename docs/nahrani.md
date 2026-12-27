@@ -2,9 +2,7 @@
 
 *[English version](nahrani.en.md) · [Zpět na přehled](../README.md)*
 
-Sestava OK2HAM má tři části, které k sobě patří: TFT displej 2.3, MAIN 2.1 a DSP 2.1. **Nahraj všechny tři z jednoho ZIPu.** Se smíchanými verzemi nemusí fungovat všechno, co je tu popsané.
-
-**Už máš sestavu 2.1?** Pak stačí nahrát [TFT displej](#2-tft-displej). MAIN ani DSP se nezměnily, reset nedělej a paměti ti zůstanou.
+Sestava OK2HAM má tři části, které k sobě patří: TFT displej 2.3, MAIN 2.1 a DSP 2.1. **Nahraj vždycky všechny tři z jednoho ZIPu a po MAINu udělej reset.** Se smíchanými verzemi nemusí fungovat všechno, co je tu popsané.
 
 ## Co stáhnout
 
@@ -81,9 +79,7 @@ Upravené DSP samo hlásí `V01-15`, název `OK2HAM 2.1` k němu dopíše TFT di
 
 ## Přechod ze starší verze
 
-- **Ze sestavy 2.1** stačí nahrát TFT displej. MAIN ani DSP se nezměnily, reset potřeba není a paměti zůstanou.
-- **Ze Standardu** (TFT displej 1.34, MAIN OK2HAM 1.2) nebo ze starší verze nahraj všechny tři části.
-- **Ze Širokého SSB** (TFT displej 1.36, MAIN a DSP OK2HAM 1.3) taky. Soubor DSP je stejný jako dřív, takže ho můžeš vynechat, pokud nechceš jiný profil DNR.
+- Z každé starší verze nahraj všechny tři části.
 - Reset udělej po každém nahrání MAINu, i při přechodu ze starší verze OK2HAM. Smaže paměti i nastavení menu, takže si je opiš předem.
 
 Samostatná sestava Standard už se nevydává. Kdo širší pásmo nechce, nemusí nic nastavovat: podle kódu má rádio po resetu běžnou šířku SSB a široké volby se zapnou, až když si je vybereš v menu.

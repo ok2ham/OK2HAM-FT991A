@@ -15,7 +15,7 @@ Všechno, co je u starších verzí, má i ta dnešní, pokud to novější verz
 ## TFT displej 2.3 (27. 12. 2026)
 - Číslo v dBm a při vysílání SWR, výkon, napětí nebo proud je velkým písmem dole i ve VFO, nejen v pamětech. Na KV a 6 m zůstává nahoře, když je ve spodním řádku VFO-B nebo svítí SPLIT a CLAR zároveň.
 - Číslo v dBm rychleji zareaguje, když signál naskočí nebo zmizí.
-- Vysílač (MAIN) ani DSP se nemění, zůstávají OK2HAM 2.1. Ze sestavy 2.1 stačí nahrát TFT displej, bez resetu.
+- Vysílač (MAIN) ani DSP se nemění, zůstávají OK2HAM 2.1. Nahrávají se všechny tři části a po MAINu se dělá reset.
 
 ## Sestava OK2HAM 2.1: TFT displej 2.1, vysílač (MAIN) OK2HAM 2.1 a DSP OK2HAM 2.1 (27. 12. 2026)
 

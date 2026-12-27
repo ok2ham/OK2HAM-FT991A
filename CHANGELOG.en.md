@@ -15,7 +15,7 @@ The current versions contain everything listed under the older ones, unless a ne
 ## TFT display 2.3 (27 December 2026)
 - The dBm and, while transmitting, the SWR, power, voltage or current are in large digits in the lower line in VFO mode too, not only in memory channels. On HF and 6 m the number stays at the top when VFO-B is in the lower line or SPLIT and CLAR are both on.
 - The dBm number responds faster when a signal appears or disappears.
-- The transmitter (MAIN) and DSP do not change and stay at OK2HAM 2.1. From set 2.1 you only need to flash the TFT display, without a reset.
+- The transmitter (MAIN) and DSP do not change and stay at OK2HAM 2.1. Flash all three parts and reset the radio after MAIN.
 
 ## Set OK2HAM 2.1: TFT display 2.1, transmitter (MAIN) OK2HAM 2.1 and DSP OK2HAM 2.1 (27 December 2026)
 

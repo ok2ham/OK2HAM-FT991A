@@ -15,7 +15,7 @@ Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The rad
 | **[Transmitter (MAIN)](docs/vysilac.en.md)** | Transmit on continuous 1.8–56 MHz, 137–164 and 420–470 MHz, spectrum spans of 5, 10 and 20 kHz, settings for wide SSB | MAIN V02-07 | **OK2HAM 2.1** |
 
 > [!IMPORTANT]
-> **Flash all three parts.** They belong together, and one without the others cannot do everything described here. Only if the radio already has set 2.1, just the TFT display 2.3 is enough, without a reset, and the memories stay. [How to get and flash them](docs/nahrani.en.md)
+> **Always flash all three parts and finish with a reset.** They belong together, and one without the others cannot do everything described here. [How to get and flash them](docs/nahrani.en.md)
 
 ## Wide SSB up to 4 kHz
 
