@@ -4,13 +4,36 @@
 
 The radio has three firmwares, each with its own version numbers:
 
-| Firmware | What it does | Current version |
-|---|---|---|
-| **Display (TFT)** | screen, waterfall, S-meter | 1.34 |
-| **Transmitter (MAIN)** | transmitting, spectrum spans in the menu | OK2HAM 1.2 |
-| **Noise reduction (DSP)** | DNR profiles | no number, only the [profiles](docs/dnr.en.md#profiles) change |
+| Firmware | What it does | Standard | Wide SSB |
+|---|---|---|---|
+| **Display (TFT)** | screen, waterfall, S-meter | 1.34 | 1.36 |
+| **Transmitter (MAIN)** | transmitting, spectrum spans in the menu | OK2HAM 1.2 | OK2HAM 1.3 |
+| **Noise reduction (DSP)** | DNR profiles, SSB filters | no number, only the [profiles](docs/dnr.en.md#profiles) change | OK2HAM 1.3 |
+
+With Standard you choose what to flash. [Wide SSB](docs/siroke_ssb.en.md) needs all three parts.
 
 Displays before v11 were experimental and are not described here. Display v16 is followed by 1.23; displays v17 to v22 were working builds and were not released.
+
+## Wide SSB: display (TFT) 1.36, transmitter (MAIN) OK2HAM 1.3 and DSP OK2HAM 1.3 (27 December 2026)
+
+**A new set; all three firmwares have to be flashed.** Standard with display (TFT) 1.34 and transmitter (MAIN) OK2HAM 1.2 stays unchanged. Details are on the [Wide SSB](docs/siroke_ssb.en.md) page.
+
+Transmitter (MAIN) OK2HAM 1.3, for display (TFT) 1.36:
+- Menu 110 has the new settings MIC 4000 and USB 4000 for transmitting SSB from roughly 100 Hz to 4 kHz. USB 4000 has been measured, about 4.1 kHz. MIC 4000 is only calculated.
+- WIDTH in SSB goes up to 4000 Hz. Above 3200 Hz the roofing filter switches to 15 kHz.
+- Safeguard: without the right DSP the new settings transmit only at the normal width.
+- The spectrum spans and the transmitter unlock are the same as in MAIN OK2HAM 1.2. A reset is needed after flashing.
+
+DSP OK2HAM 1.3:
+- Wider SSB transmit and receive filters, plus a correction for the treble that the radio's analogue filters remove.
+- DNR passes audio up to 4 kHz when WIDTH is above 3200 Hz. The DNR profile can be chosen as in Standard.
+- It reports V01-15 itself; display 1.36 shows the name OK2HAM 1.3.
+
+Display (TFT) 1.36:
+- The version screen shows OK2HAM 1.36, and OK2HAM 1.3 for the right DSP.
+- Otherwise the same as display 1.34.
+
+Display 1.35 was a working build and was not released.
 
 ## Display (TFT) 1.34 (25 December 2026)
 - The S-meter has three scales: Y (Yaesu, default), I (IARU) and P (IARU including the preamplifier gain). Hold the frequency for 2 seconds to change them; the letter is to the left of the clock. Y and I are remembered after power-off.

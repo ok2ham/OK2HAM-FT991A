@@ -2,9 +2,13 @@
 
 *[Česká verze](displej.md) · [Back to the overview](../README.en.md)*
 
+> This page describes display 1.34 from the Standard set. Display 1.36 from the [Wide SSB](siroke_ssb.en.md) set does the same and also shows the OK2HAM names on the version screen. It is always flashed together with MAIN OK2HAM 1.3 and DSP OK2HAM 1.3.
+
 A waterfall up to 151 lines tall, 64 colours, a small S-meter with an optional IARU scale, the signal level in dBm, SWR and power shown as numbers while transmitting, and settings that survive power-off. Based on the original TFT V02-00.
 
-![The tallest waterfall on an FT-991A](obrazky/nejvetsi_vodopad.jpg)
+![The tallest waterfall on an FT-991A](obrazky/nejvetsi_vodopad.gif)
+
+*The animation comes from a simulator running display 1.36, the signals are artificial.*
 
 The [web patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) builds `TFT_OK2HAM_1.34.bin` from `FT-991A_TFW_V0200.zip`; the steps are in the [overview](../README.en.md#how-to-get-them). A green **Done** means the result matches the released version byte for byte.
 
@@ -14,7 +18,7 @@ The original Yaesu V02-00 display is on the left, the OK2HAM 1.34 display on the
 
 ![The original Yaesu display and OK2HAM 1.34 side by side](obrazky/en/porovnani.png)
 
-*The drawn display previews and the animations come from a simulator running display 1.34. The photos, the video and the REF and GAIN pictures are from display 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
+*The drawn display previews and the animations come from a simulator running display 1.34 or 1.36, which looks the same. The video from the radio and the REF and GAIN pictures are from display 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
 
 ## Features
 
@@ -34,9 +38,9 @@ The original Yaesu V02-00 display is on the left, the OK2HAM 1.34 display on the
 
 *Animations and pictures marked SIMULATION were rendered by the firmware code in a simulator, with artificial signals and readings. The waterfall speed was chosen for the animation and differs on the radio.*
 
-The four heights on a real radio (photos of v16, still without the small S-meter):
+All four heights side by side:
 
-![Four waterfall heights](obrazky/en/vysky.jpg)
+![Four waterfall heights](obrazky/en/vysky.png)
 
 | View | Waterfall with spectrum | Waterfall only |
 |---|---|---|
@@ -66,7 +70,7 @@ The small S-meter at the top stays in all four heights.
 | Hold WF GAIN | Number of colours: 64, 32, 16, 8, 4 and back to 64 |
 | Menu 115, tap the value | WATER FALL (with spectrum) or F.WATERFALL (without, until power-off) |
 
-![The yellow WF REF and WF GAIN panel](obrazky/zluty_panel.jpg)
+![The yellow WF REF and WF GAIN panel](obrazky/zluty_panel.png)
 
 Below 64 colours the steps are coarser (GAIN from 0.4 in steps of 0.2, REF in steps of 4), otherwise the settings would not fit into the memory. The digit style is saved 2 seconds after the tap; the default is amber seven-segment. The S-meter scale Y or I is saved the same way. There was no room left in the memory for P, so it comes back as I after power-on. The waterfall height and F.WATERFALL are not stored; after power-on you always get the large S-meter, the buttons and the waterfall with spectrum.
 

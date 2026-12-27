@@ -2,6 +2,8 @@
 
 *[Česká verze](vysilac.md) · [Back to the overview](../README.en.md)*
 
+> This page describes MAIN OK2HAM 1.2 from the Standard set with display (TFT) 1.34. MAIN OK2HAM 1.3 from the [Wide SSB](siroke_ssb.en.md) set does the same and also transmits and receives SSB up to 4 kHz. It is always flashed together with display 1.36 and DSP OK2HAM 1.3 and has a different checksum.
+
 This modification of the main firmware MAIN V02-07 unlocks transmitting outside the ranges set by the region, adds spectrum spans of 5, 10 and 20 kHz and shows the waterfall with spectrum after a reset. The displayed version changes from `V02-07` to `OK2HAM 1.2`.
 
 > [!CAUTION]

@@ -2,6 +2,8 @@
 
 *[English version](vysilac.en.md) · [Zpět na přehled](../README.md)*
 
+> Tahle stránka popisuje MAIN OK2HAM 1.2 ze sestavy Standard s displejem (TFT) 1.34. MAIN OK2HAM 1.3 ze sestavy [Široké SSB](siroke_ssb.md) umí totéž a navíc vysílá i přijímá SSB do 4 kHz. Nahrává se vždycky spolu s displejem 1.36 a DSP OK2HAM 1.3 a má jiný kontrolní součet.
+
 Úprava hlavního firmwaru MAIN V02-07 odemkne vysílání mimo rozsahy dané regionem, přidá rozsahy spektra 5, 10 a 20 kHz a po resetu zapne vodopád se spektrem. Na displeji změní verzi z `V02-07` na `OK2HAM 1.2`.
 
 > [!CAUTION]

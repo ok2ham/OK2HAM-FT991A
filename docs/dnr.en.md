@@ -2,6 +2,8 @@
 
 *[Česká verze](dnr.md) · [Back to the overview](../README.en.md)*
 
+> This page describes the DSP from the Standard set. DSP OK2HAM 1.3 from the [Wide SSB](siroke_ssb.en.md) set has the same DNR profiles, wider filters and different [checksums](siroke_ssb.en.md#checksums). It is always flashed together with display 1.36 and MAIN OK2HAM 1.3.
+
 The DNR in the FT-991A is rather aggressive and removes some of the wanted signal along with the noise. The newer FTDX10 uses a more finely graded table for the same job, and both radios store it in the same format. This modification replaces the DNR coefficients in DSP V01-12 with the FTDX10 values and recalculates the checksum. It changes nothing else and affects reception only.
 
 ![DNR coefficients: original and FTDX10](obrazky/en/dnr_koeficienty.png)

@@ -4,13 +4,36 @@
 
 Rádio má tři firmwary a každý má vlastní číslování:
 
-| Firmware | Co dělá | Aktuální verze |
-|---|---|---|
-| **Displej (TFT)** | obrazovka, vodopád, S-metr | 1.34 |
-| **Vysílač (MAIN)** | vysílání, rozsahy spektra v menu | OK2HAM 1.2 |
-| **Potlačení šumu (DSP)** | profily DNR | bez čísla, mění se jen [profily](docs/dnr.md#profily) |
+| Firmware | Co dělá | Standard | Široké SSB |
+|---|---|---|---|
+| **Displej (TFT)** | obrazovka, vodopád, S-metr | 1.34 | 1.36 |
+| **Vysílač (MAIN)** | vysílání, rozsahy spektra v menu | OK2HAM 1.2 | OK2HAM 1.3 |
+| **Potlačení šumu (DSP)** | profily DNR, filtry SSB | bez čísla, mění se jen [profily](docs/dnr.md#profily) | OK2HAM 1.3 |
+
+U Standardu si vybereš, co nahraješ. [Široké SSB](docs/siroke_ssb.md) potřebuje všechny tři části.
 
 Displeje před v11 byly pokusné a tady popsané nejsou. Po displeji v16 následuje 1.23, displeje v17 až v22 byly pracovní a nevyšly.
+
+## Široké SSB: displej (TFT) 1.36, vysílač (MAIN) OK2HAM 1.3 a DSP OK2HAM 1.3 (27. 12. 2026)
+
+**Nová sestava, nahrávají se všechny tři firmwary.** Standard s displejem (TFT) 1.34 a vysílačem (MAIN) OK2HAM 1.2 zůstává beze změny. Podrobnosti jsou na stránce [Široké SSB](docs/siroke_ssb.md).
+
+Vysílač (MAIN) OK2HAM 1.3, k displeji (TFT) 1.36:
+- V menu 110 přibyly volby MIC 4000 a USB 4000 pro vysílání SSB zhruba od 100 Hz do 4 kHz. USB 4000 je změřená, asi 4,1 kHz. MIC 4000 je jen spočítaná.
+- WIDTH v SSB jde až do 4000 Hz. Nad 3200 Hz se roofing filtr přepne na 15 kHz.
+- Pojistka: bez správného DSP vysílají nové volby jen v běžné šířce.
+- Rozsahy spektra i odemčení vysílače jsou stejné jako v MAIN OK2HAM 1.2. Po nahrání je potřeba reset.
+
+DSP OK2HAM 1.3:
+- Širší filtry pro vysílání i příjem SSB a dorovnání výšek, které uberou analogové filtry v rádiu.
+- DNR při WIDTH nad 3200 Hz propustí zvuk do 4 kHz. Profil DNR jde vybrat stejně jako u Standardu.
+- Samo hlásí V01-15, název OK2HAM 1.3 ukáže displej 1.36.
+
+Displej (TFT) 1.36:
+- Na obrazovce verzí ukazuje OK2HAM 1.36 a u správného DSP OK2HAM 1.3.
+- Jinak stejný jako displej 1.34.
+
+Displej 1.35 byl pracovní a nevyšel.
 
 ## Displej (TFT) 1.34 (25. 12. 2026)
 - S-metr má tři stupnice: Y (Yaesu, výchozí), I (IARU) a P (IARU se ziskem předzesilovače). Přepneš je podržením frekvence na 2 sekundy, písmeno je vlevo od hodin. Y a I se pamatují i po vypnutí.

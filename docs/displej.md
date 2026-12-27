@@ -2,9 +2,13 @@
 
 *[English version](displej.en.md) · [Zpět na přehled](../README.md)*
 
+> Tahle stránka popisuje displej 1.34 ze sestavy Standard. Displej 1.36 ze sestavy [Široké SSB](siroke_ssb.md) umí totéž, jen navíc ukazuje názvy OK2HAM na obrazovce verzí. Nahrává se vždycky spolu s MAIN OK2HAM 1.3 a DSP OK2HAM 1.3.
+
 Vodopád vysoký až 151 řádků, 64 barev, malý S-metr i se stupnicí podle IARU, síla signálu v dBm, při vysílání SWR a výkon číslem a nastavení, které přežije vypnutí. Vychází z originálu TFT V02-00.
 
-![Největší vodopád na FT-991A](obrazky/nejvetsi_vodopad.jpg)
+![Největší vodopád na FT-991A](obrazky/nejvetsi_vodopad.gif)
+
+*Animace je ze simulátoru displeje 1.36, signály jsou umělé.*
 
 Soubor `TFT_OK2HAM_1.34.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
 
@@ -14,7 +18,7 @@ Vlevo původní displej Yaesu V02-00, vpravo displej OK2HAM 1.34 se stejným sig
 
 ![Původní displej Yaesu a OK2HAM 1.34 vedle sebe](obrazky/porovnani.png)
 
-*Kreslené náhledy displeje a animace jsou ze simulátoru s displejem 1.34. Fotky, video a obrázky REF a GAIN jsou z displeje 1.23 nebo staršího: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
+*Kreslené náhledy displeje a animace jsou ze simulátoru s displejem 1.34 nebo 1.36, který vypadá stejně. Video z rádia a obrázky REF a GAIN jsou z displeje 1.23 nebo staršího: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
 
 ## Co umí
 
@@ -34,9 +38,9 @@ Vlevo původní displej Yaesu V02-00, vpravo displej OK2HAM 1.34 se stejným sig
 
 *Animace a obrázky označené SIMULACE vykreslil kód firmwaru v simulátoru, signály a hodnoty jsou umělé. Rychlost vodopádu je zvolená, na rádiu se liší.*
 
-Takhle vypadají čtyři výšky na skutečném rádiu (fotky jsou z v16, ještě bez malého S-metru):
+Všechny čtyři výšky vedle sebe:
 
-![Čtyři výšky vodopádu](obrazky/vysky.jpg)
+![Čtyři výšky vodopádu](obrazky/vysky.png)
 
 | Zobrazení | Vodopád se spektrem | Jen vodopád |
 |---|---|---|
@@ -66,7 +70,7 @@ Malý S-metr nahoře zůstává ve všech čtyřech výškách.
 | Podržíš WF GAIN | Počet barev 64, 32, 16, 8, 4 a zase 64 |
 | Menu 115, klepnutí na hodnotu | WATER FALL (se spektrem) nebo F.WATERFALL (bez něj, platí do vypnutí) |
 
-![Žlutý panel WF REF a WF GAIN](obrazky/zluty_panel.jpg)
+![Žlutý panel WF REF a WF GAIN](obrazky/zluty_panel.png)
 
 Pod 64 barev jsou kroky hrubší, GAIN od 0.4 po 0,2 a REF po 4, jinak by se nastavení nevešlo do paměti. Druh číslic se uloží 2 sekundy po klepnutí, výchozí jsou jantarové sedmisegmentové. Stejně se uloží stupnice S-metru Y nebo I. Na P už v paměti nezbylo místo, po zapnutí je z něj I. Výška vodopádu ani F.WATERFALL se neukládá, po zapnutí je vždy vidět velký S-metr, tlačítka a vodopád se spektrem.
 

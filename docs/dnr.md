@@ -2,6 +2,8 @@
 
 *[English version](dnr.en.md) · [Zpět na přehled](../README.md)*
 
+> Tahle stránka popisuje DSP ze sestavy Standard. DSP OK2HAM 1.3 ze sestavy [Široké SSB](siroke_ssb.md) má stejné profily DNR, širší filtry a jiné [kontrolní součty](siroke_ssb.md#kontrolní-součty). Nahrává se vždycky spolu s displejem 1.36 a MAIN OK2HAM 1.3.
+
 DNR ve FT-991A je dost agresivní a s šumem ubírá i užitečný signál. Novější FTDX10 má pro totéž jemněji odstupňovanou tabulku a oba přístroje ji ukládají ve stejném formátu. Úprava proto přepíše koeficienty DNR v DSP V01-12 hodnotami z FTDX10 a přepočítá kontrolní součet. Nic jiného nemění a týká se jen příjmu.
 
 ![Koeficienty DNR: originál a FTDX10](obrazky/dnr_koeficienty.png)
