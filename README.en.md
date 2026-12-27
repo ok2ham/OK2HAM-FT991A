@@ -23,7 +23,7 @@ Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The rad
 | **Standard** | 1.34 | OK2HAM 1.2 | DNR profile, no number | one, two or all three modifications from the table above |
 | **[Wide SSB 4 kHz](docs/siroke_ssb.en.md)** | 1.36 | OK2HAM 1.3 | OK2HAM 1.3 | **always all three** |
 
-**Wide SSB** does everything Standard does and also transmits SSB from roughly 100 Hz to 4 kHz and receives with WIDTH up to 4000 Hz. The transmitted width measures about 4.1 kHz instead of 2.8 kHz, using the setting for audio over USB. The setting for the microphone is only calculated so far.
+**Wide SSB** does everything Standard does and also transmits SSB from roughly 100 Hz to 4 kHz and receives with WIDTH up to 4000 Hz. The transmitted width measures about 4.1 kHz instead of 3.0 kHz, using the setting for audio over USB. The setting for the microphone is only calculated so far.
 
 ![Measured transmit signal: the 100-3000 setting and the new USB 4000](docs/obrazky/en/ssb_porovnani.png)
 

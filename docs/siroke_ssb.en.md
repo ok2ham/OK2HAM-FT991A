@@ -2,7 +2,7 @@
 
 *[Česká verze](siroke_ssb.md) · [Back to the overview](../README.en.md)*
 
-A set of three firmwares that lets the FT-991A transmit SSB from roughly 100 Hz to 4 kHz and receive with WIDTH up to 4000 Hz. With its widest setting, `100-3000`, the original measures about 2.8 kHz.
+A set of three firmwares that lets the FT-991A transmit SSB from roughly 100 Hz to 4 kHz and receive with WIDTH up to 4000 Hz. The widest original setting, `100-3000`, measures about 3.0 kHz.
 
 | Firmware | Version | What it does in the set |
 |---|---|---|
@@ -61,12 +61,13 @@ Noise over USB, transmitter into a dummy load, analyser behind attenuators. Widt
 
 | Menu 110 | Mode and carrier | Transmitted band | Width |
 |---|---|---|---|
-| `100-3000` | USB, 14,109.4 kHz | 14,109.5 to 14,112.3 kHz | 2.8 kHz |
+| `100-3000`, final set | USB, 14,108.83 kHz | 14,108.9 to 14,111.9 kHz | 3.0 kHz |
+| `USB 4000`, final set | USB, 14,108.83 kHz | 14,108.9 to 14,113.0 kHz | 4.1 kHz |
 | `USB 4000` | USB, 14,109.4 kHz | 14,109.5 to 14,113.6 kHz | 4.1 kHz |
 | `USB 4000` | LSB, 14,110.8 kHz | 14,106.6 to 14,110.7 kHz | 4.1 kHz |
 | `USB 4000`, final set, 10 W | LSB, 14,109.0 kHz | 14,104.8 to 14,108.9 kHz | 4.1 kHz |
 
-The first three rows are from working builds of MAIN and DSP, the last one from the released set. In the final set the top is flat within 3 dB from 300 Hz to 4 kHz and the skirts right next to the band are about 27 dB down. The carrier matches the VFO in both LSB and USB.
+The first two rows are the ones in the chart above, averaged and taken at a low level. The bump left of the carrier with `100-3000` is the other sideband of the bass; with `USB 4000` it is not visible. The middle two rows are from working builds of MAIN and DSP. At 10 W the final set is flat within 3 dB from 300 Hz to 4 kHz and the skirts right next to the band are about 28 dB down. The carrier matches the VFO in both LSB and USB.
 
 The two-tone test was done only with a working DSP that has the same treble correction: at 50 and 100 W, IMD3 to IMD7 differed from the original transmission by 3 dB at most. Distortion grows as the tones move apart; with 1000 + 3900 Hz at 50 W the lower IMD3 was 7 dB worse than with 1000 + 1900 Hz. Reducing the power helps.
 

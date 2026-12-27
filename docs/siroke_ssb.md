@@ -2,7 +2,7 @@
 
 *[English version](siroke_ssb.en.md) · [Zpět na přehled](../README.md)*
 
-Sestava tří firmwarů, se kterou FT-991A vysílá SSB zhruba od 100 Hz do 4 kHz a přijímá s WIDTH až 4000 Hz. Originál s nejširší volbou `100-3000` má změřenou šířku asi 2,8 kHz.
+Sestava tří firmwarů, se kterou FT-991A vysílá SSB zhruba od 100 Hz do 4 kHz a přijímá s WIDTH až 4000 Hz. Původní nejširší volba `100-3000` má změřenou šířku asi 3,0 kHz.
 
 | Firmware | Verze | Co v sestavě dělá |
 |---|---|---|
@@ -61,12 +61,13 @@ Provozu DATA, třeba FT8, ani AM se menu 110 netýká. Podle kódu se jejich vys
 
 | Menu 110 | Provoz a nosná | Vysílané pásmo | Šířka |
 |---|---|---|---|
-| `100-3000` | USB, 14 109,4 kHz | 14 109,5 až 14 112,3 kHz | 2,8 kHz |
+| `100-3000`, konečná sestava | USB, 14 108,83 kHz | 14 108,9 až 14 111,9 kHz | 3,0 kHz |
+| `USB 4000`, konečná sestava | USB, 14 108,83 kHz | 14 108,9 až 14 113,0 kHz | 4,1 kHz |
 | `USB 4000` | USB, 14 109,4 kHz | 14 109,5 až 14 113,6 kHz | 4,1 kHz |
 | `USB 4000` | LSB, 14 110,8 kHz | 14 106,6 až 14 110,7 kHz | 4,1 kHz |
 | `USB 4000`, konečná sestava, 10 W | LSB, 14 109,0 kHz | 14 104,8 až 14 108,9 kHz | 4,1 kHz |
 
-První tři řádky jsou z pracovní verze MAINu a DSP, poslední z vydané sestavy. V konečné sestavě se vršek od 300 Hz do 4 kHz vejde do 3 dB a boky hned vedle pásma jsou asi 27 dB pod ním. Nosná sedí na VFO v LSB i USB.
+První dva řádky jsou i v grafu nahoře, měřené s průměrováním a při malé úrovni. Hrb vlevo od nosné u volby `100-3000` je druhé postranní pásmo basů, u `USB 4000` vidět není. Prostřední dva řádky jsou z pracovní verze MAINu a DSP. Na 10 W se v konečné sestavě vršek od 300 Hz do 4 kHz vejde do 3 dB a boky hned vedle pásma jsou asi 28 dB pod ním. Nosná sedí na VFO v LSB i USB.
 
 Dvojtónová zkouška je jen z pracovního DSP se stejným dorovnáním výšek: na 50 i 100 W se IMD3 až IMD7 lišily od původního vysílání nejvýš o 3 dB. S tóny dál od sebe zkreslení roste, u 1000 + 3900 Hz byl spodní IMD3 na 50 W o 7 dB horší než u 1000 + 1900 Hz. Pomůže ubrat výkon.
 

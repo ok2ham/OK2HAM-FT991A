@@ -23,7 +23,7 @@ Neoficiální úpravy firmwaru transceiveru Yaesu **FT-991A**. Rádio má uvnit�
 | **Standard** | 1.34 | OK2HAM 1.2 | profil DNR, bez čísla | jednu, dvě nebo všechny tři úpravy z tabulky výš |
 | **[Široké SSB 4 kHz](docs/siroke_ssb.md)** | 1.36 | OK2HAM 1.3 | OK2HAM 1.3 | **vždycky všechny tři** |
 
-**Široké SSB** umí všechno co Standard a navíc vysílá SSB zhruba od 100 Hz do 4 kHz a přijímá s WIDTH až 4000 Hz. Na vysílači je změřená šířka asi 4,1 kHz místo 2,8 kHz, a to s volbou pro zvuk přes USB. Volba pro mikrofon je zatím jen spočítaná.
+**Široké SSB** umí všechno co Standard a navíc vysílá SSB zhruba od 100 Hz do 4 kHz a přijímá s WIDTH až 4000 Hz. Na vysílači je změřená šířka asi 4,1 kHz místo 3,0 kHz, a to s volbou pro zvuk přes USB. Volba pro mikrofon je zatím jen spočítaná.
 
 ![Změřené vysílání: volba 100-3000 a nová USB 4000](docs/obrazky/ssb_porovnani.png)
 
