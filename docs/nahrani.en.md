@@ -2,7 +2,9 @@
 
 *[Česká verze](nahrani.md) · [Back to the overview](../README.en.md)*
 
-The OK2HAM 2.1 set has three parts that belong together: DSP, TFT display and MAIN. **Always flash all three from one ZIP.** With mixed versions, not everything described here may work.
+The OK2HAM set has three parts that belong together: TFT display 2.3, MAIN 2.1 and DSP 2.1. **Flash all three from one ZIP.** With mixed versions, not everything described here may work.
+
+**Already have set 2.1?** Then flash only the [TFT display](#2-tft-display). MAIN and DSP have not changed; do not reset the radio, and your memories stay.
 
 ## What to download
 
@@ -15,7 +17,7 @@ The OK2HAM 2.1 set has three parts that belong together: DSP, TFT display and MA
 | Folder in the ZIP | File for the radio | Program |
 |---|---|---|
 | `1_DSP` | `AH067_V112X.dat` | `FW-DSP.exe` |
-| `2_DISPLAY` | `TFT_OK2HAM_2.1.bin` | `TFW.exe` |
+| `2_DISPLAY` | `TFT_OK2HAM_2.3.bin` | `TFW.exe` |
 | `3_MAIN` | `AH067_V0207.SFL` | `YFSW024.exe` |
 | `BACK_TO_ORIGINAL` | your original files | the same programs |
 
@@ -47,7 +49,7 @@ MAIN is always followed by a reset, as Yaesu requires. It erases the memories an
 ### 2. TFT display
 
 1. Hold `F(M-LIST)` + `BAND` + `MODE` and, while holding them, press and hold `[POWER]`. The display stays blank and the bar to the right of VFO-A lights **red**. If it lights green or the normal screen appears, do not continue.
-2. In `TFW.exe` select the Enhanced COM port, choose `TFT_OK2HAM_2.1.bin` with FileSelect and press Update once.
+2. In `TFW.exe` select the Enhanced COM port, choose `TFT_OK2HAM_2.3.bin` with FileSelect and press Update once.
 3. Wait for **TFT firmware update complete.** Until then do not switch off or disconnect anything. Nobody has verified how to recover the TFT display after an interrupted write, and a repair may mean opening the radio.
 4. Press OK, switch the radio off by holding `[POWER]` and choose End in TFW.
 
@@ -56,16 +58,16 @@ MAIN is always followed by a reset, as Yaesu requires. It erases the memories an
 1. Switch off both the radio and the power supply and unplug the power cable. Connect USB, then plug the power cable back in with the supply still off.
 2. Hold `TXW` + `SPLIT` below the VFO knob and switch on the power supply. Do not touch `[POWER]`. The radio stays dark, which is correct.
 3. In `YFSW024.exe` choose the Enhanced COM port under Configure and select `AH067_V0207.SFL` with Browse. Check that PRODUCT NAME is `FT-991A` and [CHECK SUM] is `036D2F3C`.
-4. Press WRITE and wait for **OK?** Do not interrupt the write.
+4. Press WRITE and wait for **OK?** Do not interrupt the write, and keep off the keyboard.
 5. Click OK, switch off the power supply, unplug USB and switch the supply on again.
 6. **Reset:** the radio must be off and the power supply on. Press and hold `F(M-LIST)`, then also hold `[POWER]` until the radio comes on, and only then release both.
 7. **Check the reset:** menu 110 must show `300-2700` and only memory channel 01 may remain. If your memories or settings are still there, the reset did not run. Switch the radio off and repeat it.
 
 ## Version check
 
-Switch the radio off, hold `A=B` + `A/B` and switch it on by holding `[POWER]`. All three parts should show **OK2HAM 2.1**:
+Switch the radio off, hold `A=B` + `A/B` and switch it on by holding `[POWER]`. Main and DSP should show **OK2HAM 2.1** and TFT **OK2HAM 2.3**:
 
-![Version screen: Main, DSP and TFT show OK2HAM 2.1](obrazky/verze.png)
+![Version screen: Main and DSP show OK2HAM 2.1, TFT shows OK2HAM 2.3](obrazky/verze.png)
 
 | Line | Shows | What to do |
 |---|---|---|
@@ -79,6 +81,7 @@ The modified DSP itself reports `V01-15`; the TFT display replaces that with `OK
 
 ## Upgrading from an older version
 
+- **From set 2.1** you only need to flash the TFT display. MAIN and DSP have not changed, no reset is needed and the memories stay.
 - **From Standard** (TFT display 1.34, MAIN OK2HAM 1.2) or anything older, flash all three parts.
 - **From Wide SSB** (TFT display 1.36, MAIN and DSP OK2HAM 1.3), do the same. The DSP file has not changed, so you can skip it unless you want a different DNR profile.
 - Reset the radio every time you flash MAIN, also when upgrading from an older OK2HAM version. It erases the memories and menu settings, so write them down first.
@@ -89,7 +92,7 @@ The separate Standard set is no longer released. If you do not want the extra wi
 
 | File | Checksum |
 |---|---|
-| `TFT_OK2HAM_2.1.bin`, amber digits | SHA-256 `78637cab61abb40fec904a9ac3c6b33a95de026f860a67b8dc58cb05cac58990` |
+| `TFT_OK2HAM_2.3.bin`, amber digits | SHA-256 `c6f34ebeae26c8657f3dfcf9205e6a34e331b223eb96e3ede25e3b69fd023ac7` |
 | `AH067_V0207.SFL`, MAIN OK2HAM 2.1 | [CHECK SUM] `036D2F3C`, over the whole memory `056B2F3C` |
 | `AH067_V112X.dat`, SSB optimized profile | `0x00A62F4A` |
 | `AH067_V112X.dat`, CW friendly profile | `0x00A62EC2` |

@@ -2,7 +2,9 @@
 
 *[English version](nahrani.en.md) · [Zpět na přehled](../README.md)*
 
-Sestava OK2HAM 2.1 má tři části, které k sobě patří: DSP, TFT displej a MAIN. **Nahraj vždycky všechny tři z jednoho ZIPu.** Se smíchanými verzemi nemusí fungovat všechno, co je tu popsané.
+Sestava OK2HAM má tři části, které k sobě patří: TFT displej 2.3, MAIN 2.1 a DSP 2.1. **Nahraj všechny tři z jednoho ZIPu.** Se smíchanými verzemi nemusí fungovat všechno, co je tu popsané.
+
+**Už máš sestavu 2.1?** Pak stačí nahrát [TFT displej](#2-tft-displej). MAIN ani DSP se nezměnily, reset nedělej a paměti ti zůstanou.
 
 ## Co stáhnout
 
@@ -15,7 +17,7 @@ Sestava OK2HAM 2.1 má tři části, které k sobě patří: DSP, TFT displej a 
 | Složka v ZIPu | Soubor do rádia | Program |
 |---|---|---|
 | `1_DSP` | `AH067_V112X.dat` | `FW-DSP.exe` |
-| `2_DISPLEJ` | `TFT_OK2HAM_2.1.bin` | `TFW.exe` |
+| `2_DISPLEJ` | `TFT_OK2HAM_2.3.bin` | `TFW.exe` |
 | `3_MAIN` | `AH067_V0207.SFL` | `YFSW024.exe` |
 | `NAVRAT_NA_ORIGINAL` | tvoje původní soubory | stejné programy |
 
@@ -47,7 +49,7 @@ Po MAINu se vždycky dělá reset, žádá ho Yaesu. Smaže paměti i nastavení
 ### 2. TFT displej
 
 1. Drž `F(M-LIST)` + `BAND` + `MODE` a k tomu podrž `[POWER]`. Displej zůstane prázdný a pruh vpravo u VFO-A svítí **červeně**. Když svítí zeleně nebo naběhne normální obrazovka, nepokračuj.
-2. V `TFW.exe` vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_2.1.bin` a jednou stiskni Update.
+2. V `TFW.exe` vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_2.3.bin` a jednou stiskni Update.
 3. Počkej na hlášku **TFT firmware update complete.** Do té doby nic nevypínej ani neodpojuj. Obnovu TFT displeje po přerušeném zápisu nikdo neověřil a oprava může znamenat otevřít rádio.
 4. Dej OK, vypni rádio podržením `[POWER]` a v TFW dej End.
 
@@ -56,16 +58,16 @@ Po MAINu se vždycky dělá reset, žádá ho Yaesu. Smaže paměti i nastavení
 1. Vypni rádio i napájecí zdroj a odpoj napájecí kabel. Připoj USB a při vypnutém zdroji zapoj napájecí kabel zpátky.
 2. Drž `TXW` + `SPLIT` pod VFO a zapni napájecí zdroj. Na `[POWER]` nesahej. Rádio zůstane zhasnuté, to je správně.
 3. V `YFSW024.exe` vyber přes Configure Enhanced COM port a přes Browse soubor `AH067_V0207.SFL`. Zkontroluj PRODUCT NAME `FT-991A` a [CHECK SUM] `036D2F3C`.
-4. Stiskni WRITE a počkej na hlášku **OK?** Zápis nepřerušuj.
+4. Stiskni WRITE a počkej na hlášku **OK?** Zápis nepřerušuj a nesahej na klávesnici.
 5. Dej OK, vypni napájecí zdroj, odpoj USB a zdroj zase zapni.
 6. **Reset:** rádio musí být vypnuté a zdroj zapnutý. Stiskni a drž `F(M-LIST)`, k tomu podrž `[POWER]`, dokud se rádio nezapne, a teprve pak obě tlačítka pusť.
 7. **Kontrola resetu:** v menu 110 musí být `300-2700` a z pamětí smí zbýt jen kanál 01. Když tam tvoje paměti nebo nastavení pořád jsou, reset neproběhl. Rádio vypni a zopakuj ho.
 
 ## Kontrola verzí
 
-Vypni rádio, drž `A=B` + `A/B` a podržením `[POWER]` ho zapni. U všech tří částí má být **OK2HAM 2.1**:
+Vypni rádio, drž `A=B` + `A/B` a podržením `[POWER]` ho zapni. U Main a DSP má být **OK2HAM 2.1**, u TFT **OK2HAM 2.3**:
 
-![Obrazovka verzí: Main, DSP i TFT ukazují OK2HAM 2.1](obrazky/verze.png)
+![Obrazovka verzí: Main a DSP ukazují OK2HAM 2.1, TFT OK2HAM 2.3](obrazky/verze.png)
 
 | Řádek | Ukazuje | Co s tím |
 |---|---|---|
@@ -79,6 +81,7 @@ Upravené DSP samo hlásí `V01-15`, název `OK2HAM 2.1` k němu dopíše TFT di
 
 ## Přechod ze starší verze
 
+- **Ze sestavy 2.1** stačí nahrát TFT displej. MAIN ani DSP se nezměnily, reset potřeba není a paměti zůstanou.
 - **Ze Standardu** (TFT displej 1.34, MAIN OK2HAM 1.2) nebo ze starší verze nahraj všechny tři části.
 - **Ze Širokého SSB** (TFT displej 1.36, MAIN a DSP OK2HAM 1.3) taky. Soubor DSP je stejný jako dřív, takže ho můžeš vynechat, pokud nechceš jiný profil DNR.
 - Reset udělej po každém nahrání MAINu, i při přechodu ze starší verze OK2HAM. Smaže paměti i nastavení menu, takže si je opiš předem.
@@ -89,7 +92,7 @@ Samostatná sestava Standard už se nevydává. Kdo širší pásmo nechce, nemu
 
 | Soubor | Součet |
 |---|---|
-| `TFT_OK2HAM_2.1.bin`, jantarové číslice | SHA-256 `78637cab61abb40fec904a9ac3c6b33a95de026f860a67b8dc58cb05cac58990` |
+| `TFT_OK2HAM_2.3.bin`, jantarové číslice | SHA-256 `c6f34ebeae26c8657f3dfcf9205e6a34e331b223eb96e3ede25e3b69fd023ac7` |
 | `AH067_V0207.SFL`, MAIN OK2HAM 2.1 | [CHECK SUM] `036D2F3C`, přes celou paměť `056B2F3C` |
 | `AH067_V112X.dat`, profil SSB optimized | `0x00A62F4A` |
 | `AH067_V112X.dat`, profil CW friendly | `0x00A62EC2` |

@@ -6,16 +6,16 @@
 
 **▶ [Watch the video on YouTube](https://youtu.be/oZaFq5l4S7A)**: a tour of the modifications and wide SSB in 20 minutes, in English with English and Czech subtitles. It was made with the previous set, TFT display 1.36.
 
-Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The radio contains three firmwares and the **OK2HAM 2.1** set modifies all three.
+Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The radio contains three firmwares and the **OK2HAM** set modifies all three.
 
 | Part | What you get | Yaesu base | Version |
 |---|---|---|---|
-| **[TFT display](docs/displej.en.md)** | Waterfall up to 151 lines, 64 colours, IARU S-meter scale, signal level in dBm, SWR and power as numbers while transmitting, also in memory channels, digits in a colour you choose | TFT V02-00 | **OK2HAM 2.1** |
+| **[TFT display](docs/displej.en.md)** | Waterfall up to 151 lines, 64 colours, IARU S-meter scale, signal level in dBm, SWR and power as numbers while transmitting, in VFO and memory mode, digits in a colour you choose | TFT V02-00 | **OK2HAM 2.3** |
 | **[Noise reduction and filters (DSP)](docs/dnr.en.md)** | DNR based on the FTDX10 with profiles for SSB and CW, filters for SSB up to 4 kHz | DSP V01-12 | **OK2HAM 2.1** |
 | **[Transmitter (MAIN)](docs/vysilac.en.md)** | Transmit on continuous 1.8–56 MHz, 137–164 and 420–470 MHz, spectrum spans of 5, 10 and 20 kHz, settings for wide SSB | MAIN V02-07 | **OK2HAM 2.1** |
 
 > [!IMPORTANT]
-> **Always flash all three parts.** They belong together, and one without the others cannot do everything described here. [How to get and flash them](docs/nahrani.en.md)
+> **Flash all three parts.** They belong together, and one without the others cannot do everything described here. Only if the radio already has set 2.1, just the TFT display 2.3 is enough, without a reset, and the memories stay. [How to get and flash them](docs/nahrani.en.md)
 
 ## Wide SSB up to 4 kHz
 

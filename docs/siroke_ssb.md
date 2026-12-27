@@ -2,7 +2,7 @@
 
 *[English version](siroke_ssb.en.md) · [Zpět na přehled](../README.md)*
 
-Se sestavou OK2HAM 2.1 umí FT-991A vysílat SSB zhruba od 100 Hz do 4 kHz a přijímat s WIDTH až 4000 Hz. Původní nejširší volba `100-3000` má změřenou šířku asi 3,0 kHz.
+Se sestavou OK2HAM umí FT-991A vysílat SSB zhruba od 100 Hz do 4 kHz a přijímat s WIDTH až 4000 Hz. Původní nejširší volba `100-3000` má změřenou šířku asi 3,0 kHz.
 
 **Zapíná se v menu.** Podle kódu má rádio po nahrání a resetu běžnou šířku SSB. Kdo širší pásmo nechce, nemusí nic nastavovat.
 

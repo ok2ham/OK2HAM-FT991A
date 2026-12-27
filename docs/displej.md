@@ -1,4 +1,4 @@
-# TFT displej, OK2HAM 2.1
+# TFT displej, OK2HAM 2.3
 
 *[English version](displej.en.md) · [Zpět na přehled](../README.md)*
 
@@ -16,7 +16,7 @@ Vlevo původní displej Yaesu V02-00, vpravo TFT displej OK2HAM se stejným sign
 
 ![Původní displej Yaesu a TFT displej OK2HAM vedle sebe](obrazky/porovnani.png)
 
-*Náhledy a animace jsou ze simulátoru, většinou s TFT displejem 1.34 nebo 1.36. Mimo paměti vypadá verze 2.1 stejně. Obrázky REF a GAIN jsou z verze 1.23 nebo starší: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
+*Náhledy a animace jsou ze simulátoru, většinou s TFT displejem 1.34 nebo 1.36. Číslo v dBm, SWR nebo wattech je na nich ještě nahoře vedle VFO, ve verzi 2.3 je většinou [dole](#kde-je-číslo). Obrázky REF a GAIN jsou z verze 1.23 nebo starší: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
 
 ## Co umí
 
@@ -25,9 +25,9 @@ Vlevo původní displej Yaesu V02-00, vpravo TFT displej OK2HAM se stejným sign
 - WF REF a WF GAIN přímo na displeji. Změna přebarví hned celý vodopád, nejen nové řádky.
 - Malý S-metr nahoře je vidět pořád, i s velkým a v menu. Při vysílání se stupnice změní podle METER.
 - S-metr ve třech stupnicích: Yaesu, IARU a IARU se ziskem předzesilovače.
-- Síla přijímaného signálu v dBm vedle VFO.
-- SWR, výkon, napětí nebo proud číslem vedle VFO. Barva SWR hned ukáže, jestli je v pořádku.
-- [Tahle čísla i v pamětech](#čísla-v-pamětech), ve všech druzích provozu.
+- Síla přijímaného signálu číslem v dBm.
+- Při vysílání SWR, výkon, napětí nebo proud číslem. Barva SWR hned ukáže, jestli je v pořádku.
+- [Číslo je velké ve spodním řádku](#kde-je-číslo), ve VFO i v pamětech a ve všech druzích provozu.
 - Červená frekvence při vysokém SWR.
 - Popisky pro rozsahy spektra 5, 10 a 20 kHz, spolu s MAIN OK2HAM.
 - REF, GAIN, počet barev, druh číslic a stupnice S-metru se pamatují i po vypnutí.
@@ -108,7 +108,7 @@ MAIN OK2HAM má také jako výchozí vodopád se spektrem. S originálním MAIN 
 
 ## S-metr Y, I, P a síla signálu v dBm
 
-Yaesu ukazuje se zapnutým předzesilovačem víc a na každém pásmu a druhu provozu jinak. Displej to umí přepočítat na stupnici podle IARU a vedle VFO rovnou píše úroveň v dBm.
+Yaesu ukazuje se zapnutým předzesilovačem víc a na každém pásmu a druhu provozu jinak. Displej to umí přepočítat na stupnici podle IARU a rovnou píše úroveň v dBm.
 
 **Stupnici přepneš podržením frekvence na 2 sekundy.** Jakmile se změní písmeno vlevo od hodin, pusť. Přepíná se dokola Y, I a P, pro malý i velký S-metr.
 
@@ -132,7 +132,8 @@ Podle IARU je S9 −73 dBm do 30 MHz a −93 dBm nad 30 MHz, jeden S-stupeň je 
 - Stažený RF GAIN displej nezná a číslo pak ukazuje víc, než přichází. Na KV s ním ve stupnicích I a P údaj skočí nahoru, protože rádio nižší úroveň displeji nepošle. Práh RF GAIN proto nastavuj ve stupnici Y, tam jde jemně.
 - Pod S1 podle Yaesu pokračuje ručka v I a P stejným sklonem jako nad S1. Přesný je údaj asi jen 1 až 3 dB pod tuhle hranici, níž je jen orientační a v dBm je před ním `<`.
 - `<` před číslem znamená signál pod rozsahem S-metru, `>` nad ním. Na 2 m FM ručka nad −78 dBm už neroste.
-- V provozu z paměti je dBm [o kus níž](#čísla-v-pamětech). Ve WIRES-X je na jeho místě DG-ID a dBm se neukáže, stupnice fungují i tam.
+- Číslo je průměr, aby neposkakovalo, ručka ukazuje okamžitou hodnotu. Když signál naskočí nebo zmizí, číslo se změří hned znovu.
+- Ve WIRES-X se dBm neukáže, stupnice fungují i tam.
 - S bílými číslicemi frekvence je bílé i dBm a písmeno.
 
 ## Malý S-metr a číslo při vysílání
@@ -155,17 +156,21 @@ Malý S-metr je mezi nápisem VFO a hodinami. Zůstává i s velkým S-metrem, v
 - Watty počítá displej z ukazatele výkonu, takže přesnost závisí na seřízení rádia. Wattmetr to nenahradí.
 - Když má paměť jméno, zabírá stejné místo a malý S-metr se nekreslí. V paměti beze jména vidět je. Není ani na klávesnicích.
 
-### Čísla v pamětech
+### Kde je číslo
 
-V provozu z paměti je vedle nápisu MEM číslo paměti, proto jsou dBm, SWR, výkon, napětí i proud o kus níž. Platí to ve všech druzích provozu a zůstanou tam i po otočení knoflíkem (MT), v menu a v dalších nabídkách.
+dBm, SWR, výkon, napětí i proud jsou ve spodním řádku, velkým písmem, ve VFO i v pamětech a ve všech druzích provozu.
+
+![Číslo ve VFO na 2 m a na KV](obrazky/vfo_cislo.png)
+
+V pamětech tam zůstanou i po otočení knoflíkem (MT), v menu a v dalších nabídkách:
 
 ![Čísla v pamětech na KV a na 2 m](obrazky/pameti.png)
 
 | Pásmo | Kde číslo je |
 |---|---|
 | KV a 6 m | ve spodním řádku mezi IPO/AMP a údajem CLAR nebo spodní frekvencí |
-| 2 m a 70 cm | vlevo dole pod rámečkem s druhem provozu |
-| KV a 6 m s VFO-B ve spodním řádku, nebo se SPLIT a CLAR zároveň | dole není místo, číslo je menší nahoře vedle druhu provozu |
+| 2 m a 70 cm | vlevo dole pod rámečkem s druhem provozu, i se SPLIT |
+| KV a 6 m s VFO-B ve spodním řádku, nebo se SPLIT a CLAR zároveň | dole není místo, číslo je menší nahoře: ve VFO vedle nápisu VFO, v pamětech vedle druhu provozu |
 
 ### SWR
 
@@ -197,7 +202,9 @@ Na verzi 1.37 je na rádiu ověřený malý S-metr v paměti beze jména. Na ver
 
 Na TFT displeji 2.1 je na rádiu ověřené, že obrazovka verzí ukazuje OK2HAM 2.1 u všech tří částí a že číslo v pamětech sedí na svém místě při příjmu na 2 m ve FM a na 20 m v USB i FM. Ověřené jsou i zelené číslice z patcheru: klepnutí je přepíná s původními bílými a volba vydrží i po novém zapnutí.
 
-**Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW, stupnice I a P na KV mimo 20 m a na 6 m v SSB, oprava údaje na 6 m FM s AMP2, chod hodin přes noc na TFT displeji 1.34 a novějším, číslo v pamětech při vysílání, s ATT a na KV se SPLIT (TFT displej 2.1), údaj I a P pod S1 a vlastní barva číslic.
+TFT displej 2.3 na rádiu běží a číslo v dBm naskakuje rychleji. V paměti na 7 MHz v AM je číslo na svém místě i s tunerem, ATT, AMP1 a CLAR zároveň. Další umístění čísla jsou ověřená s předchozím sestavením, které je má stejná: na 2 m ve FM ve VFO, se SPLIT i v paměti, tam i při vysílání, a na 7 MHz v AM s tunerem, AMP1 a CLAR dole a se SPLIT a VFO-B nahoře.
+
+**Zatím nevyzkoušeno na rádiu:** číslo dole ve VFO při vysílání, v SSB a s ATT, číslo a malý S-metr při vysílání CW, stupnice I a P na KV mimo 20 m a na 6 m v SSB, oprava údaje na 6 m FM s AMP2, chod hodin přes noc na TFT displeji 1.34 a novějším, číslo v pamětech při vysílání mimo 2 m a na KV se SPLIT, údaj I a P pod S1 a vlastní barva číslic.
 
 ## Jak to funguje
 

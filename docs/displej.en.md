@@ -1,4 +1,4 @@
-# TFT display, OK2HAM 2.1
+# TFT display, OK2HAM 2.3
 
 *[Česká verze](displej.md) · [Back to the overview](../README.en.md)*
 
@@ -16,7 +16,7 @@ The original Yaesu V02-00 display is on the left, the OK2HAM TFT display on the 
 
 ![The original Yaesu display and the OK2HAM TFT display side by side](obrazky/en/porovnani.png)
 
-*The previews and animations come from a simulator, mostly running TFT display 1.34 or 1.36. Outside memory channels, version 2.1 looks the same. The REF and GAIN pictures are from version 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
+*The previews and animations come from a simulator, mostly running TFT display 1.34 or 1.36. They still show the dBm, SWR or power number at the top next to the VFO label; in version 2.3 it is mostly [in the lower line](#where-the-number-is). The REF and GAIN pictures are from version 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
 
 ## Features
 
@@ -25,9 +25,9 @@ The original Yaesu V02-00 display is on the left, the OK2HAM TFT display on the 
 - WF REF and WF GAIN right on the display. A change recolours the whole waterfall at once, not only new lines.
 - The small S-meter at the top is always visible, also with the large one and in the menu. While transmitting, its scale follows METER.
 - Three S-meter scales: Yaesu, IARU, and IARU including the preamplifier gain.
-- The received signal level in dBm next to the VFO label.
-- SWR, power, voltage or current as a number next to the VFO label. The SWR colour shows at a glance whether it is fine.
-- [The same numbers in memory channels](#numbers-in-memory-channels), in all modes.
+- The received signal level as a number in dBm.
+- SWR, power, voltage or current as a number while transmitting. The SWR colour shows at a glance whether it is fine.
+- [The number is large, in the lower line](#where-the-number-is), in VFO and memory mode and in all operating modes.
 - The frequency turns red at high SWR.
 - Labels for the 5, 10 and 20 kHz spectrum spans, together with MAIN OK2HAM.
 - REF, GAIN, the number of colours, the digit style and the S-meter scale are remembered after power-off.
@@ -108,7 +108,7 @@ MAIN OK2HAM also makes the waterfall with spectrum the default. With the origina
 
 ## S-meter Y, I, P and the signal level in dBm
 
-The Yaesu S-meter reads higher when the preamplifier is on, and differently on each band and mode. The display can convert it to the IARU scale, and it shows the level in dBm next to the VFO label.
+The Yaesu S-meter reads higher when the preamplifier is on, and differently on each band and mode. The display can convert it to the IARU scale, and it shows the level in dBm.
 
 **To change the scale, hold the frequency for 2 seconds.** Release it as soon as the letter to the left of the clock changes. It cycles through Y, I and P, for both the small and the large S-meter.
 
@@ -130,7 +130,8 @@ According to IARU, S9 is −73 dBm up to 30 MHz and −93 dBm above 30 MHz, and 
 - The display does not know about a reduced RF GAIN, and the number then reads higher than the real signal. On HF the reading on scales I and P then jumps up, because the radio does not send the display any lower level. Set the RF GAIN threshold on scale Y, where it moves finely.
 - Below the Yaesu S1, the meter on I and P continues with the same slope as above S1. The reading is accurate only about 1 to 3 dB below that point; lower down it is just a guide and the dBm has `<` before it.
 - `<` before the number means a signal below the S-meter range, `>` above it. On 2 m FM the meter stops rising above −78 dBm.
-- In memory mode the dBm is [a little lower](#numbers-in-memory-channels). In WIRES-X its place holds the DG-ID and no dBm is shown; the scales still work there.
+- The number is an average so that it does not jump around, while the meter shows the instantaneous value. When a signal appears or disappears, the number is measured again at once.
+- In WIRES-X no dBm is shown; the scales still work there.
 - With white frequency digits the dBm and the letter are white too.
 
 ## Small S-meter and numbers while transmitting
@@ -153,17 +154,21 @@ The small S-meter sits between the VFO label and the clock. It stays there with 
 - The display derives watts from the power meter reading, so the accuracy depends on the alignment of the radio. It does not replace a wattmeter.
 - If a memory channel has a name, it takes up the same space and the small S-meter is not drawn. In a memory without a name it is visible. It is not shown on the keypads either.
 
-### Numbers in memory channels
+### Where the number is
 
-In memory mode the channel number is next to the MEM label, so the dBm, SWR, power, voltage and current are a little lower. This applies to all modes, and they stay there after you turn the knob (MT), in the menu and on the other option screens.
+The dBm, SWR, power, voltage and current are in the lower line, in large digits, in VFO and memory mode and in all operating modes.
+
+![The number in VFO mode on 2 m and HF](obrazky/en/vfo_cislo.png)
+
+In memory channels they stay there after you turn the knob (MT), in the menu and on the other option screens:
 
 ![Numbers in memory channels on HF and 2 m](obrazky/en/pameti.png)
 
 | Band | Where the number is |
 |---|---|
 | HF and 6 m | in the lower line, between IPO/AMP and the CLAR offset or the lower frequency |
-| 2 m and 70 cm | lower left, under the mode box |
-| HF and 6 m with VFO-B in the lower line, or with SPLIT and CLAR together | there is no room below, so a smaller number is at the top next to the mode |
+| 2 m and 70 cm | lower left, under the mode box, also with SPLIT |
+| HF and 6 m with VFO-B in the lower line, or with SPLIT and CLAR together | there is no room below, so a smaller number is at the top: next to the VFO label in VFO mode, next to the mode in memory channels |
 
 ### SWR
 
@@ -195,7 +200,9 @@ With version 1.37 the small S-meter in a memory without a name has been verified
 
 With TFT display 2.1 it has been verified on the radio that the version screen shows OK2HAM 2.1 for all three parts, and that the number in memory channels is in its place in receive on 2 m FM and on 20 m in USB and FM. The green digits from the patcher have been verified too: a tap switches between them and the original white ones, and the choice is kept after the radio is switched on again.
 
-**Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW, scales I and P on HF outside 20 m and on 6 m in SSB, the corrected reading on 6 m FM with AMP2, the clock running overnight with TFT display 1.34 or newer, the number in memory channels while transmitting, with ATT and on HF with SPLIT (TFT display 2.1), the I and P reading below S1, and a custom digit colour.
+TFT display 2.3 runs on the radio and the dBm number appears faster. In a memory channel on 7 MHz AM the number is in its place even with the tuner, ATT, AMP1 and CLAR all on. Other positions were verified with the previous build, which places the number the same way: on 2 m FM in VFO mode, with SPLIT and in a memory channel, there also while transmitting, and on 7 MHz AM in the lower line with the tuner, AMP1 and CLAR, and at the top with SPLIT and VFO-B.
+
+**Not yet tested on a radio:** the number in the lower line in VFO mode while transmitting, in SSB and with ATT, the number and the small S-meter while transmitting CW, scales I and P on HF outside 20 m and on 6 m in SSB, the corrected reading on 6 m FM with AMP2, the clock running overnight with TFT display 1.34 or newer, the number in memory channels while transmitting outside 2 m and on HF with SPLIT, the I and P reading below S1, and a custom digit colour.
 
 ## How it works
 

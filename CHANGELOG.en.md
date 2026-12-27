@@ -2,15 +2,20 @@
 
 *[Česká verze](CHANGELOG.md)*
 
-The radio has three firmwares. From set 2.1 on they all have the same number and are [flashed together](docs/nahrani.en.md):
+The radio has three firmwares. They are [flashed together](docs/nahrani.en.md) and each has its own number:
 
 | Firmware | What it does | Version now |
 |---|---|---|
-| **TFT display** | screen, waterfall, S-meter | OK2HAM 2.1 |
+| **TFT display** | screen, waterfall, S-meter | OK2HAM 2.3 |
 | **Transmitter (MAIN)** | transmitting, spectrum spans and wide SSB in the menu | OK2HAM 2.1 |
 | **Noise reduction and filters (DSP)** | DNR profiles, SSB filters | OK2HAM 2.1 |
 
-Before that, each firmware had its own number. Set 2.1 contains everything listed under the older versions, unless a newer one changed it.
+The current versions contain everything listed under the older ones, unless a newer one changed it.
+
+## TFT display 2.3 (27 December 2026)
+- The dBm and, while transmitting, the SWR, power, voltage or current are in large digits in the lower line in VFO mode too, not only in memory channels. On HF and 6 m the number stays at the top when VFO-B is in the lower line or SPLIT and CLAR are both on.
+- The dBm number responds faster when a signal appears or disappears.
+- The transmitter (MAIN) and DSP do not change and stay at OK2HAM 2.1. From set 2.1 you only need to flash the TFT display, without a reset.
 
 ## Set OK2HAM 2.1: TFT display 2.1, transmitter (MAIN) OK2HAM 2.1 and DSP OK2HAM 2.1 (27 December 2026)
 

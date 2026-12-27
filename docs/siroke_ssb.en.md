@@ -2,7 +2,7 @@
 
 *[Česká verze](siroke_ssb.md) · [Back to the overview](../README.en.md)*
 
-With the OK2HAM 2.1 set the FT-991A can transmit SSB from roughly 100 Hz to 4 kHz and receive with WIDTH up to 4000 Hz. The widest original setting, `100-3000`, measures about 3.0 kHz.
+With the OK2HAM set the FT-991A can transmit SSB from roughly 100 Hz to 4 kHz and receive with WIDTH up to 4000 Hz. The widest original setting, `100-3000`, measures about 3.0 kHz.
 
 **You switch it on in the menu.** According to the code, the radio has the normal SSB width after flashing and a reset. If you do not want the extra width, there is nothing to set.
 

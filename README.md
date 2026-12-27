@@ -6,16 +6,16 @@
 
 **▶ [Pusť si video na YouTube](https://youtu.be/oZaFq5l4S7A)**: prohlídka úprav i širokého SSB za 20 minut, anglicky s českými titulky. Natočené je ještě s předchozí sestavou, TFT displejem 1.36.
 
-Neoficiální úpravy firmwaru transceiveru Yaesu **FT-991A**. Rádio má uvnitř tři firmwary a sestava **OK2HAM 2.1** upravuje všechny tři.
+Neoficiální úpravy firmwaru transceiveru Yaesu **FT-991A**. Rádio má uvnitř tři firmwary a sestava **OK2HAM** upravuje všechny tři.
 
 | Část | Co přinese | Základ Yaesu | Verze |
 |---|---|---|---|
-| **[TFT displej](docs/displej.md)** | Vodopád až 151 řádků, 64 barev, S-metr podle IARU, síla signálu v dBm, SWR a výkon číslem při vysílání, i v pamětech, číslice v barvě podle tebe | TFT V02-00 | **OK2HAM 2.1** |
+| **[TFT displej](docs/displej.md)** | Vodopád až 151 řádků, 64 barev, S-metr podle IARU, síla signálu v dBm, SWR a výkon číslem při vysílání, ve VFO i v pamětech, číslice v barvě podle tebe | TFT V02-00 | **OK2HAM 2.3** |
 | **[Potlačení šumu a filtry (DSP)](docs/dnr.md)** | DNR podle FTDX10 s profily pro SSB a CW, filtry pro SSB do 4 kHz | DSP V01-12 | **OK2HAM 2.1** |
 | **[Vysílač (MAIN)](docs/vysilac.md)** | Vysílání souvisle 1,8–56 MHz, 137–164 a 420–470 MHz, rozsahy spektra 5, 10 a 20 kHz, volby pro široké SSB | MAIN V02-07 | **OK2HAM 2.1** |
 
 > [!IMPORTANT]
-> **Nahrávají se vždycky všechny tři části.** Patří k sobě a jedna bez druhé neumí všechno, co je tu popsané. [Jak je získat a nahrát](docs/nahrani.md)
+> **Nahrávají se všechny tři části.** Patří k sobě a jedna bez druhé neumí všechno, co je tu popsané. Jen když už máš v rádiu sestavu 2.1, stačí nahrát TFT displej 2.3, bez resetu, a paměti zůstanou. [Jak je získat a nahrát](docs/nahrani.md)
 
 ## Široké SSB do 4 kHz
 

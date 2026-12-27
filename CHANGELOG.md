@@ -2,15 +2,20 @@
 
 *[English version](CHANGELOG.en.md)*
 
-Rádio má tři firmwary. Od sestavy 2.1 mají všechny stejné číslo a [nahrávají se společně](docs/nahrani.md):
+Rádio má tři firmwary. [Nahrávají se společně](docs/nahrani.md), každý má svoje číslo:
 
 | Firmware | Co dělá | Verze teď |
 |---|---|---|
-| **TFT displej** | obrazovka, vodopád, S-metr | OK2HAM 2.1 |
+| **TFT displej** | obrazovka, vodopád, S-metr | OK2HAM 2.3 |
 | **Vysílač (MAIN)** | vysílání, rozsahy spektra a široké SSB v menu | OK2HAM 2.1 |
 | **Potlačení šumu a filtry (DSP)** | profily DNR, filtry SSB | OK2HAM 2.1 |
 
-Dřív měl každý firmware vlastní číslo. Všechno, co je u starších verzí, má i sestava 2.1, pokud to novější verze nezměnila.
+Všechno, co je u starších verzí, má i ta dnešní, pokud to novější verze nezměnila.
+
+## TFT displej 2.3 (27. 12. 2026)
+- Číslo v dBm a při vysílání SWR, výkon, napětí nebo proud je velkým písmem dole i ve VFO, nejen v pamětech. Na KV a 6 m zůstává nahoře, když je ve spodním řádku VFO-B nebo svítí SPLIT a CLAR zároveň.
+- Číslo v dBm rychleji zareaguje, když signál naskočí nebo zmizí.
+- Vysílač (MAIN) ani DSP se nemění, zůstávají OK2HAM 2.1. Ze sestavy 2.1 stačí nahrát TFT displej, bez resetu.
 
 ## Sestava OK2HAM 2.1: TFT displej 2.1, vysílač (MAIN) OK2HAM 2.1 a DSP OK2HAM 2.1 (27. 12. 2026)
 
