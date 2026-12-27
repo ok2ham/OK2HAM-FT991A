@@ -77,6 +77,6 @@ The texts and pictures in this repository belong to OK2HAM, all rights reserved.
 
 **The cat design on the start screen is expressly the property of OK2HAM.** Any use, modification or distribution of it outside this firmware is prohibited.
 
-As of 27 December 2026, about 62 hours of work have gone into this project.
+As of 27 December 2026, about 68 hours of work have gone into this project.
 
 73, OK2HAM
