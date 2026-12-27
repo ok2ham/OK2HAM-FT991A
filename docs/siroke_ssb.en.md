@@ -140,4 +140,4 @@ With any other DSP, MAIN 2.1 transmits the wide settings only at the normal 100 
 
 The treble correction, the carrier and the second filter belong together and to MAIN; the numbers cannot be carried over piece by piece. The measurements here used a Siglent SSA3075X-R analyser and an SSG3032X generator, with a Bird 8922 load and 40 and 30 dB attenuators.
 
-There is more in the article [Experimentální FW pro FT991A V](https://ok2ham.cz/novinky/80-experimentalni-fw-pro-ft991a-v) (in Czech) and in the [manual (PDF)](https://ok2ham.cz/FT-991A_OK2HAM_wide_SSB_manual_en.pdf).
+There is more in the article [Experimentální FW pro FT991A V](https://ok2ham.cz/novinky/80-experimentalni-fw-pro-ft991a-v) (in Czech) and in the [OK2HAM 2.3 manual (PDF)](https://ok2ham.cz/FT-991A_OK2HAM_2.3_manual_en.pdf).

@@ -140,4 +140,4 @@ S jiným DSP pustí MAIN 2.1 široké volby jen v běžné šířce 100 až 3000
 
 Dorovnání výšek, nosná i druhý filtr patří k sobě a k MAINu, čísla nejdou přenášet po kouskách. Tady se měřilo analyzátorem Siglent SSA3075X-R a generátorem SSG3032X, do zátěže Bird 8922 přes útlumové články 40 a 30 dB.
 
-Víc je v článku [Experimentální FW pro FT991A V](https://ok2ham.cz/novinky/80-experimentalni-fw-pro-ft991a-v) a v [příručce (PDF)](https://ok2ham.cz/FT-991A_OK2HAM_siroke_SSB_navod_cs.pdf).
+Víc je v článku [Experimentální FW pro FT991A V](https://ok2ham.cz/novinky/80-experimentalni-fw-pro-ft991a-v) a v [příručce OK2HAM 2.3 (PDF)](https://ok2ham.cz/FT-991A_OK2HAM_2.3_navod_cs.pdf).

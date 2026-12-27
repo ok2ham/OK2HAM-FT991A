@@ -60,7 +60,7 @@ The reset erases the memories and settings, so write them down first. Keep the o
 
 ## More information
 
-**User manual (PDF):** [English](https://ok2ham.cz/FT-991A_OK2HAM_wide_SSB_manual_en.pdf), [Czech](https://ok2ham.cz/FT-991A_OK2HAM_siroke_SSB_navod_cs.pdf)
+**User manual OK2HAM 2.3 (PDF):** [English](https://ok2ham.cz/FT-991A_OK2HAM_2.3_manual_en.pdf), [Czech](https://ok2ham.cz/FT-991A_OK2HAM_2.3_navod_cs.pdf)
 
 In Czech only:
 

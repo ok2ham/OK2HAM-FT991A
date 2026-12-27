@@ -60,7 +60,7 @@ Reset smaže paměti i nastavení, předem si je opiš. Originální soubory si 
 
 ## Víc informací
 
-- **Uživatelská příručka (PDF):** [česky](https://ok2ham.cz/FT-991A_OK2HAM_siroke_SSB_navod_cs.pdf), [anglicky](https://ok2ham.cz/FT-991A_OK2HAM_wide_SSB_manual_en.pdf)
+- **Uživatelská příručka OK2HAM 2.3 (PDF):** [česky](https://ok2ham.cz/FT-991A_OK2HAM_2.3_navod_cs.pdf), [anglicky](https://ok2ham.cz/FT-991A_OK2HAM_2.3_manual_en.pdf)
 - [ok2ham.cz/ft991a](https://ok2ham.cz/ft991a): přehled všech úprav na webu
 - Články: [1. díl, vysílač](https://ok2ham.cz/novinky/73-experimentalni-fw-pro-ft991a), [2. díl, potlačení šumu](https://ok2ham.cz/novinky/74-experimentalni-fw-pro-ft991a-ii), [3. díl, displej](https://ok2ham.cz/novinky/75-experimentalni-fw-pro-ft991a-iii), [4. díl, S-metr a dBm](https://ok2ham.cz/novinky/79-experimentalni-fw-pro-ft991a-iv), [5. díl, široké SSB](https://ok2ham.cz/novinky/80-experimentalni-fw-pro-ft991a-v)
 - [Historie verzí](CHANGELOG.md)
