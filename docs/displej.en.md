@@ -193,9 +193,9 @@ The scales and dBm have been verified with a signal generator on versions 1.32 a
 
 With version 1.37 the small S-meter in a memory without a name has been verified on the radio. With version 1.42 it has been verified that the digit choice is remembered, that the number on 2 m FM stays down in a memory, after turning the knob and with the F(M-LIST) menu open, and how a memory on CB with SPLIT looks.
 
-With TFT display 2.1 it has been verified on the radio that the version screen shows OK2HAM 2.1 for all three parts, and that the number in memory channels is in its place in receive on 2 m FM and on 20 m in USB and FM. The green digits from the patcher have been verified too.
+With TFT display 2.1 it has been verified on the radio that the version screen shows OK2HAM 2.1 for all three parts, and that the number in memory channels is in its place in receive on 2 m FM and on 20 m in USB and FM. The green digits from the patcher have been verified too: a tap switches between them and the original white ones, and the choice is kept after the radio is switched on again.
 
-**Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW, scales I and P on HF outside 20 m and on 6 m in SSB, the corrected reading on 6 m FM with AMP2, the clock running overnight with TFT display 1.34 or newer, the number in memory channels while transmitting, with ATT and on HF with SPLIT (TFT display 2.1), the I and P reading below S1, a custom digit colour, and, with green digits, switching by a tap and remembering the choice after power-off.
+**Not yet tested on a radio:** the number next to the VFO label and the small S-meter while transmitting CW, scales I and P on HF outside 20 m and on 6 m in SSB, the corrected reading on 6 m FM with AMP2, the clock running overnight with TFT display 1.34 or newer, the number in memory channels while transmitting, with ATT and on HF with SPLIT (TFT display 2.1), the I and P reading below S1, and a custom digit colour.
 
 ## How it works
 

@@ -195,9 +195,9 @@ Stupnice a dBm jsou ověřené generátorem na verzích 1.32 a 1.33, ze kterých
 
 Na verzi 1.37 je na rádiu ověřený malý S-metr v paměti beze jména. Na verzi 1.42 je ověřené, že se volba číslic pamatuje, že číslo na 2 m FM zůstane dole v paměti i po otočení knoflíkem a s nabídkou F(M-LIST), a zobrazení paměti na CB se SPLIT.
 
-Na TFT displeji 2.1 je na rádiu ověřené, že obrazovka verzí ukazuje OK2HAM 2.1 u všech tří částí a že číslo v pamětech sedí na svém místě při příjmu na 2 m ve FM a na 20 m v USB i FM. Ověřené jsou i zelené číslice z patcheru.
+Na TFT displeji 2.1 je na rádiu ověřené, že obrazovka verzí ukazuje OK2HAM 2.1 u všech tří částí a že číslo v pamětech sedí na svém místě při příjmu na 2 m ve FM a na 20 m v USB i FM. Ověřené jsou i zelené číslice z patcheru: klepnutí je přepíná s původními bílými a volba vydrží i po novém zapnutí.
 
-**Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW, stupnice I a P na KV mimo 20 m a na 6 m v SSB, oprava údaje na 6 m FM s AMP2, chod hodin přes noc na TFT displeji 1.34 a novějším, číslo v pamětech při vysílání, s ATT a na KV se SPLIT (TFT displej 2.1), údaj I a P pod S1, vlastní barva číslic a u zelených přepínání klepnutím a zapamatování po vypnutí.
+**Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW, stupnice I a P na KV mimo 20 m a na 6 m v SSB, oprava údaje na 6 m FM s AMP2, chod hodin přes noc na TFT displeji 1.34 a novějším, číslo v pamětech při vysílání, s ATT a na KV se SPLIT (TFT displej 2.1), údaj I a P pod S1 a vlastní barva číslic.
 
 ## Jak to funguje
 
