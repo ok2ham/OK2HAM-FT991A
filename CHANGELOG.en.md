@@ -10,59 +10,78 @@ The radio has three firmwares. From set 2.1 on they all have the same number and
 | **Transmitter (MAIN)** | transmitting, spectrum spans and wide SSB in the menu | OK2HAM 2.1 |
 | **Noise reduction and filters (DSP)** | DNR profiles, SSB filters | OK2HAM 2.1 |
 
-Before that, each firmware had its own number. TFT displays before v11 were experimental and are not described here. TFT display v16 is followed by 1.23; v17 to v22 were working builds and were not released.
+Before that, each firmware had its own number. Set 2.1 contains everything listed under the older versions, unless a newer one changed it.
 
 ## Set OK2HAM 2.1: TFT display 2.1, transmitter (MAIN) OK2HAM 2.1 and DSP OK2HAM 2.1 (27 December 2026)
 
-**One set instead of two.** The separate Standard set ends. Wide SSB is switched on in the menu; according to the code, the radio has the normal width after a reset. The changes are relative to TFT display 1.36 and MAIN OK2HAM 1.3.
+**One set; all three parts are flashed.** Wide SSB is switched on in the menu; according to the code, the radio has the normal width after a reset.
 
 TFT display 2.1:
-- Choose the colour of the frequency digits in the patcher: amber, green or your own. Tapping the frequency still switches to the original Yaesu digits.
-- dBm, SWR, power, voltage and current are now shown in memory channels too, in all modes.
-- The small S-meter is also visible in a memory that has no name.
-- On scales I and P the S-meter moves smoothly below the Yaesu S1 as well. The dBm has `<` before the number there.
+- In memory channels, dBm, SWR, power, voltage and current are shown in all modes, in large digits lower down.
 - The version screen shows OK2HAM 2.1 for all three parts.
-- The secret surprise stays.
 
 Transmitter (MAIN) OK2HAM 2.1:
-- The same as MAIN OK2HAM 1.3, only the version number has changed. Reset the radio after flashing.
+- The same as MAIN OK2HAM 1.3 with a new version number. Reset the radio after flashing, and write down the memories and settings first.
 
 DSP OK2HAM 2.1:
 - The same file as DSP OK2HAM 1.3. It reports V01-15 itself; the TFT display adds the number 2.1.
 
-TFT displays 1.37 to 1.42 were working builds and were not released.
+## TFT display 1.42 (27 December 2026)
+- Choose the colour of the frequency digits in the patcher: amber, green or your own. The lower frequency, the CLAR offset, the dBm and the scale letter use the same colour.
+- Tapping the frequency switches between the chosen colour and the original Yaesu digits.
+
+## TFT display 1.41 (27 December 2026)
+- In FM memory channels the number stays in place in the F(M-LIST) menu, MENU, the memory list, CW TEXT, GPS and while choosing a band or mode.
+
+## TFT display 1.40 (27 December 2026)
+- After you turn the knob in a memory channel (from MEM to MT), the number in FM stays down and does not jump to the top.
+
+## TFT display 1.39 (27 December 2026)
+- In FM memory channels on HF, including CB, and on 6 m, the number is large, with its unit, in the lower line, and does not disappear with ATT or the tuner.
+
+## TFT display 1.38 (27 December 2026)
+- FM memory channels show the dBm and, while transmitting, the SWR, power, voltage or current, lower left under the FM box.
+- On scales I and P the S-meter also moves smoothly a little below the Yaesu S1.
+
+## TFT display 1.37 (27 December 2026)
+- The small S-meter is also visible in a memory that has no name.
 
 ## Wide SSB: TFT display 1.36, transmitter (MAIN) OK2HAM 1.3 and DSP OK2HAM 1.3 (27 December 2026)
 
-**A new set; all three firmwares have to be flashed.** Standard with TFT display 1.34 and transmitter (MAIN) OK2HAM 1.2 stays unchanged. Details are on the [Wide SSB](docs/siroke_ssb.en.md) page.
+Details are on the [Wide SSB](docs/siroke_ssb.en.md) page.
 
-Transmitter (MAIN) OK2HAM 1.3, for TFT display 1.36:
+Transmitter (MAIN) OK2HAM 1.3:
 - Menu 110 has the new settings MIC 4000 and USB 4000 for transmitting SSB from roughly 100 Hz to 4 kHz. USB 4000 has been measured, about 4.1 kHz. MIC 4000 is only calculated.
 - WIDTH in SSB goes up to 4000 Hz. Above 3200 Hz the roofing filter switches to 15 kHz.
 - Safeguard: without the right DSP the new settings transmit only at the normal width.
-- The spectrum spans and the transmitter unlock are the same as in MAIN OK2HAM 1.2. A reset is needed after flashing.
 
 DSP OK2HAM 1.3:
 - Wider SSB transmit and receive filters, plus a correction for the treble that the radio's analogue filters remove.
-- DNR passes audio up to 4 kHz when WIDTH is above 3200 Hz. The DNR profile can be chosen as in Standard.
-- It reports V01-15 itself; TFT display 1.36 shows the name OK2HAM 1.3.
+- DNR passes audio up to 4 kHz when WIDTH is above 3200 Hz.
 
 TFT display 1.36:
-- The version screen shows OK2HAM 1.36, and OK2HAM 1.3 for the right DSP.
-- Otherwise the same as TFT display 1.34.
+- The version screen shows the OK2HAM name for the DSP too.
 
-TFT display 1.35 was a working build and was not released.
+## TFT display 1.35 (26 December 2026)
+- The version screen shows the OK2HAM number for the TFT display instead of V02-00.
 
 ## TFT display 1.34 (25 December 2026)
-- The S-meter has three scales: Y (Yaesu, default), I (IARU) and P (IARU including the preamplifier gain). Hold the frequency for 2 seconds to change them; the letter is to the left of the clock. Y and I are remembered after power-off.
-- In receive, the signal level in dBm is shown next to the VFO label.
-- The small S-meter at the top is always visible, also with the large S-meter and in the menu.
+- The dBm is also shown on the default scale Y.
+- After transmitting or changing the band or preamplifier, the dBm comes back within 0.2 s.
+- A more accurate reading above S9 on 6 m FM.
+
+## TFT display 1.33 (25 December 2026)
+- The small S-meter at the top is always visible, also with the large S-meter, in the menu and on the option screens.
 - The +20, +40 and +60 on the small S-meter are red, because blue was hard to read.
 - The IARU scale and dBm also work in the airband, 118 to 137 MHz in AM.
 - With white frequency digits the dBm and the scale letter are white too.
-- The secret surprise stays.
 
-The transmitter (MAIN) is unchanged, OK2HAM 1.2 is still current. TFT displays 1.31 to 1.33 were working builds and were not released.
+## TFT display 1.32 (25 December 2026)
+- In receive, the signal level in dBm is shown next to the VFO label. `<` and `>` mean that the signal is outside the S-meter range.
+
+## TFT display 1.31 (25 December 2026)
+- The S-meter has three scales: Y (Yaesu, default), I (IARU) and P (IARU including the preamplifier gain). Hold the frequency for 2 seconds to change them; the letter is to the left of the clock.
+- Scales Y and I are remembered after power-off.
 
 ## TFT display 1.30 and transmitter (MAIN) OK2HAM 1.2 (25 December 2026)
 
@@ -75,24 +94,22 @@ Transmitter (MAIN) OK2HAM 1.2:
 - Menu 116 now offers spectrum spans of 5, 10 and 20 kHz.
 - The waterfall with spectrum is the default after a reset (menu 115).
 - The transmitter modification is unchanged. Reset the radio after flashing, as before.
-- The radio shows it as OK2HAM 1.2; the previous MAIN (1.1, transmitter unlock) shows just OK2HAM.
+- The radio shows it as OK2HAM 1.2.
 
 ## TFT display 1.29 (24 December 2026)
-- The CLAR offset and the VFO-B frequency below the main frequency use the same digits as the VFO and switch together with it.
 - The digit style is remembered after power-off. The default is amber.
 - After power-on you always get the waterfall with spectrum. F.WATERFALL stays in menu 115, but only lasts until power-off.
 - If F.WATERFALL was saved, the white digits appear after flashing. Just tap the frequency once.
 
-TFT display 1.28 was a working build and was not released.
+## TFT display 1.28 (24 December 2026)
+- The CLAR offset and the VFO-B frequency below the main frequency use the same digits as the VFO and switch together with it.
 
 ## TFT display 1.27 (24 December 2026)
 - The start screen shows the version number next to the OK2HAM signature.
 
-## TFT display 1.26 (24 December 2026)
+## TFT display 1.24 to 1.26 (24 December 2026)
 - Fixed: the small S-meter no longer flickers when the minute changes.
 - A secret surprise.
-
-TFT displays 1.24 and 1.25 were working builds and were not released.
 
 ## TFT display 1.23 (24 December 2026)
 New since TFT display v16:
@@ -126,3 +143,10 @@ New since TFT display v16:
 ## TFT display v11 (22 December 2026)
 - Our own waterfall with a 160-line history, four heights, the WF REF and WF GAIN panel, and a view without the spectrum.
 - Settings stored in the clock chip.
+
+## Transmitter (MAIN) OK2HAM 1.1 (December 2026)
+- Continuous transmitting on 1.8 to 56 MHz, 137 to 164 MHz and 420 to 470 MHz.
+- The version screen shows OK2HAM instead of V02-07.
+
+## Noise reduction (DSP), DNR profiles (December 2026)
+- DNR based on the FTDX10, with profiles for SSB and CW and custom settings for all 15 levels.

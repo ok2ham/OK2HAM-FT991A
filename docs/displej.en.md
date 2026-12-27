@@ -189,9 +189,9 @@ With TFT display 1.23, the following has been verified on the radio: tuning with
 
 With TFT display 1.34 it has been verified on the radio that the small S-meter stays on without flickering, also while transmitting in SSB, that the dBm is shown on scale Y as well, and that it comes back almost immediately after transmitting.
 
-The scales and dBm have been verified with a signal generator on the working builds 1.32 and 1.33, which the released 1.34 is based on: scale I on 20 m, 2 m and 70 cm in SSB, on 2 m, 70 cm and 6 m in FM and at 125 MHz in AM, and scale P on 20 m. The reading was within 2 dB, except for 6 m FM with AMP2, where it was 3 dB too high; TFT display 1.34 corrects this. It has also been verified on the radio that scale I is remembered after power-off and that the dBm gives way to the METER reading while transmitting.
+The scales and dBm have been verified with a signal generator on versions 1.32 and 1.33, which 1.34 is based on: scale I on 20 m, 2 m and 70 cm in SSB, on 2 m, 70 cm and 6 m in FM and at 125 MHz in AM, and scale P on 20 m. The reading was within 2 dB, except for 6 m FM with AMP2, where it was 3 dB too high; TFT display 1.34 corrects this. It has also been verified on the radio that scale I is remembered after power-off and that the dBm gives way to the METER reading while transmitting.
 
-With the working build 1.37 the small S-meter in a memory without a name has been verified on the radio. With the working build 1.42 it has been verified that the digit choice is remembered, that the number on 2 m FM stays down in a memory, after turning the knob and with the F(M-LIST) menu open, and how a memory on CB with SPLIT looks.
+With version 1.37 the small S-meter in a memory without a name has been verified on the radio. With version 1.42 it has been verified that the digit choice is remembered, that the number on 2 m FM stays down in a memory, after turning the knob and with the F(M-LIST) menu open, and how a memory on CB with SPLIT looks.
 
 With TFT display 2.1 it has been verified on the radio that the version screen shows OK2HAM 2.1 for all three parts, and that the number in memory channels is in its place in receive on 2 m FM and on 20 m in USB and FM.
 
