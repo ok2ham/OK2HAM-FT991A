@@ -1,24 +1,22 @@
-# Displej (TFT), OK2HAM 1.34
+# TFT displej, OK2HAM 2.1
 
 *[English version](displej.en.md) · [Zpět na přehled](../README.md)*
 
-> Tahle stránka popisuje displej 1.34 ze sestavy Standard. Displej 1.36 ze sestavy [Široké SSB](siroke_ssb.md) umí totéž, jen navíc ukazuje názvy OK2HAM na obrazovce verzí. Nahrává se vždycky spolu s MAIN OK2HAM 1.3 a DSP OK2HAM 1.3.
-
-Vodopád vysoký až 151 řádků, 64 barev, malý S-metr i se stupnicí podle IARU, síla signálu v dBm, při vysílání SWR a výkon číslem a nastavení, které přežije vypnutí. Vychází z originálu TFT V02-00.
+Vodopád vysoký až 151 řádků, 64 barev, malý S-metr i se stupnicí podle IARU, síla signálu v dBm, při vysílání SWR a výkon číslem, číslice v barvě podle tebe a nastavení, které přežije vypnutí. Vychází z originálu TFT V02-00.
 
 ![Největší vodopád na FT-991A](obrazky/nejvetsi_vodopad.gif)
 
-*Animace je ze simulátoru displeje 1.36, signály jsou umělé.*
+*Animace je ze simulátoru TFT displeje 1.36, signály jsou umělé.*
 
-Soubor `TFT_OK2HAM_1.34.bin` ti z balíku `FT-991A_TFW_V0200.zip` složí [web patcher](https://ok2ham.cz/ft991a_patcher.html), postup je v [přehledu](../README.md#jak-úpravy-získat). Zelené **Hotovo** znamená, že výsledek sedí s vydanou verzí bajt po bajtu.
+TFT displej se nahrává spolu s DSP a MAIN jako jedna sestava. Soubory, tlačítka i kontrolní součty jsou na stránce [Jak sestavu získat a nahrát](nahrani.md).
 
 ## Porovnání s originálem
 
-Vlevo původní displej Yaesu V02-00, vpravo displej OK2HAM 1.34 se stejným signálem i hodnotami. U největší výšky a SWR má displej 1.34 velký S-metr vypnutý a zůstává jen malý nahoře, který originál nemá.
+Vlevo původní displej Yaesu V02-00, vpravo TFT displej OK2HAM se stejným signálem i hodnotami. U největší výšky a SWR má TFT displej OK2HAM velký S-metr vypnutý a zůstává jen malý nahoře, který originál nemá.
 
-![Původní displej Yaesu a OK2HAM 1.34 vedle sebe](obrazky/porovnani.png)
+![Původní displej Yaesu a TFT displej OK2HAM vedle sebe](obrazky/porovnani.png)
 
-*Kreslené náhledy displeje a animace jsou ze simulátoru s displejem 1.34 nebo 1.36, který vypadá stejně. Obrázky REF a GAIN jsou z displeje 1.23 nebo staršího: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
+*Náhledy a animace jsou ze simulátoru, většinou s TFT displejem 1.34 nebo 1.36. Mimo paměti vypadá verze 2.1 stejně. Obrázky REF a GAIN jsou z verze 1.23 nebo starší: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
 
 ## Co umí
 
@@ -29,10 +27,11 @@ Vlevo původní displej Yaesu V02-00, vpravo displej OK2HAM 1.34 se stejným sig
 - S-metr ve třech stupnicích: Yaesu, IARU a IARU se ziskem předzesilovače.
 - Síla přijímaného signálu v dBm vedle VFO.
 - SWR, výkon, napětí nebo proud číslem vedle VFO. Barva SWR hned ukáže, jestli je v pořádku.
+- [Tahle čísla i v pamětech](#čísla-v-pamětech), ve všech druzích provozu.
 - Červená frekvence při vysokém SWR.
-- Popisky pro rozsahy spektra 5, 10 a 20 kHz, spolu s MAIN OK2HAM 1.2.
+- Popisky pro rozsahy spektra 5, 10 a 20 kHz, spolu s MAIN OK2HAM.
 - REF, GAIN, počet barev, druh číslic a stupnice S-metru se pamatují i po vypnutí.
-- Frekvence v jantarových sedmisegmentových číslicích nebo v originálních číslicích Yaesu, přepneš klepnutím. Stejné číslice má i frekvence VFO-B a posun CLAR pod ní. Na úvodní obrazovce je kočka a číslo verze.
+- Frekvence v sedmisegmentových číslicích, jantarových nebo v [barvě, kterou si vybereš](#barva-číslic), nebo v originálních číslicích Yaesu. Přepneš klepnutím. Stejné číslice má i frekvence VFO-B a posun CLAR pod ní. Na úvodní obrazovce je kočka a číslo verze.
 
 ![Tekoucí vodopád a čtyři výšky](obrazky/animace_vysky_vodopadu.gif)
 
@@ -72,11 +71,17 @@ Malý S-metr nahoře zůstává ve všech čtyřech výškách.
 
 ![Žlutý panel WF REF a WF GAIN](obrazky/zluty_panel.png)
 
-Pod 64 barev jsou kroky hrubší, GAIN od 0.4 po 0,2 a REF po 4, jinak by se nastavení nevešlo do paměti. Druh číslic se uloží 2 sekundy po klepnutí, výchozí jsou jantarové sedmisegmentové. Stejně se uloží stupnice S-metru Y nebo I. Na P už v paměti nezbylo místo, po zapnutí je z něj I. Výška vodopádu ani F.WATERFALL se neukládá, po zapnutí je vždy vidět velký S-metr, tlačítka a vodopád se spektrem.
+Pod 64 barev jsou kroky hrubší, GAIN od 0.4 po 0,2 a REF po 4, jinak by se nastavení nevešlo do paměti. Druh číslic se uloží 2 sekundy po klepnutí, výchozí jsou sedmisegmentové. Stejně se uloží stupnice S-metru Y nebo I. Na P už v paměti nezbylo místo, po zapnutí je z něj I. Výška vodopádu ani F.WATERFALL se neukládá, po zapnutí je vždy vidět velký S-metr, tlačítka a vodopád se spektrem.
 
-**Přechod ze starší verze:** REF, GAIN a počet barev zůstanou. Kdo měl uložený F.WATERFALL, tomu po nahrání naskočí bílé originální číslice. Stačí jednou klepnout na frekvenci a jantarové už zůstanou.
+**Přechod ze starší verze:** REF, GAIN a počet barev zůstanou. Kdo měl uložený F.WATERFALL, tomu po nahrání naskočí bílé originální číslice. Stačí jednou klepnout na frekvenci a sedmisegmentové už zůstanou.
 
-![Sedmisegmentové a originální číslice](obrazky/cislice.png)
+### Barva číslic
+
+Barvu sedmisegmentových číslic si vybereš v [patcheru](https://ok2ham.cz/ft991a_patcher.html) před stažením: jantarovou, zelenou `#00FF00` nebo vlastní odstín. Stejnou barvu má i spodní frekvence, posun CLAR, číslo v dBm a písmeno stupnice. Klepnutí na frekvenci přepíná mezi touhle barvou a bílými číslicemi Yaesu.
+
+Barva je napevno v nahraném souboru. Když chceš jinou, stáhni nový ZIP a nahraj znovu jen TFT displej, bez resetu. Příliš tmavou barvu patcher odmítne a u červené upozorní, že nepoznáš [varování před vysokým SWR](#swr).
+
+![Jantarové, zelené a originální číslice](obrazky/cislice.png)
 
 ### Co dělá REF a co GAIN
 
@@ -93,13 +98,13 @@ REF barevnou škálu posouvá, GAIN ji stlačuje nebo roztahuje. Pod 1.0 není �
 Originál jde zúžit nejvýš na 50 kHz. Na FM to stačí, na KV je to moc hrubé. V menu 116 (SCP SPAN FREQ) teď jdou vybrat i rozsahy 5, 10 a 20 kHz.
 
 > [!IMPORTANT]
-> **Patří k sobě dva firmwary, nahraj oba:** [MAIN OK2HAM 1.2](vysilac.md) nové rozsahy v menu zapne a displej od verze 1.30 k nim kreslí popisky v rozích. Se samotným displejem se v menu neobjeví, se samotným MAIN budou bez popisků. Starší MAIN OK2HAM 1.1 je neumí.
+> **Potřebují MAIN i TFT displej OK2HAM.** [MAIN](vysilac.md) nové rozsahy v menu zapne a TFT displej k nim kreslí popisky v rozích. Se samotným TFT displejem se v menu neobjeví, se samotným MAIN budou bez popisků.
 
 ![Rozsahy 5, 10, 20 a 50 kHz s popisky](obrazky/rozsahy.png)
 
 Popisky nových rozsahů jsou jantarové, od 50 kHz výš zůstaly bílé od Yaesu. Užší rozsah obraz hlavně zvětší: blízké signály víc neoddělí, protože to určuje filtr v rádiu.
 
-MAIN OK2HAM 1.2 má také jako výchozí vodopád se spektrem. S originálním MAIN naskočí po resetu jen spektrum, vodopád pak zapneš v menu 115 volbou WATER FALL.
+MAIN OK2HAM má také jako výchozí vodopád se spektrem. S originálním MAIN naskočí po resetu jen spektrum, vodopád pak zapneš v menu 115 volbou WATER FALL.
 
 ## S-metr Y, I, P a síla signálu v dBm
 
@@ -124,9 +129,10 @@ Podle IARU je S9 −73 dBm do 30 MHz a −93 dBm nad 30 MHz, jeden S-stupeň je 
 **Na co myslet:**
 
 - Přepočet vychází z měření generátorem na jednom FT-991A. Na tvém se může o pár decibelů lišit, měřicí přístroj to není.
-- Stažený RF GAIN displej nezná a číslo pak ukazuje víc, než přichází.
+- Stažený RF GAIN displej nezná a číslo pak ukazuje víc, než přichází. Na KV s ním ve stupnicích I a P údaj skočí nahoru, protože rádio nižší úroveň displeji nepošle. Práh RF GAIN proto nastavuj ve stupnici Y, tam jde jemně.
+- Pod S1 podle Yaesu pokračuje ručka v I a P stejným sklonem jako nad S1. Přesný je údaj asi jen 1 až 3 dB pod tuhle hranici, níž je jen orientační a v dBm je před ním `<`.
 - `<` před číslem znamená signál pod rozsahem S-metru, `>` nad ním. Na 2 m FM ručka nad −78 dBm už neroste.
-- V provozu z paměti a ve WIRES-X je na tom místě číslo kanálu nebo DG-ID, dBm se tam neukáže. Stupnice fungují i tam.
+- V provozu z paměti je dBm [o kus níž](#čísla-v-pamětech). Ve WIRES-X je na jeho místě DG-ID a dBm se neukáže, stupnice fungují i tam.
 - S bílými číslicemi frekvence je bílé i dBm a písmeno.
 
 ## Malý S-metr a číslo při vysílání
@@ -147,7 +153,19 @@ Malý S-metr je mezi nápisem VFO a hodinami. Zůstává i s velkým S-metrem, v
 
 - První číslo je změřené do 75 ms po zaklíčování a ukáže se při nejbližším překreslení displeje.
 - Watty počítá displej z ukazatele výkonu, takže přesnost závisí na seřízení rádia. Wattmetr to nenahradí.
-- Když má paměť jméno, zabírá stejné místo a malý S-metr se nekreslí. Není ani na klávesnicích. V provozu z paměti se nekreslí číslo, protože je tam číslo paměti.
+- Když má paměť jméno, zabírá stejné místo a malý S-metr se nekreslí. V paměti beze jména vidět je. Není ani na klávesnicích.
+
+### Čísla v pamětech
+
+V provozu z paměti je vedle nápisu MEM číslo paměti, proto jsou dBm, SWR, výkon, napětí i proud o kus níž. Platí to ve všech druzích provozu a zůstanou tam i po otočení knoflíkem (MT), v menu a v dalších nabídkách.
+
+![Čísla v pamětech na KV a na 2 m](obrazky/pameti.png)
+
+| Pásmo | Kde číslo je |
+|---|---|
+| KV a 6 m | ve spodním řádku mezi IPO/AMP a údajem CLAR nebo spodní frekvencí |
+| 2 m a 70 cm | vlevo dole pod rámečkem s druhem provozu |
+| KV a 6 m s VFO-B ve spodním řádku, nebo se SPLIT a CLAR zároveň | dole není místo, číslo je menší nahoře vedle druhu provozu |
 
 ### SWR
 
@@ -159,40 +177,27 @@ Celá obrazovka při ladění tunerem na 3,773 MHz:
 
 ![Ladění tunerem, SWR klesá](obrazky/ladeni_tunerem.gif)
 
-*Animace je ze simulátoru displeje 1.36, hodnoty jsou umělé. Na rádiu je číslo průměr za 0,4 s, proto se při rychlém ladění na okamžik liší od proužku.*
+*Animace je ze simulátoru TFT displeje 1.36, hodnoty jsou umělé. Na rádiu je číslo průměr za 0,4 s, proto se při rychlém ladění na okamžik liší od proužku.*
 
 S METER na SWR od hodnoty 3.2 **zčervená i frekvence**. Vrátí se pod 3.0 nebo po puštění PTT. Funguje to i s velkým S-metrem a v režimu SPECTRUM. S jinou volbou METER displej SWR nezná, takže frekvence nezčervená.
 
 ![Červená frekvence při vysokém SWR](obrazky/cervena_frekvence.png)
 
-## Nahrání do rádia
-
-1. Vypni rádio, odpoj anténu i ostatní kabely, připoj USB a zapni externí zdroj.
-2. Drž `F(M-LIST)` + `BAND` + `MODE` a k tomu stiskni a podrž `[POWER]`. Displej zůstane prázdný a pruh vpravo u VFO-A svítí **červeně**. Když svítí zeleně nebo naběhne normální obrazovka, nepokračuj.
-3. V programu `TFW.exe` z balíku Yaesu vyber Enhanced COM port, přes FileSelect soubor `TFT_OK2HAM_1.34.bin` a jednou stiskni Update.
-4. Počkej na hlášku **TFT firmware update complete.** Do té doby nic nevypínej ani neodpojuj.
-5. Dej OK, vypni rádio podržením `[POWER]`, v TFW dej End, odpoj USB a zapni rádio normálně. Číslo 1.34 uvidíš na úvodní obrazovce. Obrazovka verzí (`A=B` + `A/B`) ukazuje u displeje dál původní číslo Yaesu.
-
-Zpátky se vrátíš stejně, jen nahraješ originální `TFT_AH067M_V02-00.bin`. Obnovu displeje po přerušeném zápisu nikdo neověřil a oprava může znamenat otevřít rádio.
-
-### Kontrolní součty
-
-| Soubor | SHA-256 |
-|---|---|
-| Originál `TFT_AH067M_V02-00.bin` | `7df2119ce0d9b9074b1a0720bc20bf6f0189696884b2a8cc069fdf5104582fd4` |
-| `TFT_OK2HAM_1.34.bin` | `12b532dbf8c9b5e9fe9d79c3c51a7e5fcb7676434f28753f8b9d31fa7a729885` |
-
 ## Co je vyzkoušené
 
-Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na displeji v16, ze kterého novější vycházejí.
+Na rádiu funguje vodopád, WF REF a WF GAIN, uložení nastavení po vypnutí a zapnutí rádia, vysílání s otevřeným panelem, režim SPECTRUM (menu 115) i hodiny. Hodiny i nastavení displeje vydržely také celou noc s vypnutým zdrojem 13,8 V. To všechno je ověřené na TFT displeji v16, ze kterého novější vycházejí.
 
-Na displeji 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od displeje 1.26 malý S-metr při změně minuty neproblikává. Na displeji 1.29 je na rádiu ověřené, že se druh číslic, REF a GAIN pamatují i po vypnutí, a jantarové číslo u CLAR i při SPLIT. S displejem 1.30 fungují na rádiu rozsahy spektra 5, 10 a 20 kHz. MAIN OK2HAM 1.2 na rádiu běží.
+Na TFT displeji 1.23 je na rádiu ověřené ladění tunerem, přepínání číslic, přepínání stupnice malého S-metru při vysílání, číslo SWR i s barvami, červená frekvence při vysokém SWR, výkon ve wattech a čísla VDD a ID. Od TFT displeje 1.26 malý S-metr při změně minuty neproblikává. Na TFT displeji 1.29 je na rádiu ověřené, že se druh číslic, REF a GAIN pamatují i po vypnutí, a jantarové číslo u CLAR i při SPLIT. S TFT displejem 1.30 fungují na rádiu rozsahy spektra 5, 10 a 20 kHz.
 
-Na displeji 1.34 je na rádiu ověřené, že malý S-metr svítí bez problikávání i při vysílání v SSB, že je dBm i ve stupnici Y a že se po vysílání skoro hned vrátí.
+Na TFT displeji 1.34 je na rádiu ověřené, že malý S-metr svítí bez problikávání i při vysílání v SSB, že je dBm i ve stupnici Y a že se po vysílání skoro hned vrátí.
 
-Stupnice a dBm jsou ověřené generátorem na pracovních displejích 1.32 a 1.33, ze kterých displej 1.34 vychází: stupnice I na 20 m, 2 m a 70 cm v SSB, na 2 m, 70 cm a 6 m ve FM a na 125 MHz v AM, stupnice P na 20 m. Údaj seděl do 2 dB, jen na 6 m FM s AMP2 byl o 3 dB vyšší a displej 1.34 to opravuje. Na rádiu je ověřené i to, že se stupnice I pamatuje po vypnutí a že se dBm při klíčování vymění za údaj METER.
+Stupnice a dBm jsou ověřené generátorem na pracovních verzích 1.32 a 1.33, ze kterých vydaná 1.34 vychází: stupnice I na 20 m, 2 m a 70 cm v SSB, na 2 m, 70 cm a 6 m ve FM a na 125 MHz v AM, stupnice P na 20 m. Údaj seděl do 2 dB, jen na 6 m FM s AMP2 byl o 3 dB vyšší a TFT displej 1.34 to opravuje. Na rádiu je ověřené i to, že se stupnice I pamatuje po vypnutí a že se dBm při klíčování vymění za údaj METER.
 
-**Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW, stupnice I a P na KV mimo 20 m a na 6 m v SSB, oprava údaje na 6 m FM s AMP2 a na displeji 1.34 chod hodin přes noc.
+Na pracovní verzi 1.37 je na rádiu ověřený malý S-metr v paměti beze jména. Na pracovní verzi 1.42 je ověřené, že se volba číslic pamatuje, že číslo na 2 m FM zůstane dole v paměti i po otočení knoflíkem a s nabídkou F(M-LIST), a zobrazení paměti na CB se SPLIT.
+
+Na TFT displeji 2.1 je na rádiu ověřené, že obrazovka verzí ukazuje OK2HAM 2.1 u všech tří částí a že číslo v pamětech sedí na svém místě při příjmu na 2 m ve FM a na 20 m v USB i FM.
+
+**Zatím nevyzkoušeno na rádiu:** číslo vedle VFO a malý S-metr při vysílání CW, stupnice I a P na KV mimo 20 m a na 6 m v SSB, oprava údaje na 6 m FM s AMP2, chod hodin přes noc na TFT displeji 1.34 a novějším, číslo v pamětech při vysílání, s ATT a na KV se SPLIT (TFT displej 2.1), údaj I a P pod S1 a jiná barva číslic než jantarová.
 
 ## Jak to funguje
 

@@ -2,16 +2,12 @@
 
 *[Česká verze](siroke_ssb.md) · [Back to the overview](../README.en.md)*
 
-A set of three firmwares that lets the FT-991A transmit SSB from roughly 100 Hz to 4 kHz and receive with WIDTH up to 4000 Hz. The widest original setting, `100-3000`, measures about 3.0 kHz.
+With the OK2HAM 2.1 set the FT-991A can transmit SSB from roughly 100 Hz to 4 kHz and receive with WIDTH up to 4000 Hz. The widest original setting, `100-3000`, measures about 3.0 kHz.
 
-| Firmware | Version | What it does in the set |
-|---|---|---|
-| Noise reduction and filters (DSP) | **DSP OK2HAM 1.3** | wider transmit and receive filters, DNR up to 4 kHz |
-| Display (TFT) | **display 1.36** | same as display 1.34, plus OK2HAM names on the version screen |
-| Transmitter (MAIN) | **MAIN OK2HAM 1.3** | `MIC 4000` and `USB 4000` in menu 110, WIDTH up to 4000 Hz, otherwise the same as MAIN 1.2 |
+**You switch it on in the menu.** According to the code, the radio has the normal SSB width after flashing and a reset. If you do not want the extra width, there is nothing to set.
 
 > [!IMPORTANT]
-> **Flash all three parts.** Wide SSB works properly only when the DSP, display and MAIN in the radio come from the same set. If you do not want the extra width, stay with [Standard](../README.en.md#two-sets) and flash only what you need.
+> **You need all three parts of the set in the radio:** the DSP has the wider filters, MAIN the new menu settings, and the TFT display is the matching version. [How to get and flash them](nahrani.en.md)
 
 ![Measured transmit signal: the 100-3000 setting and the new USB 4000](obrazky/en/ssb_porovnani.png)
 
@@ -69,7 +65,26 @@ Noise over USB, transmitter into a dummy load, analyser behind attenuators. Widt
 
 The first two rows are the ones in the chart above, averaged and taken at a low level. The bump left of the carrier with `100-3000` is the other sideband of the bass; with `USB 4000` it is not visible. The middle two rows are from working builds of MAIN and DSP. At 10 W the final set is flat within 3 dB from 300 Hz to 4 kHz and the skirts right next to the band are about 28 dB down. The carrier matches the VFO in both LSB and USB.
 
-The two-tone test was done only with a working DSP that has the same treble correction: at 50 and 100 W, IMD3 to IMD7 differed from the original transmission by 3 dB at most. Distortion grows as the tones move apart; with 1000 + 3900 Hz at 50 W the lower IMD3 was 7 dB worse than with 1000 + 1900 Hz. Reducing the power helps.
+### Two-tone test
+
+Tones at 700 + 1900 Hz over USB into a dummy load, `USB 4000` in set 2.1. The numbers are dB below the stronger tone, below the band / above the band, accurate to about 1 dB. The power is the peak calculated from the tone levels.
+
+| Radio set to | Transmission | Power | IMD3 | IMD5 | IMD7 |
+|---|---|---|---|---|---|
+| 10 W | original | 6.5 W | 31 / 33 | 42 / 44 | 59 / 59 |
+| 10 W | `USB 4000` | 9 W | 32 / 33 | 40 / 42 | 54 / 55 |
+| 50 W | original | 35 W | 33 / 37 | 34 / 37 | 44 / 47 |
+| 50 W | `USB 4000` | 33 W | 31 / 33 | 35 / 37 | 45 / 48 |
+| 100 W | original | 82 W | 31 / 31 | 32 / 36 | 36 / 40 |
+| 100 W | `USB 4000` | 108 W | 28 / 29 | 31 / 35 | 35 / 39 |
+
+![Two tones at 700 + 1900 Hz: original transmission on the left, USB 4000 on the right](obrazky/ssb_dvojton.png)
+
+*Radio set to 50 W: original transmission on the left, about 35 W, `USB 4000` on the right, about 33 W. The scale on the right starts 8.5 dB higher.*
+
+- **Compared with the original transmission,** IMD3 with `USB 4000` is 2 to 4 dB worse at 50 and 100 W and almost the same at 10 W. The power was not the same each time, though.
+- **Distortion grows as the tones move apart.** With 1000 + 3900 Hz, IMD3 was 26 / 31 dB at 32 W and 27 / 32 dB at 104 W.
+- **Do not overdrive.** At a peak of 146 W, IMD3 dropped to 18 / 19 dB. Reducing the power and the audio level helps.
 
 ## How it works
 
@@ -100,101 +115,23 @@ Tested on a radio:
 - transmit width with `USB 4000` in LSB and USB, and the treble correction,
 - keying with `USB 4000`,
 - receive with WIDTH up to 4000 Hz and DNR on noise, also while turning WIDTH quickly,
-- the names of all three parts on the version screen.
+- the OK2HAM names of all three parts on the version screen.
+
+Apart from the two-tone test, the measurements and tests were done with TFT display 1.36 and MAIN and DSP OK2HAM 1.3. In version 2.1 the DSP is the same and MAIN differs only in its version number.
 
 **Not yet tested on a radio:**
 - the `MIC 4000` setting and voice from a microphone,
 - whether the first syllable is clipped when keying,
 - suppression of the other sideband at the lowest tones,
-- a two-tone test and harmonics with the final set,
+- harmonics with the final set,
 - DATA modes,
-- any DNR profile other than SSB optimized in this set.
+- any DNR profile other than SSB optimized with the wide filters.
 
-## How to get it
+## Back to normal width
 
-1. Download all three packages from yaesu.com: `FT-991A DSP Firmware Version 01-12.zip`, `FT-991A_TFW_V0200.zip` and `FT-991A_MAIN_V0207.zip`.
-2. Open the [patcher set to Wide SSB 4 kHz](https://ok2ham.cz/ft991a_patcher.html?lang=en&ssb=4k) and drop the packages onto it; there is no need to unpack them.
-3. Choose a DNR profile. The default is SSB optimized; the other [profiles](dnr.en.md#profiles) and custom settings with sliders are available too.
-4. Download the ZIP and unpack all of it. Do not rename the files.
+Choose one of the original settings in menu 110 and set WIDTH to 3200 Hz or less. Nothing has to be flashed for that. Going back to the original firmware is covered in the [flashing procedure](nahrani.en.md#going-back-to-the-original).
 
-| Folder in the ZIP | File for the radio | Program |
-|---|---|---|
-| `1_DSP` | `AH067_V112X.dat` | `FW-DSP.exe` |
-| `2_DISPLAY` | `TFT_OK2HAM_1.36.bin` | `TFW.exe` |
-| `3_MAIN` | `AH067_V0207.SFL` | `YFSW024.exe` |
-| `BACK_TO_ORIGINAL` | your original files | the same programs |
-
-Some modified and original files have the same name. Tell them apart by the folder.
-
-## Flashing the radio
-
-The reset at the end erases the memories and menu settings, so **back them up or write them down first**. Flash in this order and one reset is enough.
-
-| Step | Hold | And then |
-|---|---|---|
-| 1. DSP | `F(M-LIST)` + `MENU(SETUP)` + `BAND` | switch on with `[POWER]` |
-| 2. Display | `F(M-LIST)` + `BAND` + `MODE` | press and hold `[POWER]` |
-| 3. MAIN | `TXW` + `SPLIT` | switch on the power supply, not `[POWER]` |
-| Reset after MAIN | `F(M-LIST)` | press and hold `[POWER]` |
-| Version check | `A=B` + `A/B` | press and hold `[POWER]` |
-
-### 1. DSP
-
-1. Switch the radio off and disconnect the antenna and all other cables except power. Connect USB and leave the power supply on.
-2. Hold `F(M-LIST)` + `MENU(SETUP)` + `BAND` and switch the radio on with `[POWER]`.
-3. In `FW-DSP.exe` choose the Enhanced COM port under Configure, select `AH067_V112X.dat` with Browse and press WRITE. Do not interrupt the write.
-4. After OK switch the radio off by holding `[POWER]` and close the program. No reset is needed here.
-
-### 2. Display
-
-1. Hold `F(M-LIST)` + `BAND` + `MODE` and, while holding them, press and hold `[POWER]`. The display stays blank and the bar to the right of VFO-A lights **red**. If it lights green or the normal screen appears, do not continue.
-2. In `TFW.exe` select the Enhanced COM port, choose `TFT_OK2HAM_1.36.bin` with FileSelect and press Update once.
-3. Wait for **TFT firmware update complete.** Until then do not switch off or disconnect anything. Nobody has verified how to recover the display after an interrupted write, and a repair may mean opening the radio.
-4. Press OK, switch the radio off by holding `[POWER]` and choose End in TFW.
-
-### 3. MAIN and reset
-
-1. Switch off both the radio and the power supply and unplug the power cable. Connect USB, then plug the power cable back in with the supply still off.
-2. Hold `TXW` + `SPLIT` below the VFO knob and switch on the power supply. Do not touch `[POWER]`. The radio stays dark, which is correct.
-3. In `YFSW024.exe` choose the Enhanced COM port under Configure and select `AH067_V0207.SFL` with Browse. Check that PRODUCT NAME is `FT-991A` and [CHECK SUM] is `036D2F3D`.
-4. Press WRITE and wait for **OK?** Do not interrupt the write.
-5. Click OK, switch off the power supply, unplug USB and switch the supply on again.
-6. **Reset:** hold `F(M-LIST)` and switch the radio on by holding `[POWER]`. Then switch it off and on normally.
-
-### Version check
-
-Switch the radio off, hold `A=B` + `A/B` and switch it on by holding `[POWER]`. It should show this:
-
-![Version screen: Main OK2HAM 1.3, DSP OK2HAM 1.3, TFT OK2HAM 1.36](obrazky/ssb_verze.png)
-
-| Line | Shows | What to do |
-|---|---|---|
-| Main | `V02-07`, `OK2HAM` or `OK2HAM 1.2` | the radio has a different MAIN; flash it and reset |
-| DSP | `V01-12` | a DSP without wide SSB; flash it |
-| DSP | `V01-15` | the DSP is right but the display is older; flash the display |
-| DSP | `V00-00` | the DSP did not answer; flash it again and, if that does not help, flash the original |
-| TFT | `V02-00` or a lower OK2HAM number | flash the display |
-
-The modified DSP itself reports `V01-15`; display 1.36 replaces that with `OK2HAM 1.3`. C4FM does not matter, the modification does not touch it.
-
-With any other DSP, MAIN 1.3 transmits the wide settings only at the normal 100 to 3000 Hz and limits WIDTH to 3200 Hz. This is a safeguard in the code, not tested on a radio, and no substitute for the missing part.
-
-### Checksums
-
-| File | Checksum |
-|---|---|
-| `TFT_OK2HAM_1.36.bin` | SHA-256 `1306705bb27ad930bcde23bb3d50b7dd0ca95e40adc5444a031a4ceb146cfc0d` |
-| `AH067_V0207.SFL`, MAIN OK2HAM 1.3 | [CHECK SUM] `036D2F3D`, over the whole memory `056B2F3D` |
-| `AH067_V112X.dat`, SSB optimized profile | `0x00A62F4A` |
-| `AH067_V112X.dat`, CW friendly profile | `0x00A62EC2` |
-| `AH067_V112X.dat`, CW optimized profile | `0x00A62C52` |
-| `AH067_V112X.dat`, Stock profile | `0x00A62D16` |
-
-Stock here means Yaesu's original DNR values; the wide SSB filters stay in the DSP.
-
-### Going back
-
-For normal width, just choose one of the original settings in menu 110 and set WIDTH to 3200 Hz or less. To return to the original firmware, flash all three files from the `BACK_TO_ORIGINAL` folder with the same buttons, including the reset after MAIN.
+With any other DSP, MAIN 2.1 transmits the wide settings only at the normal 100 to 3000 Hz and limits WIDTH to 3200 Hz. This is a safeguard in the code, not tested on a radio, and no substitute for the missing part.
 
 ## Before you start modifying it yourself
 
@@ -203,4 +140,4 @@ For normal width, just choose one of the original settings in menu 110 and set W
 
 The treble correction, the carrier and the second filter belong together and to MAIN; the numbers cannot be carried over piece by piece. The measurements here used a Siglent SSA3075X-R analyser and an SSG3032X generator, with a Bird 8922 load and 40 and 30 dB attenuators.
 
-There is more in the article [Experimentální FW pro FT991A V](https://ok2ham.cz/novinky/80-experimentalni-fw-pro-ft991a-v) (in Czech) and in the [Wide SSB manual (PDF)](https://ok2ham.cz/FT-991A_OK2HAM_wide_SSB_manual_en.pdf).
+There is more in the article [Experimentální FW pro FT991A V](https://ok2ham.cz/novinky/80-experimentalni-fw-pro-ft991a-v) (in Czech) and in the [manual (PDF)](https://ok2ham.cz/FT-991A_OK2HAM_wide_SSB_manual_en.pdf).

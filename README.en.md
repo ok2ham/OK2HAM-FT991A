@@ -4,26 +4,22 @@
 
 [![Video on YouTube: the FT-991A with OK2HAM firmware](docs/obrazky/video_youtube.jpg)](https://youtu.be/oZaFq5l4S7A)
 
-**▶ [Watch the video on YouTube](https://youtu.be/oZaFq5l4S7A)**: all three modifications including Wide SSB in 20 minutes, in English with English and Czech subtitles.
+**▶ [Watch the video on YouTube](https://youtu.be/oZaFq5l4S7A)**: a tour of the modifications and wide SSB in 20 minutes, in English with English and Czech subtitles. It was made with the previous set, TFT display 1.36.
 
-Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The radio contains three independent firmwares and each has its own modification.
+Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The radio contains three firmwares and the **OK2HAM 2.1** set modifies all three.
 
-| Modification | What you get | Yaesu base | OK2HAM version |
+| Part | What you get | Yaesu base | Version |
 |---|---|---|---|
-| **[Display](docs/displej.en.md)** | Waterfall up to 151 lines, 64 colours, IARU S-meter scale, signal level in dBm, SWR and power as numbers while transmitting | TFT V02-00 | **display (TFT) 1.34** |
-| **[Noise reduction](docs/dnr.en.md)** | DNR based on the FTDX10, profiles for SSB and CW | DSP V01-12 | no number |
-| **[Transmitter](docs/vysilac.en.md)** | Transmit on continuous 1.8–56 MHz, 137–164 and 420–470 MHz, spectrum spans of 5, 10 and 20 kHz | MAIN V02-07 | **MAIN OK2HAM 1.2** |
+| **[TFT display](docs/displej.en.md)** | Waterfall up to 151 lines, 64 colours, IARU S-meter scale, signal level in dBm, SWR and power as numbers while transmitting, also in memory channels, digits in a colour you choose | TFT V02-00 | **OK2HAM 2.1** |
+| **[Noise reduction and filters (DSP)](docs/dnr.en.md)** | DNR based on the FTDX10 with profiles for SSB and CW, filters for SSB up to 4 kHz | DSP V01-12 | **OK2HAM 2.1** |
+| **[Transmitter (MAIN)](docs/vysilac.en.md)** | Transmit on continuous 1.8–56 MHz, 137–164 and 420–470 MHz, spectrum spans of 5, 10 and 20 kHz, settings for wide SSB | MAIN V02-07 | **OK2HAM 2.1** |
 
-**The 5, 10 and 20 kHz spectrum spans need two modifications together:** MAIN `OK2HAM 1.2` enables them and display `1.30` or newer adds their labels. [More about the spans](docs/displej.en.md#spectrum-spans-of-5-10-and-20-khz)
+> [!IMPORTANT]
+> **Always flash all three parts.** They belong together, and one without the others cannot do everything described here. [How to get and flash them](docs/nahrani.en.md)
 
-## Two sets
+## Wide SSB up to 4 kHz
 
-| Set | Display (TFT) | Transmitter (MAIN) | DSP | What to flash |
-|---|---|---|---|---|
-| **Standard** | 1.34 | OK2HAM 1.2 | DNR profile, no number | one, two or all three modifications from the table above |
-| **[Wide SSB 4 kHz](docs/siroke_ssb.en.md)** | 1.36 | OK2HAM 1.3 | OK2HAM 1.3 | **always all three** |
-
-**Wide SSB** does everything Standard does and also transmits SSB from roughly 100 Hz to 4 kHz and receives with WIDTH up to 4000 Hz. The transmitted width measures about 4.1 kHz instead of 3.0 kHz, using the setting for audio over USB. The setting for the microphone is only calculated so far.
+If you want to, you can transmit SSB from roughly 100 Hz to 4 kHz and receive with WIDTH up to 4000 Hz. The transmitted width measures about 4.1 kHz instead of 3.0 kHz, using the setting for audio over USB. The setting for the microphone is only calculated so far. You switch it on in the menu; after a reset the radio has the normal width. [More about wide SSB](docs/siroke_ssb.en.md)
 
 ![Measured transmit signal: the 100-3000 setting and the new USB 4000](docs/obrazky/en/ssb_porovnani.png)
 
@@ -34,48 +30,37 @@ Unofficial firmware modifications for the Yaesu **FT-991A** transceiver. The rad
 
 ![The tallest waterfall on an FT-991A](docs/obrazky/nejvetsi_vodopad.gif)
 
-*The animation comes from a simulator running display 1.36, the signals are artificial.*
+*The animation comes from a simulator running TFT display 1.36, the signals are artificial.*
 
-Tuning an antenna with the OK2HAM display (simulation):
+Tuning an antenna with the OK2HAM TFT display (simulation):
 
 ![SWR drops while tuning and the colours change from red to green](docs/obrazky/en/animace_ladeni_swr.gif)
 
 ## How to get them
 
-There is no ready-made firmware here, because it would contain Yaesu data. The **[universal patcher at ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html?lang=en)** builds it from the original:
+There is no ready-made firmware here, because it would contain Yaesu data. The **[patcher at ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html?lang=en)** builds it from the originals:
 
 ![The patcher handles all three firmwares](docs/obrazky/en/patcher.png)
 
-1. Open the [patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) and choose **Standard** or **Wide SSB 4 kHz** at the top.
-2. Download the package for the modification you want from yaesu.com, or all three for Wide SSB. The patcher page links to them. Drop each ZIP onto the dashed box with the 📻 icon, or click the box and choose the file. There is no need to unpack it. The patcher recognises the package by itself. Everything runs in your browser and the file never leaves your computer.
-3. For noise reduction, choose a [DNR profile](docs/dnr.en.md#profiles). For Wide SSB the default is SSB optimized and you can change it too, even by hand.
-4. When a green message with **Done** appears, click **⬇ Download**. Wide SSB comes as one ZIP with all the files, programs and instructions.
-5. Flash the file with the program from the Yaesu package. Each firmware has its own program and key combination. The files in the table are for Standard:
-
-| Modification | Yaesu package | Result | Flashing |
-|---|---|---|---|
-| Display | `FT-991A_TFW_V0200.zip` | `TFT_OK2HAM_1.34.bin` | [TFW](docs/displej.en.md#flashing-the-radio) |
-| Noise reduction | `FT-991A DSP Firmware Version 01-12.zip` | `AH067_V112X.dat` | [FW-DSP](docs/dnr.en.md#flashing-the-radio) |
-| Transmitter | `FT-991A_MAIN_V0207.zip` | `AH067_V0207.SFL` | [YFSW024](docs/vysilac.en.md#flashing-the-radio) |
-
-The buttons for flashing are the same for both sets:
+1. Download all three packages from yaesu.com. The patcher links to them.
+2. Drop them onto the [patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en); there is no need to unpack them. Everything runs in your browser and the files never leave your computer.
+3. Choose a [DNR profile](docs/dnr.en.md#profiles) and the [digit colour](docs/displej.en.md#digit-colour).
+4. Download one ZIP with all the files, programs and instructions.
+5. Flash the DSP, the TFT display and MAIN, in this order, and finish with a reset. [The full procedure step by step](docs/nahrani.en.md#flashing-the-radio)
 
 | What | Hold | And then |
 |---|---|---|
-| DSP | `F(M-LIST)` + `MENU(SETUP)` + `BAND` | switch on with `[POWER]` |
-| Display | `F(M-LIST)` + `BAND` + `MODE` | press and hold `[POWER]` |
-| MAIN | `TXW` + `SPLIT` | switch on the power supply, not `[POWER]` |
+| 1. DSP | `F(M-LIST)` + `MENU(SETUP)` + `BAND` | switch on with `[POWER]` |
+| 2. TFT display | `F(M-LIST)` + `BAND` + `MODE` | press and hold `[POWER]` |
+| 3. MAIN | `TXW` + `SPLIT` | switch on the power supply, not `[POWER]` |
 | Reset, always after MAIN | `F(M-LIST)` | press and hold `[POWER]` |
+| Version check | `A=B` + `A/B` | press and hold `[POWER]` |
 
-The reset erases the memories and settings, so write them down first. The full procedure for all three parts in one go is on the [Wide SSB page](docs/siroke_ssb.en.md#flashing-the-radio).
-
-Keep the original files; you will need them to go back.
+The reset erases the memories and settings, so write them down first. Keep the original files; you will need them to go back.
 
 ## More information
 
-**User manual for display 1.34 (PDF):** [English](https://ok2ham.cz/FT-991A_OK2HAM_1.34_manual_en.pdf), [Czech](https://ok2ham.cz/FT-991A_OK2HAM_1.34_navod_cs.pdf)
-
-**Wide SSB manual (PDF):** [English](https://ok2ham.cz/FT-991A_OK2HAM_wide_SSB_manual_en.pdf), [Czech](https://ok2ham.cz/FT-991A_OK2HAM_siroke_SSB_navod_cs.pdf)
+**User manual (PDF):** [English](https://ok2ham.cz/FT-991A_OK2HAM_wide_SSB_manual_en.pdf), [Czech](https://ok2ham.cz/FT-991A_OK2HAM_siroke_SSB_navod_cs.pdf)
 
 In Czech only:
 
@@ -92,6 +77,6 @@ The texts and pictures in this repository belong to OK2HAM, all rights reserved.
 
 **The cat design on the start screen is expressly the property of OK2HAM.** Any use, modification or distribution of it outside this firmware is prohibited.
 
-Up to the release of Wide SSB (27 December 2026), about 49 hours of work have gone into this project.
+As of 27 December 2026, about 62 hours of work have gone into this project.
 
 73, OK2HAM
