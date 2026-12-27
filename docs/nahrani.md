@@ -25,7 +25,7 @@ Potřebuješ počítač s Windows, kabel USB a ovladač virtuálního COM portu 
 
 ## Tlačítka
 
-Nahráním MAINu a resetem po něm přijdeš o všechny paměti i nastavení menu, **předem si je zálohuj nebo opiš**. Nahrávej v tomhle pořadí, reset pak stačí jednou.
+Po MAINu se vždycky dělá reset, žádá ho Yaesu. Smaže paměti i nastavení menu, **předem si je zálohuj nebo opiš**. Maže je reset, ne samotné nahrání MAINu. Zůstane volací značka, poloha, datum a čas a texty CW. Nahrávej v tomhle pořadí, reset pak stačí jednou.
 
 | Krok | Drž | A k tomu |
 |---|---|---|
@@ -58,7 +58,8 @@ Nahráním MAINu a resetem po něm přijdeš o všechny paměti i nastavení men
 3. V `YFSW024.exe` vyber přes Configure Enhanced COM port a přes Browse soubor `AH067_V0207.SFL`. Zkontroluj PRODUCT NAME `FT-991A` a [CHECK SUM] `036D2F3C`.
 4. Stiskni WRITE a počkej na hlášku **OK?** Zápis nepřerušuj.
 5. Dej OK, vypni napájecí zdroj, odpoj USB a zdroj zase zapni.
-6. **Reset:** drž `F(M-LIST)` a podržením `[POWER]` rádio zapni. Pak ho vypni a normálně zapni.
+6. **Reset:** rádio musí být vypnuté a zdroj zapnutý. Stiskni a drž `F(M-LIST)`, k tomu podrž `[POWER]`, dokud se rádio nezapne, a teprve pak obě tlačítka pusť.
+7. **Kontrola resetu:** v menu 110 musí být `300-2700` a z pamětí smí zbýt jen kanál 01. Když tam tvoje paměti nebo nastavení pořád jsou, reset neproběhl. Rádio vypni a zopakuj ho.
 
 ## Kontrola verzí
 
@@ -80,7 +81,7 @@ Upravené DSP samo hlásí `V01-15`, název `OK2HAM 2.1` k němu dopíše TFT di
 
 - **Ze Standardu** (TFT displej 1.34, MAIN OK2HAM 1.2) nebo ze starší verze nahraj všechny tři části.
 - **Ze Širokého SSB** (TFT displej 1.36, MAIN a DSP OK2HAM 1.3) taky. Soubor DSP je stejný jako dřív, takže ho můžeš vynechat, pokud nechceš jiný profil DNR.
-- Reset udělej po každém nahrání MAINu, i při přechodu ze starší verze OK2HAM. Přijdeš tím o všechny paměti i nastavení menu, takže si je opiš předem.
+- Reset udělej po každém nahrání MAINu, i při přechodu ze starší verze OK2HAM. Smaže paměti i nastavení menu, takže si je opiš předem.
 
 Samostatná sestava Standard už se nevydává. Kdo širší pásmo nechce, nemusí nic nastavovat: podle kódu má rádio po resetu běžnou šířku SSB a široké volby se zapnou, až když si je vybereš v menu.
 

@@ -25,7 +25,7 @@ You need a Windows computer, a USB cable and Yaesu's virtual COM port driver for
 
 ## Buttons
 
-Flashing MAIN and the reset after it erase all memories and menu settings, so **back them up or write them down first**. Flash in this order and one reset is enough.
+MAIN is always followed by a reset, as Yaesu requires. It erases the memories and menu settings, so **back them up or write them down first**. The reset erases them, not the flashing of MAIN itself. The call sign, position, date and time and CW texts stay. Flash in this order and one reset is enough.
 
 | Step | Hold | And then |
 |---|---|---|
@@ -58,7 +58,8 @@ Flashing MAIN and the reset after it erase all memories and menu settings, so **
 3. In `YFSW024.exe` choose the Enhanced COM port under Configure and select `AH067_V0207.SFL` with Browse. Check that PRODUCT NAME is `FT-991A` and [CHECK SUM] is `036D2F3C`.
 4. Press WRITE and wait for **OK?** Do not interrupt the write.
 5. Click OK, switch off the power supply, unplug USB and switch the supply on again.
-6. **Reset:** hold `F(M-LIST)` and switch the radio on by holding `[POWER]`. Then switch it off and on normally.
+6. **Reset:** the radio must be off and the power supply on. Press and hold `F(M-LIST)`, then also hold `[POWER]` until the radio comes on, and only then release both.
+7. **Check the reset:** menu 110 must show `300-2700` and only memory channel 01 may remain. If your memories or settings are still there, the reset did not run. Switch the radio off and repeat it.
 
 ## Version check
 
@@ -80,7 +81,7 @@ The modified DSP itself reports `V01-15`; the TFT display replaces that with `OK
 
 - **From Standard** (TFT display 1.34, MAIN OK2HAM 1.2) or anything older, flash all three parts.
 - **From Wide SSB** (TFT display 1.36, MAIN and DSP OK2HAM 1.3), do the same. The DSP file has not changed, so you can skip it unless you want a different DNR profile.
-- Reset the radio every time you flash MAIN, also when upgrading from an older OK2HAM version. You will lose all memories and menu settings, so write them down first.
+- Reset the radio every time you flash MAIN, also when upgrading from an older OK2HAM version. It erases the memories and menu settings, so write them down first.
 
 The separate Standard set is no longer released. If you do not want the extra width, there is nothing to set: according to the code, the radio has the normal SSB width after a reset, and the wide settings apply only once you choose them in the menu.
 
