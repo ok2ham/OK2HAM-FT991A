@@ -83,7 +83,7 @@ Originální soubory si nech, budeš je potřebovat pro návrat.
 
 Projekt nijak nesouvisí se společností Yaesu. Yaesu, FT-991A a FTDX10 jsou označení jejich vlastníka. V repozitáři není originální ani upravený firmware Yaesu, originál si musí každý opatřit sám. Schéma je vlastní zjednodušené překreslení.
 
-Texty, obrázky a video v repozitáři patří OK2HAM, všechna práva vyhrazena.
+Texty a obrázky v repozitáři patří OK2HAM, všechna práva vyhrazena.
 
 **Design kočky v úvodní obrazovce je výslovně majetkem OK2HAM.** Je zakázáno ho jakkoli používat, upravovat a šířit mimo tento firmware.
 

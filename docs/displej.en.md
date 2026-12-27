@@ -18,7 +18,7 @@ The original Yaesu V02-00 display is on the left, the OK2HAM 1.34 display on the
 
 ![The original Yaesu display and OK2HAM 1.34 side by side](obrazky/en/porovnani.png)
 
-*The drawn display previews and the animations come from a simulator running display 1.34 or 1.36, which looks the same. The video from the radio and the REF and GAIN pictures are from display 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
+*The drawn display previews and the animations come from a simulator running display 1.34 or 1.36, which looks the same. The REF and GAIN pictures are from display 1.23 or older: the small S-meter is not always there, its +20, +40 and +60 are blue, and the dBm and the scale letter are missing.*
 
 ## Features
 
@@ -153,11 +153,11 @@ The small S-meter scale is stretched between 1 and 2, where it matters when tuni
 
 ![SWR colours](obrazky/en/swr.png)
 
-This is how it looks on a real radio while tuning with the tuner at 3.773 MHz:
+The whole screen while the tuner works on 3.773 MHz:
 
-[![Tuning with the tuner on the radio, SWR going down](obrazky/video_ladeni_tunerem.gif)](video/ladeni_tunerem.mp4)
+![Tuning with the tuner, SWR drops](obrazky/ladeni_tunerem.gif)
 
-*This is an excerpt; the [full video](video/ladeni_tunerem.mp4) is 19 seconds long and has no sound. The number is an average over 0.4 s, so during fast tuning it briefly differs from the bar.*
+*The animation comes from a simulator running display 1.36, the values are artificial. On the radio the number is a 0.4 s average, so during fast tuning it can differ from the bar for a moment.*
 
 With METER set to SWR, **the frequency turns red too** from 3.2 up. It returns to normal below 3.0 or when you release PTT. This also works with the large S-meter and in the SPECTRUM mode. With any other METER setting the display does not know the SWR, so the frequency stays as it is.
 

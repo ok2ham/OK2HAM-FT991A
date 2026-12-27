@@ -88,7 +88,7 @@ The [version history](CHANGELOG.en.md) is in English.
 
 This project is not affiliated with Yaesu. Yaesu, FT-991A and FTDX10 are designations of their respective owner. The repository contains neither the original nor the modified Yaesu firmware; everyone has to obtain the original themselves. The schematic is a simplified redrawing of our own.
 
-The texts, pictures and video in this repository belong to OK2HAM, all rights reserved.
+The texts and pictures in this repository belong to OK2HAM, all rights reserved.
 
 **The cat design on the start screen is expressly the property of OK2HAM.** Any use, modification or distribution of it outside this firmware is prohibited.
 

@@ -18,7 +18,7 @@ Vlevo původní displej Yaesu V02-00, vpravo displej OK2HAM 1.34 se stejným sig
 
 ![Původní displej Yaesu a OK2HAM 1.34 vedle sebe](obrazky/porovnani.png)
 
-*Kreslené náhledy displeje a animace jsou ze simulátoru s displejem 1.34 nebo 1.36, který vypadá stejně. Video z rádia a obrázky REF a GAIN jsou z displeje 1.23 nebo staršího: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
+*Kreslené náhledy displeje a animace jsou ze simulátoru s displejem 1.34 nebo 1.36, který vypadá stejně. Obrázky REF a GAIN jsou z displeje 1.23 nebo staršího: malý S-metr na nich není vždycky, čísla +20, +40 a +60 má modrá a chybí dBm i písmeno stupnice.*
 
 ## Co umí
 
@@ -155,11 +155,11 @@ Stupnice malého S-metru je roztažená mezi 1 a 2, kde na tom při ladění zá
 
 ![Barvy SWR](obrazky/swr.png)
 
-Takhle to vypadá na skutečném rádiu při ladění tunerem na 3,773 MHz:
+Celá obrazovka při ladění tunerem na 3,773 MHz:
 
-[![Ladění tunerem na rádiu, SWR klesá](obrazky/video_ladeni_tunerem.gif)](video/ladeni_tunerem.mp4)
+![Ladění tunerem, SWR klesá](obrazky/ladeni_tunerem.gif)
 
-*Ukázka je zkrácená, [celé video](video/ladeni_tunerem.mp4) má 19 sekund a je bez zvuku. Číslo je průměr za 0,4 s, proto se při rychlém ladění na okamžik liší od proužku.*
+*Animace je ze simulátoru displeje 1.36, hodnoty jsou umělé. Na rádiu je číslo průměr za 0,4 s, proto se při rychlém ladění na okamžik liší od proužku.*
 
 S METER na SWR od hodnoty 3.2 **zčervená i frekvence**. Vrátí se pod 3.0 nebo po puštění PTT. Funguje to i s velkým S-metrem a v režimu SPECTRUM. S jinou volbou METER displej SWR nezná, takže frekvence nezčervená.
 
