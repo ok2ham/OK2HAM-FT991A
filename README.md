@@ -82,6 +82,6 @@ Texty a obrázky v repozitáři patří OK2HAM, všechna práva vyhrazena.
 
 **Design kočky v úvodní obrazovce je výslovně majetkem OK2HAM.** Je zakázáno ho jakkoli používat, upravovat a šířit mimo tento firmware.
 
-K 27. 12. 2026 je za projektem asi 68 hodin práce.
+K 28. 12. 2026 je za projektem asi 71 hodin práce.
 
 73, OK2HAM
