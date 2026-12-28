@@ -36,14 +36,23 @@ Ladění antény s TFT displejem OK2HAM (simulace):
 
 ![SWR při ladění klesá a barvy se mění z červené na zelenou](docs/obrazky/animace_ladeni_swr.gif)
 
+## Nejdřív originál od Yaesu
+
+> [!CAUTION]
+> **Než nahraješ OK2HAM, nahraj do rádia originální firmware od Yaesu a vyzkoušej ho,** i když ho tam už máš. Ověříš si tím, že nahrávací programy, ovladač, kabel a port USB na tvém počítači fungují. OK2HAM se nahrává stejně, takže co neprojde s originálem, neprojde ani s ním.
+>
+> Riziko má každé nahrání, i toho originálního. Přerušený zápis může nechat část rádia nefunkční a opravitelnou jen v servisu.
+
+Postup je v [návodu k nahrání originálu (PDF)](https://ok2ham.cz/FT-991A_Yaesu_original_navod_cs.pdf). Přečti ho celý, **na konci je heslo, bez kterého se do patcheru nedostaneš**.
+
 ## Jak úpravy získat
 
 Hotový firmware tu není, protože obsahuje data Yaesu. Složí ti ho **[patcher na ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html)** z originálů:
 
 ![Patcher zvládne všechny tři firmwary](docs/obrazky/patcher.png)
 
-1. Stáhni z yaesu.com všechny tři balíky. Odkazy jsou v patcheru.
-2. Přetáhni je do [patcheru](https://ok2ham.cz/ft991a_patcher.html), rozbalovat je nemusíš. Vše běží v prohlížeči, soubory nikam neodcházejí.
+1. Stáhni všechny tři balíky Yaesu, odkazy jsou na [stránce patcheru](https://ok2ham.cz/ft991a_patcher.html). Originál z nich nahraj a vyzkoušej [podle návodu](https://ok2ham.cz/FT-991A_Yaesu_original_navod_cs.pdf).
+2. Heslem z konce návodu otevři [patcher](https://ok2ham.cz/ft991a_patcher.html) a původní ZIPy do něj přetáhni, rozbalovat je nemusíš. Vše běží v prohlížeči, soubory nikam neodcházejí.
 3. Vyber [profil DNR](docs/dnr.md#profily) a [barvu číslic](docs/displej.md#barva-číslic).
 4. Stáhni jeden ZIP se všemi soubory, programy a návodem.
 5. Nahraj do rádia DSP, TFT displej a MAIN, v tomhle pořadí, a nakonec udělej reset. [Celý postup krok za krokem](docs/nahrani.md#nahrání-do-rádia)

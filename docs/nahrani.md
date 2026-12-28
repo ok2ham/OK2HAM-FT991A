@@ -4,10 +4,18 @@
 
 Sestava OK2HAM má tři části, které k sobě patří: TFT displej 2.3, MAIN 2.1 a DSP 2.1. **Nahraj vždycky všechny tři z jednoho ZIPu a po MAINu udělej reset.** Se smíchanými verzemi nemusí fungovat všechno, co je tu popsané.
 
+## Nejdřív originál od Yaesu
+
+Než nahraješ OK2HAM, nahraj a vyzkoušej originální firmware od Yaesu, i když ho v rádiu už máš. Používá stejné programy, tlačítka i kabel, takže si na něm ověříš, že je tvůj počítač na nahrávání připravený. **Když originál neprojde, OK2HAM nenahrávej** a nejdřív vyřeš počítač, ovladač, kabel nebo port USB.
+
+I při téhle zkoušce se do rádia opravdu zapisuje a děláš ji na vlastní riziko. Reset po MAINu smaže paměti i nastavení, předem si je opiš.
+
+Celý postup je v [návodu k nahrání originálu (PDF)](https://ok2ham.cz/FT-991A_Yaesu_original_navod_cs.pdf). Na jeho konci je heslo do patcheru.
+
 ## Co stáhnout
 
-1. Stáhni z yaesu.com všechny tři balíky, odkazy jsou v patcheru: `FT-991A DSP Firmware Version 01-12.zip`, `FT-991A_TFW_V0200.zip` a `FT-991A_MAIN_V0207.zip`.
-2. Otevři [patcher na ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html) a balíky do něj přetáhni. Rozbalovat je nemusíš a vše běží v prohlížeči, soubory nikam neodcházejí.
+1. Stáhni z yaesu.com všechny tři balíky, odkazy jsou na stránce patcheru: `FT-991A DSP Firmware Version 01-12.zip`, `FT-991A_TFW_V0200.zip` a `FT-991A_MAIN_V0207.zip`.
+2. Otevři [patcher na ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html), zadej heslo z konce návodu a původní ZIPy do něj přetáhni. Rozbalovat je nemusíš a vše běží v prohlížeči, soubory nikam neodcházejí.
 3. Vyber [profil DNR](dnr.md#profily). Když nevíš, nech SSB optimized.
 4. Vyber [barvu číslic frekvence](displej.md#barva-číslic): jantarovou, zelenou nebo vlastní.
 5. Stáhni ZIP a celý ho rozbal do složky na disku. Soubory nepřejmenovávej a programy nespouštěj přímo ze ZIPu.

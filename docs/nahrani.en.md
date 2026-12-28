@@ -4,10 +4,18 @@
 
 The OK2HAM set has three parts that belong together: TFT display 2.3, MAIN 2.1 and DSP 2.1. **Always flash all three from one ZIP and reset the radio after MAIN.** With mixed versions, not everything described here may work.
 
+## Yaesu original first
+
+Before you flash OK2HAM, flash the original Yaesu firmware and try it out, even if the radio already has it. It uses the same programs, buttons and cable, so it shows whether your computer is ready for flashing. **If the original fails, do not flash OK2HAM**; sort out the computer, the driver, the cable or the USB port first.
+
+This test really writes to the radio too, and you do it at your own risk. The reset after MAIN erases the memories and settings, so write them down first.
+
+The full procedure is in the [guide to flashing the original (PDF)](https://ok2ham.cz/FT-991A_Yaesu_original_manual_en.pdf). The password for the patcher is at its end.
+
 ## What to download
 
-1. Download all three packages from yaesu.com; the patcher links to them: `FT-991A DSP Firmware Version 01-12.zip`, `FT-991A_TFW_V0200.zip` and `FT-991A_MAIN_V0207.zip`.
-2. Open the [patcher at ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html?lang=en) and drop the packages onto it. There is no need to unpack them. Everything runs in your browser and the files never leave your computer.
+1. Download all three packages from yaesu.com; the patcher page links to them: `FT-991A DSP Firmware Version 01-12.zip`, `FT-991A_TFW_V0200.zip` and `FT-991A_MAIN_V0207.zip`.
+2. Open the [patcher at ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html?lang=en), enter the password from the end of the guide and drop the original ZIPs onto it. There is no need to unpack them. Everything runs in your browser and the files never leave your computer.
 3. Choose a [DNR profile](dnr.en.md#profiles). If unsure, keep SSB optimized.
 4. Choose the [colour of the frequency digits](displej.en.md#digit-colour): amber, green or your own.
 5. Download the ZIP and unpack all of it into a folder on your disk. Do not rename the files and do not run the programs from inside the ZIP.

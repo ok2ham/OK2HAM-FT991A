@@ -36,14 +36,22 @@ Tuning an antenna with the OK2HAM TFT display (simulation):
 
 ![SWR drops while tuning and the colours change from red to green](docs/obrazky/en/animace_ladeni_swr.gif)
 
-## How to get them
+## Yaesu original first
 
+> [!CAUTION]
+> **Before you flash OK2HAM, flash the original Yaesu firmware and try it out,** even if the radio already has it. This checks that the flashing programs, the driver, the cable and the USB port work on your computer. OK2HAM is flashed the same way, so what fails with the original will fail with it too.
+>
+> Every flash carries a risk, including the original. An interrupted write can leave part of the radio dead and repairable only by a service centre.
+
+The procedure is in the [guide to flashing the original (PDF)](https://ok2ham.cz/FT-991A_Yaesu_original_manual_en.pdf). Read all of it: **the password you need to get into the patcher is at the end**.
+
+## How to get them
 There is no ready-made firmware here, because it would contain Yaesu data. The **[patcher at ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html?lang=en)** builds it from the originals:
 
 ![The patcher handles all three firmwares](docs/obrazky/en/patcher.png)
 
-1. Download all three packages from yaesu.com. The patcher links to them.
-2. Drop them onto the [patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en); there is no need to unpack them. Everything runs in your browser and the files never leave your computer.
+1. Download all three Yaesu packages; the [patcher page](https://ok2ham.cz/ft991a_patcher.html?lang=en) links to them. Flash the original from them and try it out [as described in the guide](https://ok2ham.cz/FT-991A_Yaesu_original_manual_en.pdf).
+2. Open the [patcher](https://ok2ham.cz/ft991a_patcher.html?lang=en) with the password from the end of the guide and drop the original ZIPs onto it; there is no need to unpack them. Everything runs in your browser and the files never leave your computer.
 3. Choose a [DNR profile](docs/dnr.en.md#profiles) and the [digit colour](docs/displej.en.md#digit-colour).
 4. Download one ZIP with all the files, programs and instructions.
 5. Flash the DSP, the TFT display and MAIN, in this order, and finish with a reset. [The full procedure step by step](docs/nahrani.en.md#flashing-the-radio)
