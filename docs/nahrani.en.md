@@ -87,7 +87,7 @@ The modified DSP itself reports `V01-15`; the TFT display replaces that with `OK
 
 ## Upgrading from an older version
 
-- From any older version, flash all three parts.
+- From an older OK2HAM version too, try out the [Yaesu original](#yaesu-original-first) first and then flash all three parts.
 - Reset the radio every time you flash MAIN, also when upgrading from an older OK2HAM version. It erases the memories and menu settings, so write them down first.
 
 The separate Standard set is no longer released. If you do not want the extra width, there is nothing to set: according to the code, the radio has the normal SSB width after a reset, and the wide settings apply only once you choose them in the menu.

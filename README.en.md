@@ -46,6 +46,7 @@ Tuning an antenna with the OK2HAM TFT display (simulation):
 The procedure is in the [guide to flashing the original (PDF)](https://ok2ham.cz/FT-991A_Yaesu_original_manual_en.pdf). Read all of it: **the password you need to get into the patcher is at the end**.
 
 ## How to get them
+
 There is no ready-made firmware here, because it would contain Yaesu data. The **[patcher at ok2ham.cz](https://ok2ham.cz/ft991a_patcher.html?lang=en)** builds it from the originals:
 
 ![The patcher handles all three firmwares](docs/obrazky/en/patcher.png)

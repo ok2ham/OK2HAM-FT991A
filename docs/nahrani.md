@@ -87,7 +87,7 @@ Upravené DSP samo hlásí `V01-15`, název `OK2HAM 2.1` k němu dopíše TFT di
 
 ## Přechod ze starší verze
 
-- Z každé starší verze nahraj všechny tři části.
+- I ze starší verze OK2HAM nejdřív vyzkoušej [originál od Yaesu](#nejdřív-originál-od-yaesu) a pak nahraj všechny tři části.
 - Reset udělej po každém nahrání MAINu, i při přechodu ze starší verze OK2HAM. Smaže paměti i nastavení menu, takže si je opiš předem.
 
 Samostatná sestava Standard už se nevydává. Kdo širší pásmo nechce, nemusí nic nastavovat: podle kódu má rádio po resetu běžnou šířku SSB a široké volby se zapnou, až když si je vybereš v menu.
