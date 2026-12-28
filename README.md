@@ -41,7 +41,7 @@ Ladění antény s TFT displejem OK2HAM (simulace):
 > [!CAUTION]
 > **Než nahraješ OK2HAM, nahraj do rádia originální firmware od Yaesu a vyzkoušej ho,** i když ho tam už máš. Ověříš si tím, že nahrávací programy, ovladač, kabel a port USB na tvém počítači fungují. OK2HAM se nahrává stejně, takže co neprojde s originálem, neprojde ani s ním.
 >
-> Riziko má každé nahrání, i toho originálního. Přerušený zápis může nechat část rádia nefunkční a opravitelnou jen v servisu.
+> Riziko má každé nahrání, i toho originálního. Přerušený zápis může nechat část rádia nefunkční a opravitelnou jen v servisu. Během nahrávání proto nesahej na klávesnici ani na myš a [vypni antivirus](docs/nahrani.md#nahrání-do-rádia).
 
 Postup je v [návodu k nahrání originálu (PDF)](https://ok2ham.cz/FT-991A_Yaesu_original_navod_cs.pdf). Přečti ho celý, **na konci je heslo, bez kterého se do patcheru nedostaneš**.
 

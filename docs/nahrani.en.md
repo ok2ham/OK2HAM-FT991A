@@ -45,6 +45,13 @@ MAIN is always followed by a reset, as Yaesu requires. It erases the memories an
 
 ## Flashing the radio
 
+> [!IMPORTANT]
+> This applies to all three programs, also when testing with the original:
+>
+> **Leave the computer alone while flashing.** Do not touch the keyboard or the mouse until the program has finished, and do nothing else on the computer. Close all other programs and turn off sleep mode beforehand.
+>
+> **Turn the antivirus off while flashing.** The Yaesu programs are old, and an antivirus may wrongly flag them as a threat, block them or interfere with the write. Download them only from yaesu.com or the mirror at ok2ham.cz, disconnect from the internet before turning the antivirus off, and turn it back on when you have finished.
+
 ### 1. DSP
 
 1. Switch the radio off and disconnect the antenna and all other cables except power. Connect USB and leave the power supply on.
@@ -64,7 +71,7 @@ MAIN is always followed by a reset, as Yaesu requires. It erases the memories an
 1. Switch off both the radio and the power supply and unplug the power cable. Connect USB, then plug the power cable back in with the supply still off.
 2. Hold `TXW` + `SPLIT` below the VFO knob and switch on the power supply. Do not touch `[POWER]`. The radio stays dark, which is correct.
 3. In `YFSW024.exe` choose the Enhanced COM port under Configure and select `AH067_V0207.SFL` with Browse. Check that PRODUCT NAME is `FT-991A` and [CHECK SUM] is `036D2F3C`.
-4. Press WRITE and wait for **OK?** Do not interrupt the write, and keep off the keyboard.
+4. Press WRITE and wait for **OK?** Do not interrupt the write, and keep off the keyboard and the mouse.
 5. Click OK, switch off the power supply, unplug USB and switch the supply on again.
 6. **Reset:** the radio must be off and the power supply on. Press and hold `F(M-LIST)`, then also hold `[POWER]` until the radio comes on, and only then release both.
 7. **Check the reset:** menu 110 must show `300-2700` and only memory channel 01 may remain. If your memories or settings are still there, the reset did not run. Switch the radio off and repeat it.

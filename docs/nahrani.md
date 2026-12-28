@@ -45,6 +45,13 @@ Po MAINu se vždycky dělá reset, žádá ho Yaesu. Smaže paměti i nastavení
 
 ## Nahrání do rádia
 
+> [!IMPORTANT]
+> Platí pro všechny tři programy, i při zkoušce s originálem:
+>
+> **Během nahrávání nech počítač na pokoji.** Nesahej na klávesnici ani na myš, dokud program nedoběhne, a nic jiného na něm nedělej. Ostatní programy předem zavři a vypni uspávání.
+>
+> **Antivirus na dobu nahrávání vypni.** Programy Yaesu jsou staré a antivirus je může mylně označit za hrozbu, zablokovat je nebo zasáhnout do zápisu. Stahuj je jen z yaesu.com nebo ze zrcadla na ok2ham.cz, před vypnutím antiviru odpoj internet a po nahrání antivirus zase zapni.
+
 ### 1. DSP
 
 1. Vypni rádio, odpoj anténu i všechny ostatní kabely kromě napájení. Připoj USB, zdroj nech zapnutý.
@@ -64,7 +71,7 @@ Po MAINu se vždycky dělá reset, žádá ho Yaesu. Smaže paměti i nastavení
 1. Vypni rádio i napájecí zdroj a odpoj napájecí kabel. Připoj USB a při vypnutém zdroji zapoj napájecí kabel zpátky.
 2. Drž `TXW` + `SPLIT` pod VFO a zapni napájecí zdroj. Na `[POWER]` nesahej. Rádio zůstane zhasnuté, to je správně.
 3. V `YFSW024.exe` vyber přes Configure Enhanced COM port a přes Browse soubor `AH067_V0207.SFL`. Zkontroluj PRODUCT NAME `FT-991A` a [CHECK SUM] `036D2F3C`.
-4. Stiskni WRITE a počkej na hlášku **OK?** Zápis nepřerušuj a nesahej na klávesnici.
+4. Stiskni WRITE a počkej na hlášku **OK?** Zápis nepřerušuj a nesahej na klávesnici ani na myš.
 5. Dej OK, vypni napájecí zdroj, odpoj USB a zdroj zase zapni.
 6. **Reset:** rádio musí být vypnuté a zdroj zapnutý. Stiskni a drž `F(M-LIST)`, k tomu podrž `[POWER]`, dokud se rádio nezapne, a teprve pak obě tlačítka pusť.
 7. **Kontrola resetu:** v menu 110 musí být `300-2700` a z pamětí smí zbýt jen kanál 01. Když tam tvoje paměti nebo nastavení pořád jsou, reset neproběhl. Rádio vypni a zopakuj ho.

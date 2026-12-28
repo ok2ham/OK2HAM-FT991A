@@ -41,7 +41,7 @@ Tuning an antenna with the OK2HAM TFT display (simulation):
 > [!CAUTION]
 > **Before you flash OK2HAM, flash the original Yaesu firmware and try it out,** even if the radio already has it. This checks that the flashing programs, the driver, the cable and the USB port work on your computer. OK2HAM is flashed the same way, so what fails with the original will fail with it too.
 >
-> Every flash carries a risk, including the original. An interrupted write can leave part of the radio dead and repairable only by a service centre.
+> Every flash carries a risk, including the original. An interrupted write can leave part of the radio dead and repairable only by a service centre. So keep off the keyboard and the mouse while flashing and [turn the antivirus off](docs/nahrani.en.md#flashing-the-radio).
 
 The procedure is in the [guide to flashing the original (PDF)](https://ok2ham.cz/FT-991A_Yaesu_original_manual_en.pdf). Read all of it: **the password you need to get into the patcher is at the end**.
 
